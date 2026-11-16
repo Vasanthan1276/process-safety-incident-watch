@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-11-16T02:45:29+00:00",
+  "window_days": 90,
+  "counts": {
+    "active": 307,
+    "confirmed": 0,
+    "under_review": 307,
+    "new": 5,
+    "updated": 6,
+    "archived": 6,
+    "high_priority": 0
+  },
+  "new_incident_ids": [
+    "PSI-2026-0532",
+    "PSI-2026-0533",
+    "PSI-2026-0534",
+    "PSI-2026-0535",
+    "PSI-2026-0536"
+  ],
+  "updated_incident_ids": [
+    "PSI-2026-0402",
+    "PSI-2026-0410",
+    "PSI-2026-0450",
+    "PSI-2026-0463",
+    "PSI-2026-0473",
+    "PSI-2026-0475"
+  ],
+  "archived_incident_ids": [
+    "PSI-2026-0200",
+    "PSI-2026-0201",
+    "PSI-2026-0202",
+    "PSI-2026-0203",
+    "PSI-2026-0205",
+    "PSI-2026-0215"
+  ]
+}

@@ -1,24 +1,32 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-13T10:24:51+00:00",
-  "data_as_of": "2026-11-13T10:24:51+00:00",
+  "generated_at": "2026-11-16T02:45:29+00:00",
+  "data_as_of": "2026-11-16T02:45:29+00:00",
   "stale_after_days": 8,
-  "raw_record_count": 531,
+  "raw_record_count": 536,
   "incidents": [
     {
       "incident_id": "PSI-2026-0402",
       "title": "Two killed, one seriously hurt in explosion at Intel’s chip plant in Israel — police suspect a gas cylinder malfunction, and the fire involved a toxic gas used to clean chipmaking tools - Tom's Hardware",
-      "status": "Active",
-      "reported_at": "2026-10-15T09:34:15+00:00",
+      "status": "Updated",
+      "reported_at": "2026-10-15T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-10-19T01:18:26+00:00",
-      "last_updated": "2026-10-19T01:18:26+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
       "change_history": [
         {
           "timestamp": "2026-10-19T01:18:26+00:00",
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "updated",
+          "changes": [
+            "Expanded incident summary from a newly retrieved source",
+            "Source metadata updated; previous version retained"
           ]
         }
       ],
@@ -27,8 +35,8 @@
         "process_safety_relevance": 3,
         "semiconductor_relevance": 2,
         "severity_potential": 4,
-        "confidence": 3,
-        "watch_score": 3.0
+        "confidence": 2,
+        "watch_score": 2.9
       },
       "sources": [
         {
@@ -36,18 +44,37 @@
           "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNaFl6YjNqQ3ljMl85bGl6V21xVEoxMXh6NS02MzVGb1ZlVk9vUVh2dmZjV2pLUzh1MUF6LVFuSHhnOS1lbEl4N3NOOG1KMHFab2lIbm1tUlNiTGF5TVBFYVN6d1NaUVBXRW14M2VLcEJYVl8tMmJSM1oxMkxpVFNyb204SUZ0V2Q2S2QyLUJOZjRVNmdpTzdCQk92a3EzSFBSdUl1TGFhMEZvZkw4QzZ3ek51SzVMbHNwZFVBNzV5VkFzc2QxSlB6RjlRQ05TR2MwYzI3b0hQUmZ3RTRGSU51SXZ2cTNfeTBLdXZVbWtJeHhqM1M3bkJzdXhkSjctb0FjQ0piQ05ZUWJITEtIeTJteVVFYjJFdlc0RnZyeGZJNnVmRU00Ni1BR2laYjZkamlGUDFja212OWlhV0hKSUhFS1FaYWpWS0hPTkdyQ19vdmhDUGJuT29ac1RR?oc=5",
           "domain": "tomshardware.com",
           "source_name": "Tom's Hardware",
-          "published_at": "2026-10-15T09:34:15+00:00",
+          "published_at": "2026-10-15T07:00:00+00:00",
           "source_country": null,
           "language": "English",
           "reliability": 3,
           "discovery_sources": [
             "Google News RSS"
           ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+          "description": "Two killed, one seriously hurt in explosion at Intel’s chip plant in Israel — police suspect a gas cylinder malfunction, and the fire involved a toxic gas used to clean chipmaking tools Tom's Hardware",
+          "versions": [
+            {
+              "title": "Two killed, one seriously hurt in explosion at Intel’s chip plant in Israel — police suspect a gas cylinder malfunction, and the fire involved a toxic gas used to clean chipmaking tools - Tom's Hardware",
+              "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNaFl6YjNqQ3ljMl85bGl6V21xVEoxMXh6NS02MzVGb1ZlVk9vUVh2dmZjV2pLUzh1MUF6LVFuSHhnOS1lbEl4N3NOOG1KMHFab2lIbm1tUlNiTGF5TVBFYVN6d1NaUVBXRW14M2VLcEJYVl8tMmJSM1oxMkxpVFNyb204SUZ0V2Q2S2QyLUJOZjRVNmdpTzdCQk92a3EzSFBSdUl1TGFhMEZvZkw4QzZ3ek51SzVMbHNwZFVBNzV5VkFzc2QxSlB6RjlRQ05TR2MwYzI3b0hQUmZ3RTRGSU51SXZ2cTNfeTBLdXZVbWtJeHhqM1M3bkJzdXhkSjctb0FjQ0piQ05ZUWJITEtIeTJteVVFYjJFdlc0RnZyeGZJNnVmRU00Ni1BR2laYjZkamlGUDFja212OWlhV0hKSUhFS1FaYWpWS0hPTkdyQ19vdmhDUGJuT29ac1RR?oc=5",
+              "domain": "tomshardware.com",
+              "source_name": "Tom's Hardware",
+              "published_at": "2026-10-15T09:34:15+00:00",
+              "source_country": null,
+              "language": "English",
+              "reliability": 3,
+              "discovery_sources": [
+                "Google News RSS"
+              ],
+              "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+            }
+          ],
+          "discovery_url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNaFl6YjNqQ3ljMl85bGl6V21xVEoxMXh6NS02MzVGb1ZlVk9vUVh2dmZjV2pLUzh1MUF6LVFuSHhnOS1lbEl4N3NOOG1KMHFab2lIbm1tUlNiTGF5TVBFYVN6d1NaUVBXRW14M2VLcEJYVl8tMmJSM1oxMkxpVFNyb204SUZ0V2Q2S2QyLUJOZjRVNmdpTzdCQk92a3EzSFBSdUl1TGFhMEZvZkw4QzZ3ek51SzVMbHNwZFVBNzV5VkFzc2QxSlB6RjlRQ05TR2MwYzI3b0hQUmZ3RTRGSU51SXZ2cTNfeTBLdXZVbWtJeHhqM1M3bkJzdXhkSjctb0FjQ0piQ05ZUWJITEtIeTJteVVFYjJFdlc0RnZyeGZJNnVmRU00Ni1BR2laYjZkamlGUDFja212OWlhV0hKSUhFS1FaYWpWS0hPTkdyQ19vdmhDUGJuT29ac1RR?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-16T02:47:04+00:00",
+          "http_status": 200,
+          "date_basis": "RSS publication date",
           "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
+          "link_type": "Google News redirect — publisher URL unresolved"
         }
       ],
       "reported_claims": [
@@ -55,9 +82,19 @@
           "text": "Two killed, one seriously hurt in explosion at Intel’s chip plant in Israel — police suspect a gas cylinder malfunction, and the fire involved a toxic gas used to clean chipmaking tools - Tom's Hardware",
           "source_url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNaFl6YjNqQ3ljMl85bGl6V21xVEoxMXh6NS02MzVGb1ZlVk9vUVh2dmZjV2pLUzh1MUF6LVFuSHhnOS1lbEl4N3NOOG1KMHFab2lIbm1tUlNiTGF5TVBFYVN6d1NaUVBXRW14M2VLcEJYVl8tMmJSM1oxMkxpVFNyb204SUZ0V2Q2S2QyLUJOZjRVNmdpTzdCQk92a3EzSFBSdUl1TGFhMEZvZkw4QzZ3ek51SzVMbHNwZFVBNzV5VkFzc2QxSlB6RjlRQ05TR2MwYzI3b0hQUmZ3RTRGSU51SXZ2cTNfeTBLdXZVbWtJeHhqM1M3bkJzdXhkSjctb0FjQ0piQ05ZUWJITEtIeTJteVVFYjJFdlc0RnZyeGZJNnVmRU00Ni1BR2laYjZkamlGUDFja212OWlhV0hKSUhFS1FaYWpWS0hPTkdyQ19vdmhDUGJuT29ac1RR?oc=5",
           "status": "Source-reported; not independently verified"
+        },
+        {
+          "text": "Two killed, one seriously hurt in explosion at Intel’s chip plant in Israel — police suspect a gas cylinder malfunction, and the fire involved a toxic gas used to clean chipmaking tools Tom's Hardware",
+          "source_url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNaFl6YjNqQ3ljMl85bGl6V21xVEoxMXh6NS02MzVGb1ZlVk9vUVh2dmZjV2pLUzh1MUF6LVFuSHhnOS1lbEl4N3NOOG1KMHFab2lIbm1tUlNiTGF5TVBFYVN6d1NaUVBXRW14M2VLcEJYVl8tMmJSM1oxMkxpVFNyb204SUZ0V2Q2S2QyLUJOZjRVNmdpTzdCQk92a3EzSFBSdUl1TGFhMEZvZkw4QzZ3ek51SzVMbHNwZFVBNzV5VkFzc2QxSlB6RjlRQ05TR2MwYzI3b0hQUmZ3RTRGSU51SXZ2cTNfeTBLdXZVbWtJeHhqM1M3bkJzdXhkSjctb0FjQ0piQ05ZUWJITEtIeTJteVVFYjJFdlc0RnZyeGZJNnVmRU00Ni1BR2laYjZkamlGUDFja212OWlhV0hKSUhFS1FaYWpWS0hPTkdyQ19vdmhDUGJuT29ac1RR?oc=5",
+          "status": "Source description; not independently verified"
         }
       ],
       "reported_consequences": [
+        {
+          "text": "Two killed, one seriously hurt in explosion at Intel’s chip plant in Israel — police suspect a gas cylinder malfunction, and the fire involved a toxic gas used to clean chipmaking tools Tom's Hardware",
+          "source_url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNaFl6YjNqQ3ljMl85bGl6V21xVEoxMXh6NS02MzVGb1ZlVk9vUVh2dmZjV2pLUzh1MUF6LVFuSHhnOS1lbEl4N3NOOG1KMHFab2lIbm1tUlNiTGF5TVBFYVN6d1NaUVBXRW14M2VLcEJYVl8tMmJSM1oxMkxpVFNyb204SUZ0V2Q2S2QyLUJOZjRVNmdpTzdCQk92a3EzSFBSdUl1TGFhMEZvZkw4QzZ3ek51SzVMbHNwZFVBNzV5VkFzc2QxSlB6RjlRQ05TR2MwYzI3b0hQUmZ3RTRGSU51SXZ2cTNfeTBLdXZVbWtJeHhqM1M3bkJzdXhkSjctb0FjQ0piQ05ZUWJITEtIeTJteVVFYjJFdlc0RnZyeGZJNnVmRU00Ni1BR2laYjZkamlGUDFja212OWlhV0hKSUhFS1FaYWpWS0hPTkdyQ19vdmhDUGJuT29ac1RR?oc=5",
+          "status": "Source description; not independently verified"
+        },
         {
           "text": "Two killed, one seriously hurt in explosion at Intel’s chip plant in Israel — police suspect a gas cylinder malfunction, and the fire involved a toxic gas used to clean chipmaking tools - Tom's Hardware",
           "source_url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNaFl6YjNqQ3ljMl85bGl6V21xVEoxMXh6NS02MzVGb1ZlVk9vUVh2dmZjV2pLUzh1MUF6LVFuSHhnOS1lbEl4N3NOOG1KMHFab2lIbm1tUlNiTGF5TVBFYVN6d1NaUVBXRW14M2VLcEJYVl8tMmJSM1oxMkxpVFNyb204SUZ0V2Q2S2QyLUJOZjRVNmdpTzdCQk92a3EzSFBSdUl1TGFhMEZvZkw4QzZ3ek51SzVMbHNwZFVBNzV5VkFzc2QxSlB6RjlRQ05TR2MwYzI3b0hQUmZ3RTRGSU51SXZ2cTNfeTBLdXZVbWtJeHhqM1M3bkJzdXhkSjctb0FjQ0piQ05ZUWJITEtIeTJteVVFYjJFdlc0RnZyeGZJNnVmRU00Ni1BR2laYjZkamlGUDFja212OWlhV0hKSUhFS1FaYWpWS0hPTkdyQ19vdmhDUGJuT29ac1RR?oc=5",
@@ -65,6 +102,11 @@
         }
       ],
       "preliminary_or_disputed": [
+        {
+          "text": "Two killed, one seriously hurt in explosion at Intel’s chip plant in Israel — police suspect a gas cylinder malfunction, and the fire involved a toxic gas used to clean chipmaking tools Tom's Hardware",
+          "source_url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNaFl6YjNqQ3ljMl85bGl6V21xVEoxMXh6NS02MzVGb1ZlVk9vUVh2dmZjV2pLUzh1MUF6LVFuSHhnOS1lbEl4N3NOOG1KMHFab2lIbm1tUlNiTGF5TVBFYVN6d1NaUVBXRW14M2VLcEJYVl8tMmJSM1oxMkxpVFNyb204SUZ0V2Q2S2QyLUJOZjRVNmdpTzdCQk92a3EzSFBSdUl1TGFhMEZvZkw4QzZ3ek51SzVMbHNwZFVBNzV5VkFzc2QxSlB6RjlRQ05TR2MwYzI3b0hQUmZ3RTRGSU51SXZ2cTNfeTBLdXZVbWtJeHhqM1M3bkJzdXhkSjctb0FjQ0piQ05ZUWJITEtIeTJteVVFYjJFdlc0RnZyeGZJNnVmRU00Ni1BR2laYjZkamlGUDFja212OWlhV0hKSUhFS1FaYWpWS0hPTkdyQ19vdmhDUGJuT29ac1RR?oc=5",
+          "status": "Source description; not independently verified"
+        },
         {
           "text": "Two killed, one seriously hurt in explosion at Intel’s chip plant in Israel — police suspect a gas cylinder malfunction, and the fire involved a toxic gas used to clean chipmaking tools - Tom's Hardware",
           "source_url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNaFl6YjNqQ3ljMl85bGl6V21xVEoxMXh6NS02MzVGb1ZlVk9vUVh2dmZjV2pLUzh1MUF6LVFuSHhnOS1lbEl4N3NOOG1KMHFab2lIbm1tUlNiTGF5TVBFYVN6d1NaUVBXRW14M2VLcEJYVl8tMmJSM1oxMkxpVFNyb204SUZ0V2Q2S2QyLUJOZjRVNmdpTzdCQk92a3EzSFBSdUl1TGFhMEZvZkw4QzZ3ek51SzVMbHNwZFVBNzV5VkFzc2QxSlB6RjlRQ05TR2MwYzI3b0hQUmZ3RTRGSU51SXZ2cTNfeTBLdXZVbWtJeHhqM1M3bkJzdXhkSjctb0FjQ0piQ05ZUWJITEtIeTJteVVFYjJFdlc0RnZyeGZJNnVmRU00Ni1BR2laYjZkamlGUDFja212OWlhV0hKSUhFS1FaYWpWS0hPTkdyQ19vdmhDUGJuT29ac1RR?oc=5",
@@ -539,7 +581,7 @@
     {
       "incident_id": "PSI-2026-0433",
       "title": "Intel plant reports suspected gas leak less than a week after fatal explosion - CTech",
-      "status": "Updated",
+      "status": "Active",
       "reported_at": "2026-10-19T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-10-26T01:13:09+00:00",
@@ -1662,103 +1704,6 @@
         "Consider the relevance of ignition control, hazardous inventory, equipment integrity and emergency response to fab operations."
       ],
       "possible_duplicates": [],
-      "manual_review": null,
-      "window_basis": "Publication/discovery date proxy — incident date unknown"
-    },
-    {
-      "incident_id": "PSI-2026-0463",
-      "title": "Intel shares drop 21% on Israel factory blast, PC weakness - The Straits Times",
-      "status": "Active",
-      "reported_at": "2026-10-30T00:15:00+00:00",
-      "incident_date": null,
-      "first_detected": "2026-11-02T02:32:55+00:00",
-      "last_updated": "2026-11-02T02:32:55+00:00",
-      "change_history": [
-        {
-          "timestamp": "2026-11-02T02:32:55+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "scores": {
-        "source_reliability": 4,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 1,
-        "confidence": 4,
-        "watch_score": 1.9
-      },
-      "sources": [
-        {
-          "title": "Intel shares drop 21% on Israel factory blast, PC weakness - The Straits Times",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnlmM1NCdGRlVG40LXN4cHYzVGdpZUZUU0wycmp3V0xRM0tKQkZMLUVGV2V0NGRtQkJsYnBmdFVZbHNPMEJTN0w3b1VDczNqa043ZXVERlNuWWRDSEl5N2toYzFUM2RRMlNmYjRIZmZ2TF94VmNoektfN09PT3BJaHlCRTFYVnBHcU5Ub3RhR3BYWVI1S1RMYTFB?oc=5",
-          "domain": "straitstimes.com",
-          "source_name": "The Straits Times",
-          "published_at": "2026-10-30T00:15:00+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 4,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-          "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
-        }
-      ],
-      "reported_claims": [
-        {
-          "text": "Intel shares drop 21% on Israel factory blast, PC weakness - The Straits Times",
-          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnlmM1NCdGRlVG40LXN4cHYzVGdpZUZUU0wycmp3V0xRM0tKQkZMLUVGV2V0NGRtQkJsYnBmdFVZbHNPMEJTN0w3b1VDczNqa043ZXVERlNuWWRDSEl5N2toYzFUM2RRMlNmYjRIZmZ2TF94VmNoektfN09PT3BJaHlCRTFYVnBHcU5Ub3RhR3BYWVI1S1RMYTFB?oc=5",
-          "status": "Source-reported; not independently verified"
-        }
-      ],
-      "reported_consequences": [],
-      "preliminary_or_disputed": [],
-      "company_mentions": [
-        {
-          "value": "Intel",
-          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnlmM1NCdGRlVG40LXN4cHYzVGdpZUZUU0wycmp3V0xRM0tKQkZMLUVGV2V0NGRtQkJsYnBmdFVZbHNPMEJTN0w3b1VDczNqa043ZXVERlNuWWRDSEl5N2toYzFUM2RRMlNmYjRIZmZ2TF94VmNoektfN09PT3BJaHlCRTFYVnBHcU5Ub3RhR3BYWVI1S1RMYTFB?oc=5",
-          "basis": "Title mention; role unverified"
-        }
-      ],
-      "location_mentions": [
-        {
-          "value": "Israel",
-          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnlmM1NCdGRlVG40LXN4cHYzVGdpZUZUU0wycmp3V0xRM0tKQkZMLUVGV2V0NGRtQkJsYnBmdFVZbHNPMEJTN0w3b1VDczNqa043ZXVERlNuWWRDSEl5N2toYzFUM2RRMlNmYjRIZmZ2TF94VmNoektfN09PT3BJaHlCRTFYVnBHcU5Ub3RhR3BYWVI1S1RMYTFB?oc=5",
-          "basis": "Title mention; incident location unverified"
-        }
-      ],
-      "confirmed_facts": [],
-      "tier": "Not assigned — methodology and evidence required",
-      "screening": {
-        "decision": "Retain",
-        "reason": "Physical incident signal with industrial context; verification required",
-        "stream": "Semiconductor"
-      },
-      "stream": "Semiconductor",
-      "review_status": "Needs review",
-      "legacy_review_status": "Confirmed",
-      "legacy_status_note": "Legacy Confirmed was a publisher-score threshold, not independent verification",
-      "potential_lessons": [
-        "Consider the relevance of ignition control, hazardous inventory, equipment integrity and emergency response to fab operations."
-      ],
-      "possible_duplicates": [
-        {
-          "incident_id": "PSI-2026-0474",
-          "kind": "possible_duplicate",
-          "reason": "Shared named entity and hazard with nearby report dates; check event dates and source independence"
-        },
-        {
-          "incident_id": "PSI-2026-0475",
-          "kind": "possible_duplicate",
-          "reason": "Shared named entity and hazard with nearby report dates; check event dates and source independence"
-        }
-      ],
       "manual_review": null,
       "window_basis": "Publication/discovery date proxy — incident date unknown"
     },
@@ -3092,7 +3037,7 @@
     {
       "incident_id": "PSI-2026-0246",
       "title": "Two killed, refinery on fire in Russia’s Krasnodar after drone attack - Al Jazeera",
-      "status": "Updated",
+      "status": "Active",
       "reported_at": "2026-08-25T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-08-31T01:23:08+00:00",
@@ -3581,6 +3526,134 @@
       "window_basis": "Publication/discovery date proxy — incident date unknown"
     },
     {
+      "incident_id": "PSI-2026-0463",
+      "title": "Intel shares drop 21% on Israel factory blast, PC weakness - The Straits Times",
+      "status": "Updated",
+      "reported_at": "2026-10-30T07:00:00+00:00",
+      "incident_date": null,
+      "first_detected": "2026-11-02T02:32:55+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
+      "change_history": [
+        {
+          "timestamp": "2026-11-02T02:32:55+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "updated",
+          "changes": [
+            "Source metadata updated; previous version retained"
+          ]
+        }
+      ],
+      "scores": {
+        "source_reliability": 4,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.7
+      },
+      "sources": [
+        {
+          "title": "Intel shares drop 21% on Israel factory blast, PC weakness - The Straits Times",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnlmM1NCdGRlVG40LXN4cHYzVGdpZUZUU0wycmp3V0xRM0tKQkZMLUVGV2V0NGRtQkJsYnBmdFVZbHNPMEJTN0w3b1VDczNqa043ZXVERlNuWWRDSEl5N2toYzFUM2RRMlNmYjRIZmZ2TF94VmNoektfN09PT3BJaHlCRTFYVnBHcU5Ub3RhR3BYWVI1S1RMYTFB?oc=5",
+          "domain": "straitstimes.com",
+          "source_name": "The Straits Times",
+          "published_at": "2026-10-30T07:00:00+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 4,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Intel shares drop 21% on Israel factory blast, PC weakness The Straits Times",
+          "versions": [
+            {
+              "title": "Intel shares drop 21% on Israel factory blast, PC weakness - The Straits Times",
+              "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnlmM1NCdGRlVG40LXN4cHYzVGdpZUZUU0wycmp3V0xRM0tKQkZMLUVGV2V0NGRtQkJsYnBmdFVZbHNPMEJTN0w3b1VDczNqa043ZXVERlNuWWRDSEl5N2toYzFUM2RRMlNmYjRIZmZ2TF94VmNoektfN09PT3BJaHlCRTFYVnBHcU5Ub3RhR3BYWVI1S1RMYTFB?oc=5",
+              "domain": "straitstimes.com",
+              "source_name": "The Straits Times",
+              "published_at": "2026-10-30T00:15:00+00:00",
+              "source_country": null,
+              "language": "English",
+              "reliability": 4,
+              "discovery_sources": [
+                "Google News RSS"
+              ],
+              "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+            }
+          ],
+          "discovery_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnlmM1NCdGRlVG40LXN4cHYzVGdpZUZUU0wycmp3V0xRM0tKQkZMLUVGV2V0NGRtQkJsYnBmdFVZbHNPMEJTN0w3b1VDczNqa043ZXVERlNuWWRDSEl5N2toYzFUM2RRMlNmYjRIZmZ2TF94VmNoektfN09PT3BJaHlCRTFYVnBHcU5Ub3RhR3BYWVI1S1RMYTFB?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-16T02:47:04+00:00",
+          "http_status": 200,
+          "date_basis": "RSS publication date",
+          "original_url": null,
+          "link_type": "Google News redirect — publisher URL unresolved"
+        }
+      ],
+      "reported_claims": [
+        {
+          "text": "Intel shares drop 21% on Israel factory blast, PC weakness - The Straits Times",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnlmM1NCdGRlVG40LXN4cHYzVGdpZUZUU0wycmp3V0xRM0tKQkZMLUVGV2V0NGRtQkJsYnBmdFVZbHNPMEJTN0w3b1VDczNqa043ZXVERlNuWWRDSEl5N2toYzFUM2RRMlNmYjRIZmZ2TF94VmNoektfN09PT3BJaHlCRTFYVnBHcU5Ub3RhR3BYWVI1S1RMYTFB?oc=5",
+          "status": "Source-reported; not independently verified"
+        },
+        {
+          "text": "Intel shares drop 21% on Israel factory blast, PC weakness The Straits Times",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnlmM1NCdGRlVG40LXN4cHYzVGdpZUZUU0wycmp3V0xRM0tKQkZMLUVGV2V0NGRtQkJsYnBmdFVZbHNPMEJTN0w3b1VDczNqa043ZXVERlNuWWRDSEl5N2toYzFUM2RRMlNmYjRIZmZ2TF94VmNoektfN09PT3BJaHlCRTFYVnBHcU5Ub3RhR3BYWVI1S1RMYTFB?oc=5",
+          "status": "Source description; not independently verified"
+        }
+      ],
+      "reported_consequences": [],
+      "preliminary_or_disputed": [],
+      "company_mentions": [
+        {
+          "value": "Intel",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnlmM1NCdGRlVG40LXN4cHYzVGdpZUZUU0wycmp3V0xRM0tKQkZMLUVGV2V0NGRtQkJsYnBmdFVZbHNPMEJTN0w3b1VDczNqa043ZXVERlNuWWRDSEl5N2toYzFUM2RRMlNmYjRIZmZ2TF94VmNoektfN09PT3BJaHlCRTFYVnBHcU5Ub3RhR3BYWVI1S1RMYTFB?oc=5",
+          "basis": "Title mention; role unverified"
+        }
+      ],
+      "location_mentions": [
+        {
+          "value": "Israel",
+          "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMnlmM1NCdGRlVG40LXN4cHYzVGdpZUZUU0wycmp3V0xRM0tKQkZMLUVGV2V0NGRtQkJsYnBmdFVZbHNPMEJTN0w3b1VDczNqa043ZXVERlNuWWRDSEl5N2toYzFUM2RRMlNmYjRIZmZ2TF94VmNoektfN09PT3BJaHlCRTFYVnBHcU5Ub3RhR3BYWVI1S1RMYTFB?oc=5",
+          "basis": "Title mention; incident location unverified"
+        }
+      ],
+      "confirmed_facts": [],
+      "tier": "Not assigned — methodology and evidence required",
+      "screening": {
+        "decision": "Retain",
+        "reason": "Physical incident signal with industrial context; verification required",
+        "stream": "Semiconductor"
+      },
+      "stream": "Semiconductor",
+      "review_status": "Needs review",
+      "legacy_review_status": "Confirmed",
+      "legacy_status_note": "Legacy Confirmed was a publisher-score threshold, not independent verification",
+      "potential_lessons": [
+        "Consider the relevance of ignition control, hazardous inventory, equipment integrity and emergency response to fab operations."
+      ],
+      "possible_duplicates": [
+        {
+          "incident_id": "PSI-2026-0474",
+          "kind": "possible_duplicate",
+          "reason": "Shared named entity and hazard with nearby report dates; check event dates and source independence"
+        },
+        {
+          "incident_id": "PSI-2026-0475",
+          "kind": "possible_duplicate",
+          "reason": "Shared named entity and hazard with nearby report dates; check event dates and source independence"
+        }
+      ],
+      "manual_review": null,
+      "window_basis": "Publication/discovery date proxy — incident date unknown"
+    },
+    {
       "incident_id": "PSI-2026-0435",
       "title": "Hydrogen Mass Spectrometry Leak Detectors Market To 2035: Hydrogen Economy and Semiconductor Demand Drive Growth - News and Statistics - IndexBox",
       "status": "Active",
@@ -3787,17 +3860,25 @@
     {
       "incident_id": "PSI-2026-0410",
       "title": "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel - The Jerusalem Post",
-      "status": "Active",
-      "reported_at": "2026-10-14T13:39:08+00:00",
+      "status": "Updated",
+      "reported_at": "2026-10-14T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-10-19T01:18:26+00:00",
-      "last_updated": "2026-10-19T01:18:26+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
       "change_history": [
         {
           "timestamp": "2026-10-19T01:18:26+00:00",
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "updated",
+          "changes": [
+            "Expanded incident summary from a newly retrieved source",
+            "Source metadata updated; previous version retained"
           ]
         }
       ],
@@ -3815,18 +3896,37 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NLUNPWm45WEpyNnZlbDZ2V29faUNqa3ZmbnlKZ2FiblhYTE1xRVI0Mk50WE9LNGluejU1WWJnQ011V2c4TklNaUVxOGN5UVZxdzZkb20tTHpVTmxz?oc=5",
           "domain": "jpost.com",
           "source_name": "The Jerusalem Post",
-          "published_at": "2026-10-14T13:39:08+00:00",
+          "published_at": "2026-10-14T07:00:00+00:00",
           "source_country": null,
           "language": "English",
           "reliability": 2,
           "discovery_sources": [
             "Google News RSS"
           ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+          "description": "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel The Jerusalem Post",
+          "versions": [
+            {
+              "title": "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel - The Jerusalem Post",
+              "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NLUNPWm45WEpyNnZlbDZ2V29faUNqa3ZmbnlKZ2FiblhYTE1xRVI0Mk50WE9LNGluejU1WWJnQ011V2c4TklNaUVxOGN5UVZxdzZkb20tTHpVTmxz?oc=5",
+              "domain": "jpost.com",
+              "source_name": "The Jerusalem Post",
+              "published_at": "2026-10-14T13:39:08+00:00",
+              "source_country": null,
+              "language": "English",
+              "reliability": 2,
+              "discovery_sources": [
+                "Google News RSS"
+              ],
+              "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+            }
+          ],
+          "discovery_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NLUNPWm45WEpyNnZlbDZ2V29faUNqa3ZmbnlKZ2FiblhYTE1xRVI0Mk50WE9LNGluejU1WWJnQ011V2c4TklNaUVxOGN5UVZxdzZkb20tTHpVTmxz?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-16T02:47:04+00:00",
+          "http_status": 200,
+          "date_basis": "RSS publication date",
           "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
+          "link_type": "Google News redirect — publisher URL unresolved"
         }
       ],
       "reported_claims": [
@@ -3834,9 +3934,19 @@
           "text": "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel - The Jerusalem Post",
           "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NLUNPWm45WEpyNnZlbDZ2V29faUNqa3ZmbnlKZ2FiblhYTE1xRVI0Mk50WE9LNGluejU1WWJnQ011V2c4TklNaUVxOGN5UVZxdzZkb20tTHpVTmxz?oc=5",
           "status": "Source-reported; not independently verified"
+        },
+        {
+          "text": "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel The Jerusalem Post",
+          "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NLUNPWm45WEpyNnZlbDZ2V29faUNqa3ZmbnlKZ2FiblhYTE1xRVI0Mk50WE9LNGluejU1WWJnQ011V2c4TklNaUVxOGN5UVZxdzZkb20tTHpVTmxz?oc=5",
+          "status": "Source description; not independently verified"
         }
       ],
       "reported_consequences": [
+        {
+          "text": "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel The Jerusalem Post",
+          "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NLUNPWm45WEpyNnZlbDZ2V29faUNqa3ZmbnlKZ2FiblhYTE1xRVI0Mk50WE9LNGluejU1WWJnQ011V2c4TklNaUVxOGN5UVZxdzZkb20tTHpVTmxz?oc=5",
+          "status": "Source description; not independently verified"
+        },
         {
           "text": "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel - The Jerusalem Post",
           "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NLUNPWm45WEpyNnZlbDZ2V29faUNqa3ZmbnlKZ2FiblhYTE1xRVI0Mk50WE9LNGluejU1WWJnQ011V2c4TklNaUVxOGN5UVZxdzZkb20tTHpVTmxz?oc=5",
@@ -3844,6 +3954,11 @@
         }
       ],
       "preliminary_or_disputed": [
+        {
+          "text": "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel The Jerusalem Post",
+          "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NLUNPWm45WEpyNnZlbDZ2V29faUNqa3ZmbnlKZ2FiblhYTE1xRVI0Mk50WE9LNGluejU1WWJnQ011V2c4TklNaUVxOGN5UVZxdzZkb20tTHpVTmxz?oc=5",
+          "status": "Source description; not independently verified"
+        },
         {
           "text": "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel - The Jerusalem Post",
           "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NLUNPWm45WEpyNnZlbDZ2V29faUNqa3ZmbnlKZ2FiblhYTE1xRVI0Mk50WE9LNGluejU1WWJnQ011V2c4TklNaUVxOGN5UVZxdzZkb20tTHpVTmxz?oc=5",
@@ -4172,7 +4287,7 @@
     {
       "incident_id": "PSI-2026-0518",
       "title": "Hokkaido University student dies following hydrofluoric acid exposure - Chemical & Engineering News",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-08-28T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -4262,7 +4377,7 @@
     {
       "incident_id": "PSI-2026-0519",
       "title": "Israeli fire kills seven, including a father and son, in Gaza, medics say - Reuters",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-10T11:47:00+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -6009,7 +6124,7 @@
     {
       "incident_id": "PSI-2026-0416",
       "title": "Intel Israel plant explosion sparks NF3 leak - gasworld",
-      "status": "Updated",
+      "status": "Active",
       "reported_at": "2026-10-14T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-10-19T01:18:26+00:00",
@@ -6238,7 +6353,7 @@
     {
       "incident_id": "PSI-2026-0385",
       "title": "UK oil refinery broke toxic pollution limits dozens of times, documents reveal - BBC",
-      "status": "Updated",
+      "status": "Active",
       "reported_at": "2026-10-06T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-10-12T02:26:12+00:00",
@@ -6417,7 +6532,7 @@
     {
       "incident_id": "PSI-2026-0520",
       "title": "Ukrainian drone attack sets Russia's Kirishi refinery ablaze, woman killed by debris - ABC News & Headlines – Australian Broadcasting Corporation",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-09T09:22:35+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -7559,7 +7674,7 @@
     {
       "incident_id": "PSI-2026-0521",
       "title": "Fire breaks out at tent camp following Israeli airstrike on metal foundry in Gaza City - The Detroit News",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-11T16:20:43+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -8143,17 +8258,24 @@
     {
       "incident_id": "PSI-2026-0473",
       "title": "Intel’s $600 million question: How the Kiryat Gat explosion hit its forecast - CTech",
-      "status": "Active",
-      "reported_at": "2026-10-30T07:09:00+00:00",
+      "status": "Updated",
+      "reported_at": "2026-10-30T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-11-02T02:32:55+00:00",
-      "last_updated": "2026-11-02T02:32:55+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
       "change_history": [
         {
           "timestamp": "2026-11-02T02:32:55+00:00",
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "updated",
+          "changes": [
+            "Source metadata updated; previous version retained"
           ]
         }
       ],
@@ -8171,18 +8293,37 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5Y05FNGdTTklnN1RoMFlmUTNzNVo4RXZFZ1ZrOEd0Ujd5VHM5bDJMZXNVcXVCUGJjQnZzdWotaXpXSXEtT24tV0FxQXc5TzFuUUdQSEJmYVJvdDFKcldHY2ZxLTBfZFk?oc=5",
           "domain": "calcalistech.com",
           "source_name": "CTech",
-          "published_at": "2026-10-30T07:09:00+00:00",
+          "published_at": "2026-10-30T07:00:00+00:00",
           "source_country": null,
           "language": "English",
           "reliability": 2,
           "discovery_sources": [
             "Google News RSS"
           ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+          "description": "Intel’s $600 million question: How the Kiryat Gat explosion hit its forecast CTech",
+          "versions": [
+            {
+              "title": "Intel’s $600 million question: How the Kiryat Gat explosion hit its forecast - CTech",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5Y05FNGdTTklnN1RoMFlmUTNzNVo4RXZFZ1ZrOEd0Ujd5VHM5bDJMZXNVcXVCUGJjQnZzdWotaXpXSXEtT24tV0FxQXc5TzFuUUdQSEJmYVJvdDFKcldHY2ZxLTBfZFk?oc=5",
+              "domain": "calcalistech.com",
+              "source_name": "CTech",
+              "published_at": "2026-10-30T07:09:00+00:00",
+              "source_country": null,
+              "language": "English",
+              "reliability": 2,
+              "discovery_sources": [
+                "Google News RSS"
+              ],
+              "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+            }
+          ],
+          "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5Y05FNGdTTklnN1RoMFlmUTNzNVo4RXZFZ1ZrOEd0Ujd5VHM5bDJMZXNVcXVCUGJjQnZzdWotaXpXSXEtT24tV0FxQXc5TzFuUUdQSEJmYVJvdDFKcldHY2ZxLTBfZFk?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-16T02:47:04+00:00",
+          "http_status": 200,
+          "date_basis": "RSS publication date",
           "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
+          "link_type": "Google News redirect — publisher URL unresolved"
         }
       ],
       "reported_claims": [
@@ -8190,6 +8331,11 @@
           "text": "Intel’s $600 million question: How the Kiryat Gat explosion hit its forecast - CTech",
           "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5Y05FNGdTTklnN1RoMFlmUTNzNVo4RXZFZ1ZrOEd0Ujd5VHM5bDJMZXNVcXVCUGJjQnZzdWotaXpXSXEtT24tV0FxQXc5TzFuUUdQSEJmYVJvdDFKcldHY2ZxLTBfZFk?oc=5",
           "status": "Source-reported; not independently verified"
+        },
+        {
+          "text": "Intel’s $600 million question: How the Kiryat Gat explosion hit its forecast CTech",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5Y05FNGdTTklnN1RoMFlmUTNzNVo4RXZFZ1ZrOEd0Ujd5VHM5bDJMZXNVcXVCUGJjQnZzdWotaXpXSXEtT24tV0FxQXc5TzFuUUdQSEJmYVJvdDFKcldHY2ZxLTBfZFk?oc=5",
+          "status": "Source description; not independently verified"
         }
       ],
       "reported_consequences": [],
@@ -8332,17 +8478,24 @@
     {
       "incident_id": "PSI-2026-0475",
       "title": "Intel shares plunge as Israel factory blast compounds weak outlook - CTech",
-      "status": "Active",
-      "reported_at": "2026-10-29T20:24:00+00:00",
+      "status": "Updated",
+      "reported_at": "2026-10-29T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-11-02T02:32:55+00:00",
-      "last_updated": "2026-11-02T02:32:55+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
       "change_history": [
         {
           "timestamp": "2026-11-02T02:32:55+00:00",
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "updated",
+          "changes": [
+            "Source metadata updated; previous version retained"
           ]
         }
       ],
@@ -8360,18 +8513,37 @@
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lY05iRTNuNHVRNnQ0ZlFIdmc3Um10ZmRXZ1FkbFZDZDF3WnhTWHNEaDJuTHdiWGF2ZnRxdV85OTFZNWY1a1lVcDVZOXNNWUhZZElvSEhaSFVfV3M1R1BRVjM4QmczaU0?oc=5",
           "domain": "calcalistech.com",
           "source_name": "CTech",
-          "published_at": "2026-10-29T20:24:00+00:00",
+          "published_at": "2026-10-29T07:00:00+00:00",
           "source_country": null,
           "language": "English",
           "reliability": 2,
           "discovery_sources": [
             "Google News RSS"
           ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+          "description": "Intel shares plunge as Israel factory blast compounds weak outlook CTech",
+          "versions": [
+            {
+              "title": "Intel shares plunge as Israel factory blast compounds weak outlook - CTech",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lY05iRTNuNHVRNnQ0ZlFIdmc3Um10ZmRXZ1FkbFZDZDF3WnhTWHNEaDJuTHdiWGF2ZnRxdV85OTFZNWY1a1lVcDVZOXNNWUhZZElvSEhaSFVfV3M1R1BRVjM4QmczaU0?oc=5",
+              "domain": "calcalistech.com",
+              "source_name": "CTech",
+              "published_at": "2026-10-29T20:24:00+00:00",
+              "source_country": null,
+              "language": "English",
+              "reliability": 2,
+              "discovery_sources": [
+                "Google News RSS"
+              ],
+              "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+            }
+          ],
+          "discovery_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lY05iRTNuNHVRNnQ0ZlFIdmc3Um10ZmRXZ1FkbFZDZDF3WnhTWHNEaDJuTHdiWGF2ZnRxdV85OTFZNWY1a1lVcDVZOXNNWUhZZElvSEhaSFVfV3M1R1BRVjM4QmczaU0?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-16T02:47:04+00:00",
+          "http_status": 200,
+          "date_basis": "RSS publication date",
           "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
+          "link_type": "Google News redirect — publisher URL unresolved"
         }
       ],
       "reported_claims": [
@@ -8379,6 +8551,11 @@
           "text": "Intel shares plunge as Israel factory blast compounds weak outlook - CTech",
           "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lY05iRTNuNHVRNnQ0ZlFIdmc3Um10ZmRXZ1FkbFZDZDF3WnhTWHNEaDJuTHdiWGF2ZnRxdV85OTFZNWY1a1lVcDVZOXNNWUhZZElvSEhaSFVfV3M1R1BRVjM4QmczaU0?oc=5",
           "status": "Source-reported; not independently verified"
+        },
+        {
+          "text": "Intel shares plunge as Israel factory blast compounds weak outlook CTech",
+          "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lY05iRTNuNHVRNnQ0ZlFIdmc3Um10ZmRXZ1FkbFZDZDF3WnhTWHNEaDJuTHdiWGF2ZnRxdV85OTFZNWY1a1lVcDVZOXNNWUhZZElvSEhaSFVfV3M1R1BRVjM4QmczaU0?oc=5",
+          "status": "Source description; not independently verified"
         }
       ],
       "reported_consequences": [],
@@ -8941,7 +9118,7 @@
     {
       "incident_id": "PSI-2026-0476",
       "title": "Worker dies after explosion at Intel’s Kiryat Gat plant - CTech",
-      "status": "Updated",
+      "status": "Active",
       "reported_at": "2026-10-14T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-11-02T02:32:55+00:00",
@@ -10806,16 +10983,16 @@
       "window_basis": "Publication/discovery date proxy — incident date unknown"
     },
     {
-      "incident_id": "PSI-2026-0200",
-      "title": "Chemical Delivery Pumps Market To Hit Index 193 by 2035 on Semiconductor Fab Buildout - News and Statistics - IndexBox",
-      "status": "Active",
-      "reported_at": "2026-08-15T21:56:19+00:00",
+      "incident_id": "PSI-2026-0532",
+      "title": "Drone Strike Sparks Fire at One of Russia’s Largest Petrochemical Plants 800 Miles From Ukraine - UNITED24 Media",
+      "status": "New",
+      "reported_at": "2026-11-15T10:09:50+00:00",
       "incident_date": null,
-      "first_detected": "2026-08-16T23:34:38+00:00",
-      "last_updated": "2026-08-16T23:34:38+00:00",
+      "first_detected": "2026-11-16T02:45:29+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
       "change_history": [
         {
-          "timestamp": "2026-08-16T23:34:38+00:00",
+          "timestamp": "2026-11-16T02:45:29+00:00",
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
@@ -10825,36 +11002,46 @@
       "scores": {
         "source_reliability": 2,
         "process_safety_relevance": 1,
-        "semiconductor_relevance": 2,
-        "severity_potential": 0,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
         "confidence": 2,
-        "watch_score": 1.3
+        "watch_score": 1.25
       },
       "sources": [
         {
-          "title": "Chemical Delivery Pumps Market To Hit Index 193 by 2035 on Semiconductor Fab Buildout - News and Statistics - IndexBox",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlY2U0ZPLUtpRWtLTjdsQnM5WVpJUWhDT2p4R2xiMm9UY1h6c2NLNzdNSTFzWXZQeG9BYjlpVS11RUdmUk1Xam9ScEtiVkg3U1JaWjd5TnlrSXpIUjNGc3FwYkQxUFdfdTVRajZEQzZQU3M1bFhBRlkzTVAyUzk5a2hOaDdYM1NveXJuM09udVRFeWs0NDFuczBIWmg5WVFlbVh4WkVWRXRod1pldjljSzBOWGc1bDdD?oc=5",
-          "domain": "indexbox.io",
-          "source_name": "IndexBox",
-          "published_at": "2026-08-15T21:56:19+00:00",
+          "title": "Drone Strike Sparks Fire at One of Russia’s Largest Petrochemical Plants 800 Miles From Ukraine - UNITED24 Media",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLUVvTnlEUEFtN0JxeWRkTjVqZC12MXU4S1lFVzEyT0laemM0aGV4WmppQXpOcmNQYk8wSWV5VHk2dWVGcUlJWURiV0xzamtnMEZGM3NXakJKQV9nZmhPVlo3c2xiQVZpMkVEQXNxaUQ0cFBtbmRwc2tkV016ZU55c2xVT1VQbW00eHlhYkZpT0ZPMm0xYmNCSDhPaVlzRzVySXJFdU9OVEJSMWJ5TGlsSlgyZkEzdnNaYU9URWpmSDV5bG9hU2MzOEpSYklWMDJuOWQ2YzlEV0I?oc=5",
+          "original_url": null,
+          "discovery_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLUVvTnlEUEFtN0JxeWRkTjVqZC12MXU4S1lFVzEyT0laemM0aGV4WmppQXpOcmNQYk8wSWV5VHk2dWVGcUlJWURiV0xzamtnMEZGM3NXakJKQV9nZmhPVlo3c2xiQVZpMkVEQXNxaUQ0cFBtbmRwc2tkV016ZU55c2xVT1VQbW00eHlhYkZpT0ZPMm0xYmNCSDhPaVlzRzVySXJFdU9OVEJSMWJ5TGlsSlgyZkEzdnNaYU9URWpmSDV5bG9hU2MzOEpSYklWMDJuOWQ2YzlEV0I?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-16T02:47:43+00:00",
+          "http_status": 200,
+          "domain": "united24media.com",
+          "source_name": "UNITED24 Media",
+          "published_at": "2026-11-15T10:09:50+00:00",
+          "updated_at": null,
+          "discovered_at": null,
+          "date_basis": "RSS publication date",
           "source_country": null,
           "language": "English",
           "reliability": 2,
           "discovery_sources": [
             "Google News RSS"
           ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-          "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
+          "description": "Drone Strike Sparks Fire at One of Russia’s Largest Petrochemical Plants 800 Miles From Ukraine UNITED24 Media",
+          "link_type": "Google News redirect — publisher URL unresolved"
         }
       ],
       "reported_claims": [
         {
-          "text": "Chemical Delivery Pumps Market To Hit Index 193 by 2035 on Semiconductor Fab Buildout - News and Statistics - IndexBox",
-          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlY2U0ZPLUtpRWtLTjdsQnM5WVpJUWhDT2p4R2xiMm9UY1h6c2NLNzdNSTFzWXZQeG9BYjlpVS11RUdmUk1Xam9ScEtiVkg3U1JaWjd5TnlrSXpIUjNGc3FwYkQxUFdfdTVRajZEQzZQU3M1bFhBRlkzTVAyUzk5a2hOaDdYM1NveXJuM09udVRFeWs0NDFuczBIWmg5WVFlbVh4WkVWRXRod1pldjljSzBOWGc1bDdD?oc=5",
+          "text": "Drone Strike Sparks Fire at One of Russia’s Largest Petrochemical Plants 800 Miles From Ukraine - UNITED24 Media",
+          "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLUVvTnlEUEFtN0JxeWRkTjVqZC12MXU4S1lFVzEyT0laemM0aGV4WmppQXpOcmNQYk8wSWV5VHk2dWVGcUlJWURiV0xzamtnMEZGM3NXakJKQV9nZmhPVlo3c2xiQVZpMkVEQXNxaUQ0cFBtbmRwc2tkV016ZU55c2xVT1VQbW00eHlhYkZpT0ZPMm0xYmNCSDhPaVlzRzVySXJFdU9OVEJSMWJ5TGlsSlgyZkEzdnNaYU9URWpmSDV5bG9hU2MzOEpSYklWMDJuOWQ2YzlEV0I?oc=5",
           "status": "Source-reported; not independently verified"
+        },
+        {
+          "text": "Drone Strike Sparks Fire at One of Russia’s Largest Petrochemical Plants 800 Miles From Ukraine UNITED24 Media",
+          "source_url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLUVvTnlEUEFtN0JxeWRkTjVqZC12MXU4S1lFVzEyT0laemM0aGV4WmppQXpOcmNQYk8wSWV5VHk2dWVGcUlJWURiV0xzamtnMEZGM3NXakJKQV9nZmhPVlo3c2xiQVZpMkVEQXNxaUQ0cFBtbmRwc2tkV016ZU55c2xVT1VQbW00eHlhYkZpT0ZPMm0xYmNCSDhPaVlzRzVySXJFdU9OVEJSMWJ5TGlsSlgyZkEzdnNaYU9URWpmSDV5bG9hU2MzOEpSYklWMDJuOWQ2YzlEV0I?oc=5",
+          "status": "Source description; not independently verified"
         }
       ],
       "reported_consequences": [],
@@ -10864,30 +11051,32 @@
       "confirmed_facts": [],
       "tier": "Not assigned — methodology and evidence required",
       "screening": {
-        "decision": "Out of scope",
-        "reason": "Business/investment coverage without a physical incident",
-        "stream": null
+        "decision": "Retain",
+        "reason": "Physical incident signal with industrial context; verification required",
+        "stream": "Cross-Industry"
       },
-      "stream": "Semiconductor",
+      "stream": "Cross-Industry",
       "review_status": "Needs review",
-      "legacy_review_status": "Under Review",
+      "legacy_review_status": "Needs review",
       "legacy_status_note": null,
-      "potential_lessons": [],
+      "potential_lessons": [
+        "Consider the relevance of ignition control, hazardous inventory, equipment integrity and emergency response to fab operations."
+      ],
       "possible_duplicates": [],
       "manual_review": null,
       "window_basis": "Publication/discovery date proxy — incident date unknown"
     },
     {
-      "incident_id": "PSI-2026-0201",
-      "title": "Coalescing Gas Filters Market To Nearly Double by 2035 on Semiconductor Fab Expansion - News and Statistics - IndexBox",
-      "status": "Active",
-      "reported_at": "2026-08-15T17:01:28+00:00",
+      "incident_id": "PSI-2026-0533",
+      "title": "Drones attack Russia’s Nizhnekamsk as fire breaks out at major petrochemical plant - The New Voice of Ukraine",
+      "status": "New",
+      "reported_at": "2026-11-15T09:35:00+00:00",
       "incident_date": null,
-      "first_detected": "2026-08-16T23:34:38+00:00",
-      "last_updated": "2026-08-16T23:34:38+00:00",
+      "first_detected": "2026-11-16T02:45:29+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
       "change_history": [
         {
-          "timestamp": "2026-08-16T23:34:38+00:00",
+          "timestamp": "2026-11-16T02:45:29+00:00",
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
@@ -10897,36 +11086,46 @@
       "scores": {
         "source_reliability": 2,
         "process_safety_relevance": 1,
-        "semiconductor_relevance": 2,
-        "severity_potential": 0,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
         "confidence": 2,
-        "watch_score": 1.3
+        "watch_score": 1.25
       },
       "sources": [
         {
-          "title": "Coalescing Gas Filters Market To Nearly Double by 2035 on Semiconductor Fab Expansion - News and Statistics - IndexBox",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTXVoNTlMeDRZNmtFcXllc2NKQ3ZYS2ZYLVBaT2YxU0l0Yy0yeFdjRVZOa005X0FOeTJlTlJodGU5a3hVa3dZVW55emo0dUw0X3lPSWlCZ0RGdThGRUhLam1qMWlhTmlwUVJwTjB5akRGcHUwQTJLM2lpMTZXamtlYTVCX0VVQ29NelZuQjIwbGJ6UjNQV0tlU01aZ2N0WmZyUFBQRFV6VFBfMGRiRkhVUE9wVEFxTHZ3SERwd1U2NG9TYkV0RDd2dkJwSElKM2ZFSzY4NjNEVktFYUVubkE?oc=5",
-          "domain": "indexbox.io",
-          "source_name": "IndexBox",
-          "published_at": "2026-08-15T17:01:28+00:00",
+          "title": "Drones attack Russia’s Nizhnekamsk as fire breaks out at major petrochemical plant - The New Voice of Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeThvUXBIWjRFZE11V292Nl9DNmJfOFViY0JMYUgxcUNlRVFGVjRsVi11cURiX0sza3pIMDUwV1FoRzAzSFA0aUc0NnkzdDRGb1dGY1JnT1pLcHh2Z2ZNSWJLMmFjMnJ3MXZ2OTU5UnE3Z3kwWE1SN1dueUxVbEFvQzZ5Szdvd2dNUzJuSFJSaDVZeGdHMmJ5UVFXSXZmRjVjVXliMWtKaTZ6U1FXb1JxMklBV0tUTUZSUjFtN1Fxd2N0WTRfWkpkYXRuYWzSAcgBQVVfeXFMTkVYUXQ1QUREYXVZbk12ZGM0dkVkdE41MTFVT0xQQkY2bEU1ZEVrWEdvREU0WUJOclAyR0dvU2pyaWZsVFczdXFmSlBjaHFhRWxPZ1E2UU9LUzJPSFJWR3hUVFhwWVJSamplemIwaXprQS1lVjNwMVp3ek1QX25FR0RROWZOSGEwWEJOOXU0dkpKSkxtRVdtSjJGUG8yc21SVHMtWGh6Q3JyRzdMck10THpBNjkyNkdEdFhOLXczNzhWT21YWDNWU2c?oc=5",
+          "original_url": null,
+          "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeThvUXBIWjRFZE11V292Nl9DNmJfOFViY0JMYUgxcUNlRVFGVjRsVi11cURiX0sza3pIMDUwV1FoRzAzSFA0aUc0NnkzdDRGb1dGY1JnT1pLcHh2Z2ZNSWJLMmFjMnJ3MXZ2OTU5UnE3Z3kwWE1SN1dueUxVbEFvQzZ5Szdvd2dNUzJuSFJSaDVZeGdHMmJ5UVFXSXZmRjVjVXliMWtKaTZ6U1FXb1JxMklBV0tUTUZSUjFtN1Fxd2N0WTRfWkpkYXRuYWzSAcgBQVVfeXFMTkVYUXQ1QUREYXVZbk12ZGM0dkVkdE41MTFVT0xQQkY2bEU1ZEVrWEdvREU0WUJOclAyR0dvU2pyaWZsVFczdXFmSlBjaHFhRWxPZ1E2UU9LUzJPSFJWR3hUVFhwWVJSamplemIwaXprQS1lVjNwMVp3ek1QX25FR0RROWZOSGEwWEJOOXU0dkpKSkxtRVdtSjJGUG8yc21SVHMtWGh6Q3JyRzdMck10THpBNjkyNkdEdFhOLXczNzhWT21YWDNWU2c?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-16T02:47:43+00:00",
+          "http_status": 200,
+          "domain": "english.nv.ua",
+          "source_name": "The New Voice of Ukraine",
+          "published_at": "2026-11-15T09:35:00+00:00",
+          "updated_at": null,
+          "discovered_at": null,
+          "date_basis": "RSS publication date",
           "source_country": null,
           "language": "English",
           "reliability": 2,
           "discovery_sources": [
             "Google News RSS"
           ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-          "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
+          "description": "Drones attack Russia’s Nizhnekamsk as fire breaks out at major petrochemical plant The New Voice of Ukraine",
+          "link_type": "Google News redirect — publisher URL unresolved"
         }
       ],
       "reported_claims": [
         {
-          "text": "Coalescing Gas Filters Market To Nearly Double by 2035 on Semiconductor Fab Expansion - News and Statistics - IndexBox",
-          "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTXVoNTlMeDRZNmtFcXllc2NKQ3ZYS2ZYLVBaT2YxU0l0Yy0yeFdjRVZOa005X0FOeTJlTlJodGU5a3hVa3dZVW55emo0dUw0X3lPSWlCZ0RGdThGRUhLam1qMWlhTmlwUVJwTjB5akRGcHUwQTJLM2lpMTZXamtlYTVCX0VVQ29NelZuQjIwbGJ6UjNQV0tlU01aZ2N0WmZyUFBQRFV6VFBfMGRiRkhVUE9wVEFxTHZ3SERwd1U2NG9TYkV0RDd2dkJwSElKM2ZFSzY4NjNEVktFYUVubkE?oc=5",
+          "text": "Drones attack Russia’s Nizhnekamsk as fire breaks out at major petrochemical plant - The New Voice of Ukraine",
+          "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeThvUXBIWjRFZE11V292Nl9DNmJfOFViY0JMYUgxcUNlRVFGVjRsVi11cURiX0sza3pIMDUwV1FoRzAzSFA0aUc0NnkzdDRGb1dGY1JnT1pLcHh2Z2ZNSWJLMmFjMnJ3MXZ2OTU5UnE3Z3kwWE1SN1dueUxVbEFvQzZ5Szdvd2dNUzJuSFJSaDVZeGdHMmJ5UVFXSXZmRjVjVXliMWtKaTZ6U1FXb1JxMklBV0tUTUZSUjFtN1Fxd2N0WTRfWkpkYXRuYWzSAcgBQVVfeXFMTkVYUXQ1QUREYXVZbk12ZGM0dkVkdE41MTFVT0xQQkY2bEU1ZEVrWEdvREU0WUJOclAyR0dvU2pyaWZsVFczdXFmSlBjaHFhRWxPZ1E2UU9LUzJPSFJWR3hUVFhwWVJSamplemIwaXprQS1lVjNwMVp3ek1QX25FR0RROWZOSGEwWEJOOXU0dkpKSkxtRVdtSjJGUG8yc21SVHMtWGh6Q3JyRzdMck10THpBNjkyNkdEdFhOLXczNzhWT21YWDNWU2c?oc=5",
           "status": "Source-reported; not independently verified"
+        },
+        {
+          "text": "Drones attack Russia’s Nizhnekamsk as fire breaks out at major petrochemical plant The New Voice of Ukraine",
+          "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeThvUXBIWjRFZE11V292Nl9DNmJfOFViY0JMYUgxcUNlRVFGVjRsVi11cURiX0sza3pIMDUwV1FoRzAzSFA0aUc0NnkzdDRGb1dGY1JnT1pLcHh2Z2ZNSWJLMmFjMnJ3MXZ2OTU5UnE3Z3kwWE1SN1dueUxVbEFvQzZ5Szdvd2dNUzJuSFJSaDVZeGdHMmJ5UVFXSXZmRjVjVXliMWtKaTZ6U1FXb1JxMklBV0tUTUZSUjFtN1Fxd2N0WTRfWkpkYXRuYWzSAcgBQVVfeXFMTkVYUXQ1QUREYXVZbk12ZGM0dkVkdE41MTFVT0xQQkY2bEU1ZEVrWEdvREU0WUJOclAyR0dvU2pyaWZsVFczdXFmSlBjaHFhRWxPZ1E2UU9LUzJPSFJWR3hUVFhwWVJSamplemIwaXprQS1lVjNwMVp3ek1QX25FR0RROWZOSGEwWEJOOXU0dkpKSkxtRVdtSjJGUG8yc21SVHMtWGh6Q3JyRzdMck10THpBNjkyNkdEdFhOLXczNzhWT21YWDNWU2c?oc=5",
+          "status": "Source description; not independently verified"
         }
       ],
       "reported_consequences": [],
@@ -10936,30 +11135,32 @@
       "confirmed_facts": [],
       "tier": "Not assigned — methodology and evidence required",
       "screening": {
-        "decision": "Out of scope",
-        "reason": "Business/investment coverage without a physical incident",
-        "stream": null
+        "decision": "Retain",
+        "reason": "Physical incident signal with industrial context; verification required",
+        "stream": "Cross-Industry"
       },
-      "stream": "Semiconductor",
+      "stream": "Cross-Industry",
       "review_status": "Needs review",
-      "legacy_review_status": "Under Review",
+      "legacy_review_status": "Needs review",
       "legacy_status_note": null,
-      "potential_lessons": [],
+      "potential_lessons": [
+        "Consider the relevance of ignition control, hazardous inventory, equipment integrity and emergency response to fab operations."
+      ],
       "possible_duplicates": [],
       "manual_review": null,
       "window_basis": "Publication/discovery date proxy — incident date unknown"
     },
     {
-      "incident_id": "PSI-2026-0202",
-      "title": "Chemical-Resistant Grouts Market Semiconductor Fab Expansion Drives 4.8% CAGR to 2035 - News and Statistics - IndexBox",
-      "status": "Active",
-      "reported_at": "2026-08-15T15:46:23+00:00",
+      "incident_id": "PSI-2026-0534",
+      "title": "Petrochemical Plant in Nizhnekamsk Catches Fire After Drone Attack - Мілітарний",
+      "status": "New",
+      "reported_at": "2026-11-15T07:28:52+00:00",
       "incident_date": null,
-      "first_detected": "2026-08-16T23:34:38+00:00",
-      "last_updated": "2026-08-16T23:34:38+00:00",
+      "first_detected": "2026-11-16T02:45:29+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
       "change_history": [
         {
-          "timestamp": "2026-08-16T23:34:38+00:00",
+          "timestamp": "2026-11-16T02:45:29+00:00",
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
@@ -10969,36 +11170,46 @@
       "scores": {
         "source_reliability": 2,
         "process_safety_relevance": 1,
-        "semiconductor_relevance": 2,
-        "severity_potential": 0,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
         "confidence": 2,
-        "watch_score": 1.3
+        "watch_score": 1.25
       },
       "sources": [
         {
-          "title": "Chemical-Resistant Grouts Market Semiconductor Fab Expansion Drives 4.8% CAGR to 2035 - News and Statistics - IndexBox",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFVmRzNqalNoeXBJS3pXd0gtZ1JuZ2dkNjFsdHc5blN6UlpaZzhZam1DQzNmaTBER0x1V0JRRjI3eXVMRzhsQmNBbEkzUTVtbWI1N1h0ckJpV01ra1BiNlZwR2I5VEFsdFp5Ujk4bC0tMmV2cy1rNi1XalNfOFpLSmpmeng5OVZwdnpwN211dkxucEJhdHZ5elpRTlZUZGtXeXJNa3FZNG1pU2ZGeXRRYmYxSEZBbkV5ZlhiRXhNaw?oc=5",
-          "domain": "indexbox.io",
-          "source_name": "IndexBox",
-          "published_at": "2026-08-15T15:46:23+00:00",
+          "title": "Petrochemical Plant in Nizhnekamsk Catches Fire After Drone Attack - Мілітарний",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcC02MmlEUEtWVjhkYkd4MXhfV3pNYjFZRGhKVWJ3d3VqOVlNVzVPbTc3ejc5UVZ4TlZuVHd5SkNlWFJtZmI2MEhjbk1ac0ZzTGx0dWhjdkNNUE85N1hNNW9IS1YyUjRGVkZTTE1McnhIR3RGNzZyYlpkQ2lXRVBJMkRWOEY2Q09TWVp5NGtFQW0wZjB4Zi1qcjdYN1k2ams?oc=5",
+          "original_url": null,
+          "discovery_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcC02MmlEUEtWVjhkYkd4MXhfV3pNYjFZRGhKVWJ3d3VqOVlNVzVPbTc3ejc5UVZ4TlZuVHd5SkNlWFJtZmI2MEhjbk1ac0ZzTGx0dWhjdkNNUE85N1hNNW9IS1YyUjRGVkZTTE1McnhIR3RGNzZyYlpkQ2lXRVBJMkRWOEY2Q09TWVp5NGtFQW0wZjB4Zi1qcjdYN1k2ams?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-16T02:47:43+00:00",
+          "http_status": 200,
+          "domain": "militarnyi.com",
+          "source_name": "Мілітарний",
+          "published_at": "2026-11-15T07:28:52+00:00",
+          "updated_at": null,
+          "discovered_at": null,
+          "date_basis": "RSS publication date",
           "source_country": null,
           "language": "English",
           "reliability": 2,
           "discovery_sources": [
             "Google News RSS"
           ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-          "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
+          "description": "Petrochemical Plant in Nizhnekamsk Catches Fire After Drone Attack Мілітарний",
+          "link_type": "Google News redirect — publisher URL unresolved"
         }
       ],
       "reported_claims": [
         {
-          "text": "Chemical-Resistant Grouts Market Semiconductor Fab Expansion Drives 4.8% CAGR to 2035 - News and Statistics - IndexBox",
-          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFVmRzNqalNoeXBJS3pXd0gtZ1JuZ2dkNjFsdHc5blN6UlpaZzhZam1DQzNmaTBER0x1V0JRRjI3eXVMRzhsQmNBbEkzUTVtbWI1N1h0ckJpV01ra1BiNlZwR2I5VEFsdFp5Ujk4bC0tMmV2cy1rNi1XalNfOFpLSmpmeng5OVZwdnpwN211dkxucEJhdHZ5elpRTlZUZGtXeXJNa3FZNG1pU2ZGeXRRYmYxSEZBbkV5ZlhiRXhNaw?oc=5",
+          "text": "Petrochemical Plant in Nizhnekamsk Catches Fire After Drone Attack - Мілітарний",
+          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcC02MmlEUEtWVjhkYkd4MXhfV3pNYjFZRGhKVWJ3d3VqOVlNVzVPbTc3ejc5UVZ4TlZuVHd5SkNlWFJtZmI2MEhjbk1ac0ZzTGx0dWhjdkNNUE85N1hNNW9IS1YyUjRGVkZTTE1McnhIR3RGNzZyYlpkQ2lXRVBJMkRWOEY2Q09TWVp5NGtFQW0wZjB4Zi1qcjdYN1k2ams?oc=5",
           "status": "Source-reported; not independently verified"
+        },
+        {
+          "text": "Petrochemical Plant in Nizhnekamsk Catches Fire After Drone Attack Мілітарний",
+          "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcC02MmlEUEtWVjhkYkd4MXhfV3pNYjFZRGhKVWJ3d3VqOVlNVzVPbTc3ejc5UVZ4TlZuVHd5SkNlWFJtZmI2MEhjbk1ac0ZzTGx0dWhjdkNNUE85N1hNNW9IS1YyUjRGVkZTTE1McnhIR3RGNzZyYlpkQ2lXRVBJMkRWOEY2Q09TWVp5NGtFQW0wZjB4Zi1qcjdYN1k2ams?oc=5",
+          "status": "Source description; not independently verified"
         }
       ],
       "reported_consequences": [],
@@ -11008,30 +11219,32 @@
       "confirmed_facts": [],
       "tier": "Not assigned — methodology and evidence required",
       "screening": {
-        "decision": "Out of scope",
-        "reason": "Business/investment coverage without a physical incident",
-        "stream": null
+        "decision": "Retain",
+        "reason": "Physical incident signal with industrial context; verification required",
+        "stream": "Cross-Industry"
       },
-      "stream": "Semiconductor",
+      "stream": "Cross-Industry",
       "review_status": "Needs review",
-      "legacy_review_status": "Under Review",
+      "legacy_review_status": "Needs review",
       "legacy_status_note": null,
-      "potential_lessons": [],
+      "potential_lessons": [
+        "Consider the relevance of ignition control, hazardous inventory, equipment integrity and emergency response to fab operations."
+      ],
       "possible_duplicates": [],
       "manual_review": null,
       "window_basis": "Publication/discovery date proxy — incident date unknown"
     },
     {
-      "incident_id": "PSI-2026-0203",
-      "title": "Bulk Inline Gas Purifiers Market Growth Driven by Sub-10nm Semiconductor Fabs Through 2035 - News and Statistics - IndexBox",
-      "status": "Active",
-      "reported_at": "2026-08-15T11:56:22+00:00",
+      "incident_id": "PSI-2026-0535",
+      "title": "Drone attack on Russia's Tatarstan causes fire at one of Europe's largest petrochemical plants – photo - Українська правда",
+      "status": "New",
+      "reported_at": "2026-11-15T05:51:00+00:00",
       "incident_date": null,
-      "first_detected": "2026-08-16T23:34:38+00:00",
-      "last_updated": "2026-08-16T23:34:38+00:00",
+      "first_detected": "2026-11-16T02:45:29+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
       "change_history": [
         {
-          "timestamp": "2026-08-16T23:34:38+00:00",
+          "timestamp": "2026-11-16T02:45:29+00:00",
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
@@ -11041,36 +11254,46 @@
       "scores": {
         "source_reliability": 2,
         "process_safety_relevance": 1,
-        "semiconductor_relevance": 2,
-        "severity_potential": 0,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
         "confidence": 2,
-        "watch_score": 1.3
+        "watch_score": 1.25
       },
       "sources": [
         {
-          "title": "Bulk Inline Gas Purifiers Market Growth Driven by Sub-10nm Semiconductor Fabs Through 2035 - News and Statistics - IndexBox",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMVFsMVlxeDZOZXZ3SHk1OTNSQktFNmVqY0Y1S2FmMkhYQ0Z0ZUpoQTJxcU1mZlpVVDBaV1R4aDh4RHBSMUdELXBXcndsMUtzTGNaUnN3aVoxaEM1aU9hRnh6UkdDOWdib3BvR0JRaDkyLTRNWlZtVkt6R29sZVdSa1ctX21XMkhncEtiNlp0cTRnYjNyRkdrQ3h1bG5OMHVTWXdlY0UxMjNJYnlIT3gwLWZsU0M?oc=5",
-          "domain": "indexbox.io",
-          "source_name": "IndexBox",
-          "published_at": "2026-08-15T11:56:22+00:00",
+          "title": "Drone attack on Russia's Tatarstan causes fire at one of Europe's largest petrochemical plants – photo - Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwbVlfdVF4MWY0bHp6Q0ZhLUlzdkw4WmxaWjhNVGZlU1pCWXNySjR6LTJsbUJLN01DQUVkYmZ6V3ZSRVRJQjBVM3h0azRWSkRmTFhWNEV2TVFIb0RJVXJFRDgzRFTSAXBBVV95cUxPdlJLck9Pd3lDcE1oTXJNSDR4MlhGZFB5Y0RkVHdSRW5GVG1CckdPM3Z5THdaRXhqcm50dTlaOWwyVkhKNVFEeGtEMjN4aFhsN3JTVGdoYXBwcDZvQjJZLVFYV3loM2RWM3FOMFFTeDRs?oc=5",
+          "original_url": null,
+          "discovery_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwbVlfdVF4MWY0bHp6Q0ZhLUlzdkw4WmxaWjhNVGZlU1pCWXNySjR6LTJsbUJLN01DQUVkYmZ6V3ZSRVRJQjBVM3h0azRWSkRmTFhWNEV2TVFIb0RJVXJFRDgzRFTSAXBBVV95cUxPdlJLck9Pd3lDcE1oTXJNSDR4MlhGZFB5Y0RkVHdSRW5GVG1CckdPM3Z5THdaRXhqcm50dTlaOWwyVkhKNVFEeGtEMjN4aFhsN3JTVGdoYXBwcDZvQjJZLVFYV3loM2RWM3FOMFFTeDRs?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-16T02:47:43+00:00",
+          "http_status": 200,
+          "domain": "pravda.com.ua",
+          "source_name": "Українська правда",
+          "published_at": "2026-11-15T05:51:00+00:00",
+          "updated_at": null,
+          "discovered_at": null,
+          "date_basis": "RSS publication date",
           "source_country": null,
           "language": "English",
           "reliability": 2,
           "discovery_sources": [
             "Google News RSS"
           ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-          "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
+          "description": "Drone attack on Russia's Tatarstan causes fire at one of Europe's largest petrochemical plants – photo Українська правда",
+          "link_type": "Google News redirect — publisher URL unresolved"
         }
       ],
       "reported_claims": [
         {
-          "text": "Bulk Inline Gas Purifiers Market Growth Driven by Sub-10nm Semiconductor Fabs Through 2035 - News and Statistics - IndexBox",
-          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMVFsMVlxeDZOZXZ3SHk1OTNSQktFNmVqY0Y1S2FmMkhYQ0Z0ZUpoQTJxcU1mZlpVVDBaV1R4aDh4RHBSMUdELXBXcndsMUtzTGNaUnN3aVoxaEM1aU9hRnh6UkdDOWdib3BvR0JRaDkyLTRNWlZtVkt6R29sZVdSa1ctX21XMkhncEtiNlp0cTRnYjNyRkdrQ3h1bG5OMHVTWXdlY0UxMjNJYnlIT3gwLWZsU0M?oc=5",
+          "text": "Drone attack on Russia's Tatarstan causes fire at one of Europe's largest petrochemical plants – photo - Українська правда",
+          "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwbVlfdVF4MWY0bHp6Q0ZhLUlzdkw4WmxaWjhNVGZlU1pCWXNySjR6LTJsbUJLN01DQUVkYmZ6V3ZSRVRJQjBVM3h0azRWSkRmTFhWNEV2TVFIb0RJVXJFRDgzRFTSAXBBVV95cUxPdlJLck9Pd3lDcE1oTXJNSDR4MlhGZFB5Y0RkVHdSRW5GVG1CckdPM3Z5THdaRXhqcm50dTlaOWwyVkhKNVFEeGtEMjN4aFhsN3JTVGdoYXBwcDZvQjJZLVFYV3loM2RWM3FOMFFTeDRs?oc=5",
           "status": "Source-reported; not independently verified"
+        },
+        {
+          "text": "Drone attack on Russia's Tatarstan causes fire at one of Europe's largest petrochemical plants – photo Українська правда",
+          "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwbVlfdVF4MWY0bHp6Q0ZhLUlzdkw4WmxaWjhNVGZlU1pCWXNySjR6LTJsbUJLN01DQUVkYmZ6V3ZSRVRJQjBVM3h0azRWSkRmTFhWNEV2TVFIb0RJVXJFRDgzRFTSAXBBVV95cUxPdlJLck9Pd3lDcE1oTXJNSDR4MlhGZFB5Y0RkVHdSRW5GVG1CckdPM3Z5THdaRXhqcm50dTlaOWwyVkhKNVFEeGtEMjN4aFhsN3JTVGdoYXBwcDZvQjJZLVFYV3loM2RWM3FOMFFTeDRs?oc=5",
+          "status": "Source description; not independently verified"
         }
       ],
       "reported_consequences": [],
@@ -11080,15 +11303,101 @@
       "confirmed_facts": [],
       "tier": "Not assigned — methodology and evidence required",
       "screening": {
-        "decision": "Out of scope",
-        "reason": "Business/investment coverage without a physical incident",
-        "stream": null
+        "decision": "Retain",
+        "reason": "Physical incident signal with industrial context; verification required",
+        "stream": "Cross-Industry"
       },
-      "stream": "Semiconductor",
+      "stream": "Cross-Industry",
       "review_status": "Needs review",
-      "legacy_review_status": "Under Review",
+      "legacy_review_status": "Needs review",
       "legacy_status_note": null,
-      "potential_lessons": [],
+      "potential_lessons": [
+        "Consider the relevance of ignition control, hazardous inventory, equipment integrity and emergency response to fab operations."
+      ],
+      "possible_duplicates": [],
+      "manual_review": null,
+      "window_basis": "Publication/discovery date proxy — incident date unknown"
+    },
+    {
+      "incident_id": "PSI-2026-0536",
+      "title": "Ukrainian Drone Attack Kills 4 Workers, Sparks Fire at Volgograd Oil Refinery - The Moscow Times",
+      "status": "New",
+      "reported_at": "2026-11-13T09:26:00+00:00",
+      "incident_date": null,
+      "first_detected": "2026-11-16T02:45:29+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
+      "change_history": [
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        }
+      ],
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "sources": [
+        {
+          "title": "Ukrainian Drone Attack Kills 4 Workers, Sparks Fire at Volgograd Oil Refinery - The Moscow Times",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcTVzYmZBZlpGQ1NrNzRkZzAzQTgyS09SUW1NbWpqNEdzMXNkd0RSb2NNWVdXaEt6RXdtMDR2UW9kSXJkUnF2MjFNVmZNTUYwRmZ1b0QwUi1QOG5FYzFKN1hONHpMb3lscnJmODhMa1gwMDRsXzA3VVpiRTZPQjZmSzFNOXJkYmw3SHpMZlkwcV85VTNUcXAtTG0tQXpZSXJUeFBjRTk1S21zYVZFWkcxUXhyR0VaUjdZcjRWeXRzcmdpTnM?oc=5",
+          "original_url": null,
+          "discovery_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcTVzYmZBZlpGQ1NrNzRkZzAzQTgyS09SUW1NbWpqNEdzMXNkd0RSb2NNWVdXaEt6RXdtMDR2UW9kSXJkUnF2MjFNVmZNTUYwRmZ1b0QwUi1QOG5FYzFKN1hONHpMb3lscnJmODhMa1gwMDRsXzA3VVpiRTZPQjZmSzFNOXJkYmw3SHpMZlkwcV85VTNUcXAtTG0tQXpZSXJUeFBjRTk1S21zYVZFWkcxUXhyR0VaUjdZcjRWeXRzcmdpTnM?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-16T02:47:43+00:00",
+          "http_status": 200,
+          "domain": "themoscowtimes.com",
+          "source_name": "The Moscow Times",
+          "published_at": "2026-11-13T09:26:00+00:00",
+          "updated_at": null,
+          "discovered_at": null,
+          "date_basis": "RSS publication date",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Ukrainian Drone Attack Kills 4 Workers, Sparks Fire at Volgograd Oil Refinery The Moscow Times",
+          "link_type": "Google News redirect — publisher URL unresolved"
+        }
+      ],
+      "reported_claims": [
+        {
+          "text": "Ukrainian Drone Attack Kills 4 Workers, Sparks Fire at Volgograd Oil Refinery - The Moscow Times",
+          "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcTVzYmZBZlpGQ1NrNzRkZzAzQTgyS09SUW1NbWpqNEdzMXNkd0RSb2NNWVdXaEt6RXdtMDR2UW9kSXJkUnF2MjFNVmZNTUYwRmZ1b0QwUi1QOG5FYzFKN1hONHpMb3lscnJmODhMa1gwMDRsXzA3VVpiRTZPQjZmSzFNOXJkYmw3SHpMZlkwcV85VTNUcXAtTG0tQXpZSXJUeFBjRTk1S21zYVZFWkcxUXhyR0VaUjdZcjRWeXRzcmdpTnM?oc=5",
+          "status": "Source-reported; not independently verified"
+        },
+        {
+          "text": "Ukrainian Drone Attack Kills 4 Workers, Sparks Fire at Volgograd Oil Refinery The Moscow Times",
+          "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcTVzYmZBZlpGQ1NrNzRkZzAzQTgyS09SUW1NbWpqNEdzMXNkd0RSb2NNWVdXaEt6RXdtMDR2UW9kSXJkUnF2MjFNVmZNTUYwRmZ1b0QwUi1QOG5FYzFKN1hONHpMb3lscnJmODhMa1gwMDRsXzA3VVpiRTZPQjZmSzFNOXJkYmw3SHpMZlkwcV85VTNUcXAtTG0tQXpZSXJUeFBjRTk1S21zYVZFWkcxUXhyR0VaUjdZcjRWeXRzcmdpTnM?oc=5",
+          "status": "Source description; not independently verified"
+        }
+      ],
+      "reported_consequences": [],
+      "preliminary_or_disputed": [],
+      "company_mentions": [],
+      "location_mentions": [],
+      "confirmed_facts": [],
+      "tier": "Not assigned — methodology and evidence required",
+      "screening": {
+        "decision": "Retain",
+        "reason": "Physical incident signal with industrial context; verification required",
+        "stream": "Cross-Industry"
+      },
+      "stream": "Cross-Industry",
+      "review_status": "Needs review",
+      "legacy_review_status": "Needs review",
+      "legacy_status_note": null,
+      "potential_lessons": [
+        "Consider the relevance of ignition control, hazardous inventory, equipment integrity and emergency response to fab operations."
+      ],
       "possible_duplicates": [],
       "manual_review": null,
       "window_basis": "Publication/discovery date proxy — incident date unknown"
@@ -11096,7 +11405,7 @@
     {
       "incident_id": "PSI-2026-0522",
       "title": "Drones Attack Oil Refinery in Russia’s Volgograd, Sparking Fire at Facility - Мілітарний",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-13T08:36:44+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -11180,7 +11489,7 @@
     {
       "incident_id": "PSI-2026-0523",
       "title": "Massive drone attack hits Russia's Volgograd, fire breaks out at oil refinery - VIDEO - Apa.az",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-13T05:31:00+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -11259,7 +11568,7 @@
     {
       "incident_id": "PSI-2026-0524",
       "title": "Honolulu firefighters extinguish refinery equipment fire in Kalihi - KITV",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-12T03:17:00+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -11343,7 +11652,7 @@
     {
       "incident_id": "PSI-2026-0525",
       "title": "Fire Breaks Out at Omsk Oil Refinery After Strikes - REFORM.news",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-11T15:19:36+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -11427,7 +11736,7 @@
     {
       "incident_id": "PSI-2026-0526",
       "title": "Ukrainian Drone Attack Sets Russia’s Major Kirishi Oil Refinery on Fire, Governor Says - ASHARQ AL-AWSAT English",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-10T10:05:57+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -11511,7 +11820,7 @@
     {
       "incident_id": "PSI-2026-0527",
       "title": "Russia Just Got Handed Another Refinery Fire: Ukraine Hit the Plant That Supplies St. Petersburg and Pulkovo Airport With Fuel, Again - National Security Journal",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-09T15:14:03+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -11595,7 +11904,7 @@
     {
       "incident_id": "PSI-2026-0528",
       "title": "Ukrainian Drone Attack Kills Woman, Sparks Fire at Leningrad Region Refinery - The Moscow Times",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-09T09:39:00+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -11679,7 +11988,7 @@
     {
       "incident_id": "PSI-2026-0529",
       "title": "Fire Erupts at Kirishi Oil Refinery in Russia’s Leningrad Region Following Ukrainian Drone Attack - Мілітарний",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-09T08:28:37+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -14639,17 +14948,24 @@
     {
       "incident_id": "PSI-2026-0450",
       "title": "Explosion shutters Venezuela’s second-largest oil refinery - Al Jazeera",
-      "status": "Active",
+      "status": "Updated",
       "reported_at": "2026-10-07T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-10-26T01:13:09+00:00",
-      "last_updated": "2026-10-26T01:13:09+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
       "change_history": [
         {
           "timestamp": "2026-10-26T01:13:09+00:00",
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "updated",
+          "changes": [
+            "Source metadata updated; previous version retained"
           ]
         }
       ],
@@ -14674,11 +14990,30 @@
           "discovery_sources": [
             "Google News RSS"
           ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+          "description": "Explosion shutters Venezuela’s second-largest oil refinery Al Jazeera",
+          "versions": [
+            {
+              "title": "Explosion shutters Venezuela’s second-largest oil refinery - Al Jazeera",
+              "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR1VnX20yTUlSS0syNlhJYVF3eXdTWk13Y2FmQVh5Z1l2WHUxVG1yYl9nUnQ5UGg5T0o1T0JYNEtXblZvcWJoYVFnU0VVaFh2UGVzUlQzMFRGbjJWc1dWZWlWTGVKVnRySlNSUkZHLXQzSlAxbjJSX1Y1Q1VvN1FpOVZlTGFZNzRyS1hfSVUyaWVFb1N0TThjUl90c0gzZmpPWGQzbVFzQlIyeWJn0gGyAUFVX3lxTE9tVFlsd0FuSng2TVNjYmp0TWZfOWkteUFrR1hsQ1lTb28yNGljWm9tRGR3a3NfQlAybnRUYzEteGw2Q1NMaTYxZU1TTDFCZmZ3Z2VJRUxjVjNpZWE4UWJCZktJdkpsaF9BU1Fjc091dGRxaGdLZFdxbC15M3ExX21HWENjeTZCWkkzT0tvaHg3LWJDdnhUa3B0UHVaZU5zeGE3eW5CelVLQm5UTnVndVBGaGc?oc=5",
+              "domain": "aljazeera.com",
+              "source_name": "Al Jazeera",
+              "published_at": "2026-10-07T07:00:00+00:00",
+              "source_country": null,
+              "language": "English",
+              "reliability": 2,
+              "discovery_sources": [
+                "Google News RSS"
+              ],
+              "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+            }
+          ],
+          "discovery_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR1VnX20yTUlSS0syNlhJYVF3eXdTWk13Y2FmQVh5Z1l2WHUxVG1yYl9nUnQ5UGg5T0o1T0JYNEtXblZvcWJoYVFnU0VVaFh2UGVzUlQzMFRGbjJWc1dWZWlWTGVKVnRySlNSUkZHLXQzSlAxbjJSX1Y1Q1VvN1FpOVZlTGFZNzRyS1hfSVUyaWVFb1N0TThjUl90c0gzZmpPWGQzbVFzQlIyeWJn0gGyAUFVX3lxTE9tVFlsd0FuSng2TVNjYmp0TWZfOWkteUFrR1hsQ1lTb28yNGljWm9tRGR3a3NfQlAybnRUYzEteGw2Q1NMaTYxZU1TTDFCZmZ3Z2VJRUxjVjNpZWE4UWJCZktJdkpsaF9BU1Fjc091dGRxaGdLZFdxbC15M3ExX21HWENjeTZCWkkzT0tvaHg3LWJDdnhUa3B0UHVaZU5zeGE3eW5CelVLQm5UTnVndVBGaGc?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-16T02:47:43+00:00",
+          "http_status": 200,
+          "date_basis": "RSS publication date",
           "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
+          "link_type": "Google News redirect — publisher URL unresolved"
         }
       ],
       "reported_claims": [
@@ -14686,6 +15021,11 @@
           "text": "Explosion shutters Venezuela’s second-largest oil refinery - Al Jazeera",
           "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR1VnX20yTUlSS0syNlhJYVF3eXdTWk13Y2FmQVh5Z1l2WHUxVG1yYl9nUnQ5UGg5T0o1T0JYNEtXblZvcWJoYVFnU0VVaFh2UGVzUlQzMFRGbjJWc1dWZWlWTGVKVnRySlNSUkZHLXQzSlAxbjJSX1Y1Q1VvN1FpOVZlTGFZNzRyS1hfSVUyaWVFb1N0TThjUl90c0gzZmpPWGQzbVFzQlIyeWJn0gGyAUFVX3lxTE9tVFlsd0FuSng2TVNjYmp0TWZfOWkteUFrR1hsQ1lTb28yNGljWm9tRGR3a3NfQlAybnRUYzEteGw2Q1NMaTYxZU1TTDFCZmZ3Z2VJRUxjVjNpZWE4UWJCZktJdkpsaF9BU1Fjc091dGRxaGdLZFdxbC15M3ExX21HWENjeTZCWkkzT0tvaHg3LWJDdnhUa3B0UHVaZU5zeGE3eW5CelVLQm5UTnVndVBGaGc?oc=5",
           "status": "Source-reported; not independently verified"
+        },
+        {
+          "text": "Explosion shutters Venezuela’s second-largest oil refinery Al Jazeera",
+          "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR1VnX20yTUlSS0syNlhJYVF3eXdTWk13Y2FmQVh5Z1l2WHUxVG1yYl9nUnQ5UGg5T0o1T0JYNEtXblZvcWJoYVFnU0VVaFh2UGVzUlQzMFRGbjJWc1dWZWlWTGVKVnRySlNSUkZHLXQzSlAxbjJSX1Y1Q1VvN1FpOVZlTGFZNzRyS1hfSVUyaWVFb1N0TThjUl90c0gzZmpPWGQzbVFzQlIyeWJn0gGyAUFVX3lxTE9tVFlsd0FuSng2TVNjYmp0TWZfOWkteUFrR1hsQ1lTb28yNGljWm9tRGR3a3NfQlAybnRUYzEteGw2Q1NMaTYxZU1TTDFCZmZ3Z2VJRUxjVjNpZWE4UWJCZktJdkpsaF9BU1Fjc091dGRxaGdLZFdxbC15M3ExX21HWENjeTZCWkkzT0tvaHg3LWJDdnhUa3B0UHVaZU5zeGE3eW5CelVLQm5UTnVndVBGaGc?oc=5",
+          "status": "Source description; not independently verified"
         }
       ],
       "reported_consequences": [],
@@ -15459,7 +15799,7 @@
     {
       "incident_id": "PSI-2026-0452",
       "title": "MRPL refinery fire at coker-adjacent plant kills one, injures another - Oil & Gas Journal",
-      "status": "Updated",
+      "status": "Active",
       "reported_at": "2026-10-01T07:00:00+00:00",
       "incident_date": null,
       "first_detected": "2026-10-26T01:13:09+00:00",
@@ -18382,80 +18722,6 @@
       "legacy_status_note": null,
       "potential_lessons": [
         "Consider the relevance of ignition control, hazardous inventory, equipment integrity and emergency response to fab operations."
-      ],
-      "possible_duplicates": [],
-      "manual_review": null,
-      "window_basis": "Publication/discovery date proxy — incident date unknown"
-    },
-    {
-      "incident_id": "PSI-2026-0205",
-      "title": "After refinery explosions, California lawmakers move to preserve safety rules - CalMatters",
-      "status": "Active",
-      "reported_at": "2026-08-15T13:00:00+00:00",
-      "incident_date": null,
-      "first_detected": "2026-08-16T23:34:38+00:00",
-      "last_updated": "2026-08-16T23:34:38+00:00",
-      "change_history": [
-        {
-          "timestamp": "2026-08-16T23:34:38+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.25
-      },
-      "sources": [
-        {
-          "title": "After refinery explosions, California lawmakers move to preserve safety rules - CalMatters",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmR6NExkSy1CcDR0WFlncm1XeFZYYWdFeldhN2dZN0VXZHozQ0dfNHF5RU1QWUF5Y2xhVG1wMTJjejh2b2FIazh1dDZvV0FUTy1nSlh2OWh2bmRaQWVuVkpxejRERmZNZkYyR1hXUjZuMTY3US1oRHJtbTRWUHIyVHNrU2FFUU0?oc=5",
-          "domain": "calmatters.org",
-          "source_name": "CalMatters",
-          "published_at": "2026-08-15T13:00:00+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-          "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
-        }
-      ],
-      "reported_claims": [
-        {
-          "text": "After refinery explosions, California lawmakers move to preserve safety rules - CalMatters",
-          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmR6NExkSy1CcDR0WFlncm1XeFZYYWdFeldhN2dZN0VXZHozQ0dfNHF5RU1QWUF5Y2xhVG1wMTJjejh2b2FIazh1dDZvV0FUTy1nSlh2OWh2bmRaQWVuVkpxejRERmZNZkYyR1hXUjZuMTY3US1oRHJtbTRWUHIyVHNrU2FFUU0?oc=5",
-          "status": "Source-reported; not independently verified"
-        }
-      ],
-      "reported_consequences": [],
-      "preliminary_or_disputed": [],
-      "company_mentions": [],
-      "location_mentions": [],
-      "confirmed_facts": [],
-      "tier": "Not assigned — methodology and evidence required",
-      "screening": {
-        "decision": "Retain",
-        "reason": "Physical incident signal with industrial context; verification required",
-        "stream": "Cross-Industry"
-      },
-      "stream": "Cross-Industry",
-      "review_status": "Needs review",
-      "legacy_review_status": "Under Review",
-      "legacy_status_note": null,
-      "potential_lessons": [
-        "Establish the event mechanism and fab applicability before drawing lessons."
       ],
       "possible_duplicates": [],
       "manual_review": null,
@@ -24491,78 +24757,6 @@
       "window_basis": "Publication/discovery date proxy — incident date unknown"
     },
     {
-      "incident_id": "PSI-2026-0215",
-      "title": "Chemical Adhesive Fastening Systems Market to Reach 170 Index by 2035 on Semiconductor Packaging Demand - IndexBox",
-      "status": "Active",
-      "reported_at": "2026-08-15T18:36:17+00:00",
-      "incident_date": null,
-      "first_detected": "2026-08-16T23:34:38+00:00",
-      "last_updated": "2026-08-16T23:34:38+00:00",
-      "change_history": [
-        {
-          "timestamp": "2026-08-16T23:34:38+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 0,
-        "confidence": 2,
-        "watch_score": 1.1
-      },
-      "sources": [
-        {
-          "title": "Chemical Adhesive Fastening Systems Market to Reach 170 Index by 2035 on Semiconductor Packaging Demand - IndexBox",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMGdzc09aV3JlYWZ2cnVHRU1jYnVoQjlCd0d4dWtEWFlvN3RDS19wZzlNSk9XSFdmTjB6UE5QYXhSU1BDLURlMVJ3N0dtTGp6bzlyb01Wdkk5dVBLd0IzQkxtdUdlRm5XaFRweG5LVU5yd2JzQktPakFIMEJPSUVQQklpQlBBQnMxVTlqRTBpYVAyamlpVlBIQjRQcTNPRlNwdkozc0ZtMmxHUC1LWTdfYllGTFJvcTk1d0hNR3oxNXRoeFhjMlQzbklOel9mQQ?oc=5",
-          "domain": "indexbox.io",
-          "source_name": "IndexBox",
-          "published_at": "2026-08-15T18:36:17+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-          "original_url": null,
-          "link_type": "Google News redirect — publisher URL unresolved",
-          "retrieval_status": "Legacy: article retrieval not established",
-          "date_basis": "Feed publication date"
-        }
-      ],
-      "reported_claims": [
-        {
-          "text": "Chemical Adhesive Fastening Systems Market to Reach 170 Index by 2035 on Semiconductor Packaging Demand - IndexBox",
-          "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMGdzc09aV3JlYWZ2cnVHRU1jYnVoQjlCd0d4dWtEWFlvN3RDS19wZzlNSk9XSFdmTjB6UE5QYXhSU1BDLURlMVJ3N0dtTGp6bzlyb01Wdkk5dVBLd0IzQkxtdUdlRm5XaFRweG5LVU5yd2JzQktPakFIMEJPSUVQQklpQlBBQnMxVTlqRTBpYVAyamlpVlBIQjRQcTNPRlNwdkozc0ZtMmxHUC1LWTdfYllGTFJvcTk1d0hNR3oxNXRoeFhjMlQzbklOel9mQQ?oc=5",
-          "status": "Source-reported; not independently verified"
-        }
-      ],
-      "reported_consequences": [],
-      "preliminary_or_disputed": [],
-      "company_mentions": [],
-      "location_mentions": [],
-      "confirmed_facts": [],
-      "tier": "Not assigned — methodology and evidence required",
-      "screening": {
-        "decision": "Out of scope",
-        "reason": "Business/investment coverage without a physical incident",
-        "stream": null
-      },
-      "stream": "Semiconductor",
-      "review_status": "Needs review",
-      "legacy_review_status": "Under Review",
-      "legacy_status_note": null,
-      "potential_lessons": [],
-      "possible_duplicates": [],
-      "manual_review": null,
-      "window_basis": "Publication/discovery date proxy — incident date unknown"
-    },
-    {
       "incident_id": "PSI-2026-0461",
       "title": "Egg-like stench in Richmond area traced to hydrogen sulfide from Chevron refinery - Richmondside",
       "status": "Active",
@@ -24637,7 +24831,7 @@
     {
       "incident_id": "PSI-2026-0530",
       "title": "Malaysia Investigates AI Semiconductor Leak Involving Firm Linked to Alice Huang - news.sbs.co.kr",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-13T07:11:56+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -24732,7 +24926,7 @@
     {
       "incident_id": "PSI-2026-0531",
       "title": "Rockstar Officially Confirms GTA 6 Regional Release Times - and They're Not What We Thought - Digital Foundry",
-      "status": "New",
+      "status": "Active",
       "reported_at": "2026-11-10T12:18:00+00:00",
       "incident_date": null,
       "first_detected": "2026-11-13T10:24:51+00:00",
@@ -36006,6 +36200,322 @@
       "window_basis": "Publication/discovery date proxy — incident date unknown"
     },
     {
+      "incident_id": "PSI-2026-0200",
+      "title": "Chemical Delivery Pumps Market To Hit Index 193 by 2035 on Semiconductor Fab Buildout - News and Statistics - IndexBox",
+      "status": "Archived",
+      "reported_at": "2026-08-15T21:56:19+00:00",
+      "incident_date": null,
+      "first_detected": "2026-08-16T23:34:38+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
+      "change_history": [
+        {
+          "timestamp": "2026-08-16T23:34:38+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 2,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.3
+      },
+      "sources": [
+        {
+          "title": "Chemical Delivery Pumps Market To Hit Index 193 by 2035 on Semiconductor Fab Buildout - News and Statistics - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlY2U0ZPLUtpRWtLTjdsQnM5WVpJUWhDT2p4R2xiMm9UY1h6c2NLNzdNSTFzWXZQeG9BYjlpVS11RUdmUk1Xam9ScEtiVkg3U1JaWjd5TnlrSXpIUjNGc3FwYkQxUFdfdTVRajZEQzZQU3M1bFhBRlkzTVAyUzk5a2hOaDdYM1NveXJuM09udVRFeWs0NDFuczBIWmg5WVFlbVh4WkVWRXRod1pldjljSzBOWGc1bDdD?oc=5",
+          "domain": "indexbox.io",
+          "source_name": "IndexBox",
+          "published_at": "2026-08-15T21:56:19+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+          "original_url": null,
+          "link_type": "Google News redirect — publisher URL unresolved",
+          "retrieval_status": "Legacy: article retrieval not established",
+          "date_basis": "Feed publication date"
+        }
+      ],
+      "reported_claims": [
+        {
+          "text": "Chemical Delivery Pumps Market To Hit Index 193 by 2035 on Semiconductor Fab Buildout - News and Statistics - IndexBox",
+          "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlY2U0ZPLUtpRWtLTjdsQnM5WVpJUWhDT2p4R2xiMm9UY1h6c2NLNzdNSTFzWXZQeG9BYjlpVS11RUdmUk1Xam9ScEtiVkg3U1JaWjd5TnlrSXpIUjNGc3FwYkQxUFdfdTVRajZEQzZQU3M1bFhBRlkzTVAyUzk5a2hOaDdYM1NveXJuM09udVRFeWs0NDFuczBIWmg5WVFlbVh4WkVWRXRod1pldjljSzBOWGc1bDdD?oc=5",
+          "status": "Source-reported; not independently verified"
+        }
+      ],
+      "reported_consequences": [],
+      "preliminary_or_disputed": [],
+      "company_mentions": [],
+      "location_mentions": [],
+      "confirmed_facts": [],
+      "tier": "Not assigned — methodology and evidence required",
+      "screening": {
+        "decision": "Out of scope",
+        "reason": "Business/investment coverage without a physical incident",
+        "stream": null
+      },
+      "stream": "Semiconductor",
+      "review_status": "Needs review",
+      "legacy_review_status": "Under Review",
+      "legacy_status_note": null,
+      "potential_lessons": [],
+      "possible_duplicates": [],
+      "manual_review": null,
+      "window_basis": "Publication/discovery date proxy — incident date unknown"
+    },
+    {
+      "incident_id": "PSI-2026-0201",
+      "title": "Coalescing Gas Filters Market To Nearly Double by 2035 on Semiconductor Fab Expansion - News and Statistics - IndexBox",
+      "status": "Archived",
+      "reported_at": "2026-08-15T17:01:28+00:00",
+      "incident_date": null,
+      "first_detected": "2026-08-16T23:34:38+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
+      "change_history": [
+        {
+          "timestamp": "2026-08-16T23:34:38+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 2,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.3
+      },
+      "sources": [
+        {
+          "title": "Coalescing Gas Filters Market To Nearly Double by 2035 on Semiconductor Fab Expansion - News and Statistics - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTXVoNTlMeDRZNmtFcXllc2NKQ3ZYS2ZYLVBaT2YxU0l0Yy0yeFdjRVZOa005X0FOeTJlTlJodGU5a3hVa3dZVW55emo0dUw0X3lPSWlCZ0RGdThGRUhLam1qMWlhTmlwUVJwTjB5akRGcHUwQTJLM2lpMTZXamtlYTVCX0VVQ29NelZuQjIwbGJ6UjNQV0tlU01aZ2N0WmZyUFBQRFV6VFBfMGRiRkhVUE9wVEFxTHZ3SERwd1U2NG9TYkV0RDd2dkJwSElKM2ZFSzY4NjNEVktFYUVubkE?oc=5",
+          "domain": "indexbox.io",
+          "source_name": "IndexBox",
+          "published_at": "2026-08-15T17:01:28+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+          "original_url": null,
+          "link_type": "Google News redirect — publisher URL unresolved",
+          "retrieval_status": "Legacy: article retrieval not established",
+          "date_basis": "Feed publication date"
+        }
+      ],
+      "reported_claims": [
+        {
+          "text": "Coalescing Gas Filters Market To Nearly Double by 2035 on Semiconductor Fab Expansion - News and Statistics - IndexBox",
+          "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTXVoNTlMeDRZNmtFcXllc2NKQ3ZYS2ZYLVBaT2YxU0l0Yy0yeFdjRVZOa005X0FOeTJlTlJodGU5a3hVa3dZVW55emo0dUw0X3lPSWlCZ0RGdThGRUhLam1qMWlhTmlwUVJwTjB5akRGcHUwQTJLM2lpMTZXamtlYTVCX0VVQ29NelZuQjIwbGJ6UjNQV0tlU01aZ2N0WmZyUFBQRFV6VFBfMGRiRkhVUE9wVEFxTHZ3SERwd1U2NG9TYkV0RDd2dkJwSElKM2ZFSzY4NjNEVktFYUVubkE?oc=5",
+          "status": "Source-reported; not independently verified"
+        }
+      ],
+      "reported_consequences": [],
+      "preliminary_or_disputed": [],
+      "company_mentions": [],
+      "location_mentions": [],
+      "confirmed_facts": [],
+      "tier": "Not assigned — methodology and evidence required",
+      "screening": {
+        "decision": "Out of scope",
+        "reason": "Business/investment coverage without a physical incident",
+        "stream": null
+      },
+      "stream": "Semiconductor",
+      "review_status": "Needs review",
+      "legacy_review_status": "Under Review",
+      "legacy_status_note": null,
+      "potential_lessons": [],
+      "possible_duplicates": [],
+      "manual_review": null,
+      "window_basis": "Publication/discovery date proxy — incident date unknown"
+    },
+    {
+      "incident_id": "PSI-2026-0202",
+      "title": "Chemical-Resistant Grouts Market Semiconductor Fab Expansion Drives 4.8% CAGR to 2035 - News and Statistics - IndexBox",
+      "status": "Archived",
+      "reported_at": "2026-08-15T15:46:23+00:00",
+      "incident_date": null,
+      "first_detected": "2026-08-16T23:34:38+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
+      "change_history": [
+        {
+          "timestamp": "2026-08-16T23:34:38+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 2,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.3
+      },
+      "sources": [
+        {
+          "title": "Chemical-Resistant Grouts Market Semiconductor Fab Expansion Drives 4.8% CAGR to 2035 - News and Statistics - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFVmRzNqalNoeXBJS3pXd0gtZ1JuZ2dkNjFsdHc5blN6UlpaZzhZam1DQzNmaTBER0x1V0JRRjI3eXVMRzhsQmNBbEkzUTVtbWI1N1h0ckJpV01ra1BiNlZwR2I5VEFsdFp5Ujk4bC0tMmV2cy1rNi1XalNfOFpLSmpmeng5OVZwdnpwN211dkxucEJhdHZ5elpRTlZUZGtXeXJNa3FZNG1pU2ZGeXRRYmYxSEZBbkV5ZlhiRXhNaw?oc=5",
+          "domain": "indexbox.io",
+          "source_name": "IndexBox",
+          "published_at": "2026-08-15T15:46:23+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+          "original_url": null,
+          "link_type": "Google News redirect — publisher URL unresolved",
+          "retrieval_status": "Legacy: article retrieval not established",
+          "date_basis": "Feed publication date"
+        }
+      ],
+      "reported_claims": [
+        {
+          "text": "Chemical-Resistant Grouts Market Semiconductor Fab Expansion Drives 4.8% CAGR to 2035 - News and Statistics - IndexBox",
+          "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFVmRzNqalNoeXBJS3pXd0gtZ1JuZ2dkNjFsdHc5blN6UlpaZzhZam1DQzNmaTBER0x1V0JRRjI3eXVMRzhsQmNBbEkzUTVtbWI1N1h0ckJpV01ra1BiNlZwR2I5VEFsdFp5Ujk4bC0tMmV2cy1rNi1XalNfOFpLSmpmeng5OVZwdnpwN211dkxucEJhdHZ5elpRTlZUZGtXeXJNa3FZNG1pU2ZGeXRRYmYxSEZBbkV5ZlhiRXhNaw?oc=5",
+          "status": "Source-reported; not independently verified"
+        }
+      ],
+      "reported_consequences": [],
+      "preliminary_or_disputed": [],
+      "company_mentions": [],
+      "location_mentions": [],
+      "confirmed_facts": [],
+      "tier": "Not assigned — methodology and evidence required",
+      "screening": {
+        "decision": "Out of scope",
+        "reason": "Business/investment coverage without a physical incident",
+        "stream": null
+      },
+      "stream": "Semiconductor",
+      "review_status": "Needs review",
+      "legacy_review_status": "Under Review",
+      "legacy_status_note": null,
+      "potential_lessons": [],
+      "possible_duplicates": [],
+      "manual_review": null,
+      "window_basis": "Publication/discovery date proxy — incident date unknown"
+    },
+    {
+      "incident_id": "PSI-2026-0203",
+      "title": "Bulk Inline Gas Purifiers Market Growth Driven by Sub-10nm Semiconductor Fabs Through 2035 - News and Statistics - IndexBox",
+      "status": "Archived",
+      "reported_at": "2026-08-15T11:56:22+00:00",
+      "incident_date": null,
+      "first_detected": "2026-08-16T23:34:38+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
+      "change_history": [
+        {
+          "timestamp": "2026-08-16T23:34:38+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 2,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.3
+      },
+      "sources": [
+        {
+          "title": "Bulk Inline Gas Purifiers Market Growth Driven by Sub-10nm Semiconductor Fabs Through 2035 - News and Statistics - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMVFsMVlxeDZOZXZ3SHk1OTNSQktFNmVqY0Y1S2FmMkhYQ0Z0ZUpoQTJxcU1mZlpVVDBaV1R4aDh4RHBSMUdELXBXcndsMUtzTGNaUnN3aVoxaEM1aU9hRnh6UkdDOWdib3BvR0JRaDkyLTRNWlZtVkt6R29sZVdSa1ctX21XMkhncEtiNlp0cTRnYjNyRkdrQ3h1bG5OMHVTWXdlY0UxMjNJYnlIT3gwLWZsU0M?oc=5",
+          "domain": "indexbox.io",
+          "source_name": "IndexBox",
+          "published_at": "2026-08-15T11:56:22+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+          "original_url": null,
+          "link_type": "Google News redirect — publisher URL unresolved",
+          "retrieval_status": "Legacy: article retrieval not established",
+          "date_basis": "Feed publication date"
+        }
+      ],
+      "reported_claims": [
+        {
+          "text": "Bulk Inline Gas Purifiers Market Growth Driven by Sub-10nm Semiconductor Fabs Through 2035 - News and Statistics - IndexBox",
+          "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMVFsMVlxeDZOZXZ3SHk1OTNSQktFNmVqY0Y1S2FmMkhYQ0Z0ZUpoQTJxcU1mZlpVVDBaV1R4aDh4RHBSMUdELXBXcndsMUtzTGNaUnN3aVoxaEM1aU9hRnh6UkdDOWdib3BvR0JRaDkyLTRNWlZtVkt6R29sZVdSa1ctX21XMkhncEtiNlp0cTRnYjNyRkdrQ3h1bG5OMHVTWXdlY0UxMjNJYnlIT3gwLWZsU0M?oc=5",
+          "status": "Source-reported; not independently verified"
+        }
+      ],
+      "reported_consequences": [],
+      "preliminary_or_disputed": [],
+      "company_mentions": [],
+      "location_mentions": [],
+      "confirmed_facts": [],
+      "tier": "Not assigned — methodology and evidence required",
+      "screening": {
+        "decision": "Out of scope",
+        "reason": "Business/investment coverage without a physical incident",
+        "stream": null
+      },
+      "stream": "Semiconductor",
+      "review_status": "Needs review",
+      "legacy_review_status": "Under Review",
+      "legacy_status_note": null,
+      "potential_lessons": [],
+      "possible_duplicates": [],
+      "manual_review": null,
+      "window_basis": "Publication/discovery date proxy — incident date unknown"
+    },
+    {
       "incident_id": "PSI-2026-0204",
       "title": "Press Release: Valens Semiconductor Reports Strong Second Quarter 2026 Results and Raises Full-Year Revenue Guidance - moomoo.com",
       "status": "Archived",
@@ -38469,6 +38979,87 @@
       "legacy_review_status": "Under Review",
       "legacy_status_note": null,
       "potential_lessons": [],
+      "possible_duplicates": [],
+      "manual_review": null,
+      "window_basis": "Publication/discovery date proxy — incident date unknown"
+    },
+    {
+      "incident_id": "PSI-2026-0205",
+      "title": "After refinery explosions, California lawmakers move to preserve safety rules - CalMatters",
+      "status": "Archived",
+      "reported_at": "2026-08-15T13:00:00+00:00",
+      "incident_date": null,
+      "first_detected": "2026-08-16T23:34:38+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
+      "change_history": [
+        {
+          "timestamp": "2026-08-16T23:34:38+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "sources": [
+        {
+          "title": "After refinery explosions, California lawmakers move to preserve safety rules - CalMatters",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmR6NExkSy1CcDR0WFlncm1XeFZYYWdFeldhN2dZN0VXZHozQ0dfNHF5RU1QWUF5Y2xhVG1wMTJjejh2b2FIazh1dDZvV0FUTy1nSlh2OWh2bmRaQWVuVkpxejRERmZNZkYyR1hXUjZuMTY3US1oRHJtbTRWUHIyVHNrU2FFUU0?oc=5",
+          "domain": "calmatters.org",
+          "source_name": "CalMatters",
+          "published_at": "2026-08-15T13:00:00+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+          "original_url": null,
+          "link_type": "Google News redirect — publisher URL unresolved",
+          "retrieval_status": "Legacy: article retrieval not established",
+          "date_basis": "Feed publication date"
+        }
+      ],
+      "reported_claims": [
+        {
+          "text": "After refinery explosions, California lawmakers move to preserve safety rules - CalMatters",
+          "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmR6NExkSy1CcDR0WFlncm1XeFZYYWdFeldhN2dZN0VXZHozQ0dfNHF5RU1QWUF5Y2xhVG1wMTJjejh2b2FIazh1dDZvV0FUTy1nSlh2OWh2bmRaQWVuVkpxejRERmZNZkYyR1hXUjZuMTY3US1oRHJtbTRWUHIyVHNrU2FFUU0?oc=5",
+          "status": "Source-reported; not independently verified"
+        }
+      ],
+      "reported_consequences": [],
+      "preliminary_or_disputed": [],
+      "company_mentions": [],
+      "location_mentions": [],
+      "confirmed_facts": [],
+      "tier": "Not assigned — methodology and evidence required",
+      "screening": {
+        "decision": "Retain",
+        "reason": "Physical incident signal with industrial context; verification required",
+        "stream": "Cross-Industry"
+      },
+      "stream": "Cross-Industry",
+      "review_status": "Needs review",
+      "legacy_review_status": "Under Review",
+      "legacy_status_note": null,
+      "potential_lessons": [
+        "Establish the event mechanism and fab applicability before drawing lessons."
+      ],
       "possible_duplicates": [],
       "manual_review": null,
       "window_basis": "Publication/discovery date proxy — incident date unknown"
@@ -42214,6 +42805,85 @@
       "window_basis": "Publication/discovery date proxy — incident date unknown"
     },
     {
+      "incident_id": "PSI-2026-0215",
+      "title": "Chemical Adhesive Fastening Systems Market to Reach 170 Index by 2035 on Semiconductor Packaging Demand - IndexBox",
+      "status": "Archived",
+      "reported_at": "2026-08-15T18:36:17+00:00",
+      "incident_date": null,
+      "first_detected": "2026-08-16T23:34:38+00:00",
+      "last_updated": "2026-11-16T02:45:29+00:00",
+      "change_history": [
+        {
+          "timestamp": "2026-08-16T23:34:38+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-16T02:45:29+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.1
+      },
+      "sources": [
+        {
+          "title": "Chemical Adhesive Fastening Systems Market to Reach 170 Index by 2035 on Semiconductor Packaging Demand - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMGdzc09aV3JlYWZ2cnVHRU1jYnVoQjlCd0d4dWtEWFlvN3RDS19wZzlNSk9XSFdmTjB6UE5QYXhSU1BDLURlMVJ3N0dtTGp6bzlyb01Wdkk5dVBLd0IzQkxtdUdlRm5XaFRweG5LVU5yd2JzQktPakFIMEJPSUVQQklpQlBBQnMxVTlqRTBpYVAyamlpVlBIQjRQcTNPRlNwdkozc0ZtMmxHUC1LWTdfYllGTFJvcTk1d0hNR3oxNXRoeFhjMlQzbklOel9mQQ?oc=5",
+          "domain": "indexbox.io",
+          "source_name": "IndexBox",
+          "published_at": "2026-08-15T18:36:17+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+          "original_url": null,
+          "link_type": "Google News redirect — publisher URL unresolved",
+          "retrieval_status": "Legacy: article retrieval not established",
+          "date_basis": "Feed publication date"
+        }
+      ],
+      "reported_claims": [
+        {
+          "text": "Chemical Adhesive Fastening Systems Market to Reach 170 Index by 2035 on Semiconductor Packaging Demand - IndexBox",
+          "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMGdzc09aV3JlYWZ2cnVHRU1jYnVoQjlCd0d4dWtEWFlvN3RDS19wZzlNSk9XSFdmTjB6UE5QYXhSU1BDLURlMVJ3N0dtTGp6bzlyb01Wdkk5dVBLd0IzQkxtdUdlRm5XaFRweG5LVU5yd2JzQktPakFIMEJPSUVQQklpQlBBQnMxVTlqRTBpYVAyamlpVlBIQjRQcTNPRlNwdkozc0ZtMmxHUC1LWTdfYllGTFJvcTk1d0hNR3oxNXRoeFhjMlQzbklOel9mQQ?oc=5",
+          "status": "Source-reported; not independently verified"
+        }
+      ],
+      "reported_consequences": [],
+      "preliminary_or_disputed": [],
+      "company_mentions": [],
+      "location_mentions": [],
+      "confirmed_facts": [],
+      "tier": "Not assigned — methodology and evidence required",
+      "screening": {
+        "decision": "Out of scope",
+        "reason": "Business/investment coverage without a physical incident",
+        "stream": null
+      },
+      "stream": "Semiconductor",
+      "review_status": "Needs review",
+      "legacy_review_status": "Under Review",
+      "legacy_status_note": null,
+      "potential_lessons": [],
+      "possible_duplicates": [],
+      "manual_review": null,
+      "window_basis": "Publication/discovery date proxy — incident date unknown"
+    },
+    {
       "incident_id": "PSI-2026-0216",
       "title": "Soros Capital Loads Up On MU, AMAT, AMD And TSM In Massive Semiconductor Pivot - TradingView",
       "status": "Archived",
@@ -44693,6 +45363,6 @@
       "window_basis": "Publication/discovery date proxy — incident date unknown"
     }
   ],
-  "diagnostics_as_of": "2026-11-13T10:24:51+00:00",
-  "input_fingerprint": "5e66d73272d1c49b8dcc92fdfc4d67f6e5ac05f15a4fb08889b258e7e72b3202"
+  "diagnostics_as_of": "2026-11-16T02:45:29+00:00",
+  "input_fingerprint": "65c483f235094317b25a7202645101c20f92fb56483272e63e8d6c226c8f2cac"
 }
