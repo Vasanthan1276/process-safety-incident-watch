@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "last_run": "2026-11-16T02:45:29+00:00",
+  "last_run": "2026-11-23T03:43:38+00:00",
   "sources": {
     "eletimes.ai": {
       "domain": "eletimes.ai",
@@ -16,8 +16,8 @@
       "domain": "finance.yahoo.com",
       "source_name": "Yahoo Finance",
       "first_seen": "2026-07-19T13:19:02+00:00",
-      "last_seen": "2026-10-26T01:13:09+00:00",
-      "times_seen": 17,
+      "last_seen": "2026-11-23T03:43:38+00:00",
+      "times_seen": 19,
       "sample_titles": [
         "Air Liquide Deepens SK Hynix Ties And Semiconductor Exposure In Korea - Yahoo Finance",
         "Why Micron Technology (MU) Was One of the Top “Blue Chip” Stocks Suddenly on Fire in April - Yahoo Finance",
@@ -267,8 +267,8 @@
       "domain": "gasworld.com",
       "source_name": "gasworld",
       "first_seen": "2026-07-19T13:19:02+00:00",
-      "last_seen": "2026-11-16T02:45:29+00:00",
-      "times_seen": 19,
+      "last_seen": "2026-11-23T03:43:38+00:00",
+      "times_seen": 20,
       "sample_titles": [
         "HyET and Nippon Sanso advance UHP hydrogen tech for semiconductors - gasworld",
         "Are semiconductor manufacturers asking more from specialty gas producers? - gasworld",
@@ -638,8 +638,8 @@
       "domain": "pravda.com.ua",
       "source_name": "Українська правда",
       "first_seen": "2026-07-19T13:33:27+00:00",
-      "last_seen": "2026-11-16T02:45:29+00:00",
-      "times_seen": 21,
+      "last_seen": "2026-11-23T03:43:38+00:00",
+      "times_seen": 22,
       "sample_titles": [
         "Fire reported near Moscow oil refinery after drone attack on city - Українська правда",
         "Ukraine hits Lukoil refinery in Russia's Perm: fire raging– video - Українська правда",
@@ -898,8 +898,8 @@
       "domain": "kyivindependent.com",
       "source_name": "The Kyiv Independent",
       "first_seen": "2026-07-27T00:13:40+00:00",
-      "last_seen": "2026-11-09T02:41:11+00:00",
-      "times_seen": 8,
+      "last_seen": "2026-11-23T03:43:38+00:00",
+      "times_seen": 9,
       "sample_titles": [
         "Ukrainian drones strike oil refinery, pumping station, explosions seen near 'Russia's Amazon' logistics hub - The Kyiv Independent",
         "Moscow Oil Refinery reportedly on fire again - The Kyiv Independent",
@@ -1348,8 +1348,8 @@
       "domain": "aljazeera.com",
       "source_name": "Al Jazeera",
       "first_seen": "2026-08-16T23:34:38+00:00",
-      "last_seen": "2026-11-16T02:45:29+00:00",
-      "times_seen": 11,
+      "last_seen": "2026-11-23T03:43:38+00:00",
+      "times_seen": 13,
       "sample_titles": [
         "Huge fire breaks out at Libya’s Zawiya refinery after drone attack - Al Jazeera",
         "Fire rages after drone strikes Libya’s largest oil refinery - Al Jazeera",
@@ -2178,8 +2178,8 @@
       "domain": "jpost.com",
       "source_name": "The Jerusalem Post",
       "first_seen": "2026-10-19T01:18:26+00:00",
-      "last_seen": "2026-11-16T02:45:29+00:00",
-      "times_seen": 6,
+      "last_seen": "2026-11-23T03:43:38+00:00",
+      "times_seen": 7,
       "sample_titles": [
         "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel - The Jerusalem Post",
         "Second factory worker injured in suspected gas cylinder explosion at Intel plant pronounced dead - The Jerusalem Post"
@@ -2241,8 +2241,8 @@
       "domain": "calcalistech.com",
       "source_name": "CTech",
       "first_seen": "2026-10-19T01:18:26+00:00",
-      "last_seen": "2026-11-16T02:45:29+00:00",
-      "times_seen": 15,
+      "last_seen": "2026-11-23T03:43:38+00:00",
+      "times_seen": 17,
       "sample_titles": [
         "Three seriously injured in explosion at Intel’s Kiryat Gat plant - CTech",
         "Intel plant reports suspected gas leak less than a week after fatal explosion - CTech",
@@ -2426,8 +2426,8 @@
       "domain": "ogj.com",
       "source_name": "Oil & Gas Journal",
       "first_seen": "2026-10-26T01:13:09+00:00",
-      "last_seen": "2026-11-16T02:45:29+00:00",
-      "times_seen": 3,
+      "last_seen": "2026-11-23T03:43:38+00:00",
+      "times_seen": 4,
       "sample_titles": [
         "MRPL refinery fire at coker-adjacent plant kills one, injures another - Oil & Gas Journal"
       ]
@@ -2487,8 +2487,8 @@
       "domain": "en.globes.co.il",
       "source_name": "Globes - Israel Business News",
       "first_seen": "2026-11-02T02:32:55+00:00",
-      "last_seen": "2026-11-02T02:32:55+00:00",
-      "times_seen": 1,
+      "last_seen": "2026-11-23T03:43:38+00:00",
+      "times_seen": 2,
       "sample_titles": [
         "Kiryat Gat explosion proves costly for Intel - Globes - Israel Business News"
       ]

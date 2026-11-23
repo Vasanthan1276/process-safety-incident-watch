@@ -1,6 +1,6 @@
 {
   "schema_version": 6,
-  "last_run": "2026-11-16T02:45:29+00:00",
+  "last_run": "2026-11-23T03:43:38+00:00",
   "incidents": [
     {
       "incident_id": "PSI-2026-0402",
@@ -10,7 +10,7 @@
       "reported_at": "2026-10-15T07:00:00+00:00",
       "first_detected": "2026-10-19T01:18:26+00:00",
       "last_updated": "2026-11-16T02:45:29+00:00",
-      "status": "Updated",
+      "status": "Active",
       "review_status": "Needs review",
       "summary": "Two killed, one seriously hurt in explosion at Intel’s chip plant in Israel — police suspect a gas cylinder malfunction, and the fire involved a toxic gas used to clean chipmaking tools Tom's Hardware",
       "process_safety_concern": "Toxic-gas or hazardous-material containment, detection and emergency isolation; fire and explosion prevention, ignition control and emergency response.",
@@ -2168,63 +2168,6 @@
       "legacy_review_status": "Under Review"
     },
     {
-      "incident_id": "PSI-2026-0221",
-      "stream": "Cross-Industry",
-      "title": "Eight firefighters were killed battling a massive refinery blaze on this week in Philly history - Inquirer.com",
-      "incident_date": null,
-      "reported_at": "2026-08-21T10:01:00+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 4,
-        "confidence": 2,
-        "watch_score": 1.85
-      },
-      "keyword_evidence": {
-        "semiconductor": [],
-        "process_safety": [
-          "fire"
-        ],
-        "severity": [
-          "fire",
-          "killed"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Eight firefighters were killed battling a massive refinery blaze on this week in Philly history - Inquirer.com",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTEs5RlFYLVFwYzZBV0hROTVvakRPTlF2b1JYU0x5X3hRcG55a01oa2hCMlRKaHgzemVkYnUyMTctcmtIeFNjXzBVd2RPdlM3RTZsMnhPYVJTMFJxUmJIVXlVUkhvRDV3VWY5azd3VmswS1cxWlgydi1IMFM5XzJCTTYxVFpUdC0zZnc?oc=5",
-          "domain": "inquirer.com",
-          "source_name": "Inquirer.com",
-          "published_at": "2026-08-21T10:01:00+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
       "incident_id": "PSI-2026-0465",
       "stream": "Semiconductor",
       "title": "Deadly Intel Fab 28 explosion causes two-week shutdown, to cost $600 million and severely disrupt server chip manufacturing for six months — 10nm Xeon shipments stall during largest shortage in memory - Tom's Hardware",
@@ -2411,7 +2354,7 @@
       "reported_at": "2026-10-30T07:00:00+00:00",
       "first_detected": "2026-11-02T02:32:55+00:00",
       "last_updated": "2026-11-16T02:45:29+00:00",
-      "status": "Updated",
+      "status": "Active",
       "review_status": "Needs review",
       "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
@@ -2657,7 +2600,7 @@
       "reported_at": "2026-10-14T07:00:00+00:00",
       "first_detected": "2026-10-19T01:18:26+00:00",
       "last_updated": "2026-11-16T02:45:29+00:00",
-      "status": "Updated",
+      "status": "Active",
       "review_status": "Needs review",
       "summary": "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel The Jerusalem Post",
       "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
@@ -3748,183 +3691,6 @@
       "legacy_review_status": "Under Review"
     },
     {
-      "incident_id": "PSI-2026-0222",
-      "stream": "Semiconductor",
-      "title": "First Trust Nasdaq Semiconductor ETF surges 134% in a year, but retirees should size exposure carefully. - Pluang",
-      "incident_date": null,
-      "reported_at": "2026-08-20T21:50:09+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 2,
-        "semiconductor_relevance": 1,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.6
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct",
-          "exposure"
-        ],
-        "severity": [
-          "exposure"
-        ]
-      },
-      "sources": [
-        {
-          "title": "First Trust Nasdaq Semiconductor ETF surges 134% in a year, but retirees should size exposure carefully. - Pluang",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9INWhUb1NlODdaamotUnJkQjdLTGVRamRlenk5TDZzajJscmhFMmoxM0RnZV81bHhyOENnN1MzdnVpbVAwamM1dGFieTVEemlVRTNxWEFncnlpSjFWMWxqamk1SUJ4VHVXYzd4aTBzRVVOTlVMSnRNMGh3?oc=5",
-          "domain": "pluang.com",
-          "source_name": "Pluang",
-          "published_at": "2026-08-20T21:50:09+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0223",
-      "stream": "Semiconductor",
-      "title": "xETFs Launches KSMH to Provide Targeted Exposure to Korea’s AI Semiconductor Ecosystem - FF News",
-      "incident_date": null,
-      "reported_at": "2026-08-19T19:37:10+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 2,
-        "semiconductor_relevance": 1,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.6
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct",
-          "exposure"
-        ],
-        "severity": [
-          "exposure"
-        ]
-      },
-      "sources": [
-        {
-          "title": "xETFs Launches KSMH to Provide Targeted Exposure to Korea’s AI Semiconductor Ecosystem - FF News",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnAyR1NrUHJMNkN0dU5NdHF0NVZWWnVBMUg3N3pSQ3hSXzNWVEh5WXJCMEZreUMzOEh2OWJPQUFZZzNUSE5USEc0V2xobURmRU9BYzZZcXBCSFVLVUNBYlA4ZHNMMndOTnpmMFloTk51VGNtLTdPLWhraGl3Uk1tRnljbVpVcDVmV2ZDSXlIRUZGMGdKNzBNaXVMLWZ2ZW1GSW5WNEZGWnN2VFVVRmc?oc=5",
-          "domain": "ffnews.com",
-          "source_name": "FF News",
-          "published_at": "2026-08-19T19:37:10+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0224",
-      "stream": "Semiconductor",
-      "title": "Semiconductor Sector Exposure: Technology-Focused Income Strategy Through Global Chip Manufacturing and Design (ASX:SEMI) - Kalkine",
-      "incident_date": null,
-      "reported_at": "2026-08-18T10:19:00+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 2,
-        "semiconductor_relevance": 1,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.6
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct",
-          "exposure"
-        ],
-        "severity": [
-          "exposure"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Semiconductor Sector Exposure: Technology-Focused Income Strategy Through Global Chip Manufacturing and Design (ASX:SEMI) - Kalkine",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaXo3d0FhSm5RS3IzcW1FNGVqVThPeURwaGFzTGJWU2VZb1Q2OEp2VXM3TGtjZ0p3YWY4eFgtYjAwYnhNRi1DWlJMQWpMcmJFWUpZLW0zSHJMUUNkc0htQk51T0RmRlI4aGIyN0lWTlEwbEVaMlNCSU12R0ZZTHNPYlA0YUJWaFF0TEt5NHRraFlpT1g4WkFhMFZsb0ktdjhlTEZod2RrZ3M2T19tcmlFMU11d2FxRlZ5ZE9wVWNSOEZCQkE1cnp0eTd0a2JqR2tDQ1RhWmQya05VZG12RFo3VVZSUFM3NklLYkUzUw?oc=5",
-          "domain": "kalkine.com.au",
-          "source_name": "Kalkine",
-          "published_at": "2026-08-18T10:19:00+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
       "incident_id": "PSI-2026-0498",
       "stream": "Semiconductor",
       "title": "TSMC, Samsung, and SK Hynix: Why This Investment Trust Is Reducing Its AI Exposure - Morningstar",
@@ -4096,6 +3862,185 @@
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0537",
+      "stream": "Semiconductor",
+      "title": "Deadly Intel Fab 28 explosion causes two-week shutdown, to cost $600 million and severely disrupt server chip manufacturing for six months - Yahoo Finance",
+      "incident_date": null,
+      "reported_at": "2026-10-30T07:00:00+00:00",
+      "first_detected": "2026-11-23T03:43:38+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "New",
+      "review_status": "Needs review",
+      "summary": "Deadly Intel Fab 28 explosion causes two-week shutdown, to cost $600 million and severely disrupt server chip manufacturing for six months Yahoo Finance",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 2,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.5
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "fab",
+          "intel"
+        ],
+        "process_safety": [
+          "explosion"
+        ],
+        "severity": [
+          "explosion"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Deadly Intel Fab 28 explosion causes two-week shutdown, to cost $600 million and severely disrupt server chip manufacturing for six months - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanhfaE40VmEzZzhQVXpwZzVfYlJlVmlRSnhac3J4V2NkS0dHYVUtVE0tV21IQWtyWkJOb2xQSm1BMC1PTXI1ZHIzVFRldTRWNG93MXc4ZzVxcG85ZEc4bU5qcExudHNSMmRhS29IQ3VwOFF4SjNzYjRIWk13ZFpmeGxqa2dJSDJ0anI2emFIWDJET2tF?oc=5",
+          "original_url": null,
+          "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanhfaE40VmEzZzhQVXpwZzVfYlJlVmlRSnhac3J4V2NkS0dHYVUtVE0tV21IQWtyWkJOb2xQSm1BMC1PTXI1ZHIzVFRldTRWNG93MXc4ZzVxcG85ZEc4bU5qcExudHNSMmRhS29IQ3VwOFF4SjNzYjRIWk13ZFpmeGxqa2dJSDJ0anI2emFIWDJET2tF?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-23T03:45:33+00:00",
+          "http_status": 200,
+          "domain": "finance.yahoo.com",
+          "source_name": "Yahoo Finance",
+          "published_at": "2026-10-30T07:00:00+00:00",
+          "updated_at": null,
+          "discovered_at": null,
+          "date_basis": "RSS publication date",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Deadly Intel Fab 28 explosion causes two-week shutdown, to cost $600 million and severely disrupt server chip manufacturing for six months Yahoo Finance"
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        }
+      ]
+    },
+    {
+      "incident_id": "PSI-2026-0416",
+      "stream": "Semiconductor",
+      "title": "Intel Israel plant explosion sparks NF3 leak - gasworld",
+      "incident_date": null,
+      "reported_at": "2026-10-16T07:00:00+00:00",
+      "first_detected": "2026-10-19T01:18:26+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Updated",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 2,
+        "confidence": 2,
+        "watch_score": 1.5
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "intel"
+        ],
+        "process_safety": [
+          "explosion"
+        ],
+        "severity": [
+          "explosion",
+          "leak"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Intel Israel plant explosion sparks NF3 leak - gasworld",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHg1d3ZrNUpiRGJuUWF5b0t0QzE0OHVpcE9JS3JJLXJxcnpNRnNaeUpEcHl0Ym9iX2xxVUZJTGMxTWhZWlNmUlQzbWkwOGlrTjk0clA0RFN0cXdLOFlCNjZNVUtONTJKOVI1Q3lEbWR5cnRhWjBMcmQwZVBTUlloakpqb2RsdEdQRHBNNFBuNHBrdmw3QTNB?oc=5",
+          "domain": "gasworld.com",
+          "source_name": "gasworld",
+          "published_at": "2026-10-16T07:00:00+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Intel Israel plant explosion sparks NF3 leak gasworld",
+          "versions": [
+            {
+              "title": "Intel Israel plant explosion sparks NF3 leak - gasworld",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHg1d3ZrNUpiRGJuUWF5b0t0QzE0OHVpcE9JS3JJLXJxcnpNRnNaeUpEcHl0Ym9iX2xxVUZJTGMxTWhZWlNmUlQzbWkwOGlrTjk0clA0RFN0cXdLOFlCNjZNVUtONTJKOVI1Q3lEbWR5cnRhWjBMcmQwZVBTUlloakpqb2RsdEdQRHBNNFBuNHBrdmw3QTNB?oc=5",
+              "domain": "gasworld.com",
+              "source_name": "gasworld",
+              "published_at": "2026-10-14T07:00:00+00:00",
+              "source_country": null,
+              "language": "English",
+              "reliability": 2,
+              "discovery_sources": [
+                "Google News RSS"
+              ],
+              "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+            },
+            {
+              "title": "Intel Israel plant explosion sparks NF3 leak - gasworld",
+              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHg1d3ZrNUpiRGJuUWF5b0t0QzE0OHVpcE9JS3JJLXJxcnpNRnNaeUpEcHl0Ym9iX2xxVUZJTGMxTWhZWlNmUlQzbWkwOGlrTjk0clA0RFN0cXdLOFlCNjZNVUtONTJKOVI1Q3lEbWR5cnRhWjBMcmQwZVBTUlloakpqb2RsdEdQRHBNNFBuNHBrdmw3QTNB?oc=5",
+              "domain": "gasworld.com",
+              "source_name": "gasworld",
+              "published_at": "2026-10-14T07:00:00+00:00",
+              "source_country": null,
+              "language": "English",
+              "reliability": 2,
+              "discovery_sources": [
+                "Google News RSS"
+              ],
+              "description": "Intel Israel plant explosion sparks NF3 leak gasworld",
+              "discovery_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHg1d3ZrNUpiRGJuUWF5b0t0QzE0OHVpcE9JS3JJLXJxcnpNRnNaeUpEcHl0Ym9iX2xxVUZJTGMxTWhZWlNmUlQzbWkwOGlrTjk0clA0RFN0cXdLOFlCNjZNVUtONTJKOVI1Q3lEbWR5cnRhWjBMcmQwZVBTUlloakpqb2RsdEdQRHBNNFBuNHBrdmw3QTNB?oc=5",
+              "retrieval_status": "aggregator_only",
+              "retrieved_at": "2026-11-13T10:26:43+00:00",
+              "http_status": 200,
+              "date_basis": "RSS publication date"
+            }
+          ],
+          "discovery_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHg1d3ZrNUpiRGJuUWF5b0t0QzE0OHVpcE9JS3JJLXJxcnpNRnNaeUpEcHl0Ym9iX2xxVUZJTGMxTWhZWlNmUlQzbWkwOGlrTjk0clA0RFN0cXdLOFlCNjZNVUtONTJKOVI1Q3lEbWR5cnRhWjBMcmQwZVBTUlloakpqb2RsdEdQRHBNNFBuNHBrdmw3QTNB?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-23T03:45:33+00:00",
+          "http_status": 200,
+          "date_basis": "RSS publication date"
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-10-19T01:18:26+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-13T10:24:51+00:00",
+          "type": "updated",
+          "changes": [
+            "Source metadata updated; previous version retained"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "updated",
+          "changes": [
+            "Source metadata updated; previous version retained"
           ]
         }
       ],
@@ -4279,93 +4224,6 @@
       "legacy_review_status": "Under Review"
     },
     {
-      "incident_id": "PSI-2026-0416",
-      "stream": "Semiconductor",
-      "title": "Intel Israel plant explosion sparks NF3 leak - gasworld",
-      "incident_date": null,
-      "reported_at": "2026-10-14T07:00:00+00:00",
-      "first_detected": "2026-10-19T01:18:26+00:00",
-      "last_updated": "2026-11-13T10:24:51+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 2,
-        "confidence": 2,
-        "watch_score": 1.5
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "intel"
-        ],
-        "process_safety": [
-          "explosion"
-        ],
-        "severity": [
-          "explosion",
-          "leak"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Intel Israel plant explosion sparks NF3 leak - gasworld",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHg1d3ZrNUpiRGJuUWF5b0t0QzE0OHVpcE9JS3JJLXJxcnpNRnNaeUpEcHl0Ym9iX2xxVUZJTGMxTWhZWlNmUlQzbWkwOGlrTjk0clA0RFN0cXdLOFlCNjZNVUtONTJKOVI1Q3lEbWR5cnRhWjBMcmQwZVBTUlloakpqb2RsdEdQRHBNNFBuNHBrdmw3QTNB?oc=5",
-          "domain": "gasworld.com",
-          "source_name": "gasworld",
-          "published_at": "2026-10-14T07:00:00+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Intel Israel plant explosion sparks NF3 leak gasworld",
-          "versions": [
-            {
-              "title": "Intel Israel plant explosion sparks NF3 leak - gasworld",
-              "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHg1d3ZrNUpiRGJuUWF5b0t0QzE0OHVpcE9JS3JJLXJxcnpNRnNaeUpEcHl0Ym9iX2xxVUZJTGMxTWhZWlNmUlQzbWkwOGlrTjk0clA0RFN0cXdLOFlCNjZNVUtONTJKOVI1Q3lEbWR5cnRhWjBMcmQwZVBTUlloakpqb2RsdEdQRHBNNFBuNHBrdmw3QTNB?oc=5",
-              "domain": "gasworld.com",
-              "source_name": "gasworld",
-              "published_at": "2026-10-14T07:00:00+00:00",
-              "source_country": null,
-              "language": "English",
-              "reliability": 2,
-              "discovery_sources": [
-                "Google News RSS"
-              ],
-              "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-            }
-          ],
-          "discovery_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUHg1d3ZrNUpiRGJuUWF5b0t0QzE0OHVpcE9JS3JJLXJxcnpNRnNaeUpEcHl0Ym9iX2xxVUZJTGMxTWhZWlNmUlQzbWkwOGlrTjk0clA0RFN0cXdLOFlCNjZNVUtONTJKOVI1Q3lEbWR5cnRhWjBMcmQwZVBTUlloakpqb2RsdEdQRHBNNFBuNHBrdmw3QTNB?oc=5",
-          "retrieval_status": "aggregator_only",
-          "retrieved_at": "2026-11-13T10:26:43+00:00",
-          "http_status": 200,
-          "date_basis": "RSS publication date"
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-10-19T01:18:26+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        },
-        {
-          "timestamp": "2026-11-13T10:24:51+00:00",
-          "type": "updated",
-          "changes": [
-            "Source metadata updated; previous version retained"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
       "incident_id": "PSI-2026-0387",
       "stream": "Cross-Industry",
       "title": "2 workers seriously injured in an explosion at oil refinery near Corinth - eKathimerini.com",
@@ -4503,63 +4361,6 @@
         }
       ],
       "legacy_review_status": "Confirmed"
-    },
-    {
-      "incident_id": "PSI-2026-0225",
-      "stream": "Cross-Industry",
-      "title": "Emergency response following chemical leak at Viva Refinery - Geelong Advertiser",
-      "incident_date": null,
-      "reported_at": "2026-08-22T20:23:00+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Toxic-gas or hazardous-material containment, detection and emergency isolation.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 2,
-        "confidence": 2,
-        "watch_score": 1.45
-      },
-      "keyword_evidence": {
-        "semiconductor": [],
-        "process_safety": [
-          "chemical leak"
-        ],
-        "severity": [
-          "emergency response",
-          "leak"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Emergency response following chemical leak at Viva Refinery - Geelong Advertiser",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb0J4UmNDTXVpeFhLM1hoLWJpbXY1TTBTWE1qclRVOVRtRE84WGpTWTl3d3BWbUt2UGZEX1pTUGw0dzBnQkpseWlkZm91d0dWXzBFRnJ6RTc2cnVMY2hSYThHOEVRbktqbUJKUVJlUmVtRkpPN1JNLWhRWVdoNkE4UDV6WnBHbjB0Q01RZGwxeFV5MHBzN2ZkeHQ4LUxTV2NCd0plYlJtY25keFFYS3VTa1Z4c2N2dmtGRFVDRTJuY3ZxZFoxcWpGVm9hNVh1bW1uUVpwSXljUlNRTkNrRC1WVjNxRGpESHZsOVU4UdIB8gFBVV95cUxPemRvOTJHa05aRXJQb1hpWkVVdHp1VzRrbGNiM09STnNMNUgxZnlvSnNTOC1lZ3VNdVpQek05R1VRVGVKLUlWOTRNbFgxUUVPOE91TUVzSjRtMm1HV1A5SG15Rm1oTjZtc2RQTTRUVXlBTVNZbm11Ql9ibDJqbXR0ZENmUVdUQUctT0puanB0Wmp3THlXT2F5OU56NzJTeXBwZ3VnQnNONHc2Tm5CQ3JRMzA1ZGdWeWp3MDZfM2luNS1TRE5SbHNWWnR4VnJGeW13dHpuQXgwbUkySUlISGx4V2VGWmt1TmhkMFdGNk56VFY2dw?oc=5",
-          "domain": "geelongadvertiser.com.au",
-          "source_name": "Geelong Advertiser",
-          "published_at": "2026-08-22T20:23:00+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
     },
     {
       "incident_id": "PSI-2026-0520",
@@ -5042,63 +4843,6 @@
       "legacy_review_status": "Under Review"
     },
     {
-      "incident_id": "PSI-2026-0226",
-      "stream": "Semiconductor",
-      "title": "UP-Japan investment meet to focus on green hydrogen, semiconductor push - Business Standard",
-      "incident_date": null,
-      "reported_at": "2026-08-19T06:34:26+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response; exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 2,
-        "semiconductor_relevance": 1,
-        "severity_potential": 0,
-        "confidence": 2,
-        "watch_score": 1.4
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct",
-          "hydrogen"
-        ],
-        "severity": []
-      },
-      "sources": [
-        {
-          "title": "UP-Japan investment meet to focus on green hydrogen, semiconductor push - Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDQyUGNZSHk0Vm1IdTNfLVRXaDNzaFh4QkJQMWN3WHRuOU5iVjFTRjZnc3dKVmlXY3MwbEI5ODFPeGhuYm9VanA2QldKVFpuSWFocjNPaVNPNmlRT0JTTHRENnRwX1R1bmlzNE9pdUtnZElyRkVUdEljQ2ZJamtsZkdoSzRGSnRpREtvRlV6SHJGSlUtYjNaSWtvNVlMMU5uOHBSMllvOTN0cWFySHMwZmVtMUwwRjFsT0NjaEgwSldoTEJ0am1NTDlBb3Z5bTRuSXNKb9IB2gFBVV95cUxQcE4ySjVTck9OVFMtcVRFajZtb3I0eWtIMVR4bU15RkNsZXpNVkcwdll4NDk0WXNSZEFvLUtyb2wtYllQR3lpek00QjJYU0I5T19ZOVF0SlRhMG01Q2Jxb09JanB2eEpsZTNqYmpwUmhRZUpJRFdLTkgxLVFIaDJ6R2JDWXcwYTVSMnRYRW5IVVFmMEhKdnB6VUUtUnVPUFRPR0xNa1o0dC13aVBOUFdYR3E0ZGtWS25xMFBwMGVvMExhXzhQNHgzb0pCd0RyU21NSXIxSUthSmpfQQ?oc=5",
-          "domain": "business-standard.com",
-          "source_name": "Business Standard",
-          "published_at": "2026-08-19T06:34:26+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
       "incident_id": "PSI-2026-0504",
       "stream": "Cross-Industry",
       "title": "Thick Smoke at Tehran Refinery Caused by Safety Flaring, No Fire Reported - ASHARQ AL-AWSAT English",
@@ -5407,6 +5151,71 @@
       "legacy_review_status": "Under Review"
     },
     {
+      "incident_id": "PSI-2026-0538",
+      "stream": "Semiconductor",
+      "title": "AI Selloff Has Opened New Ways To Play Semiconductor Short Exposure - Yahoo Finance",
+      "incident_date": null,
+      "reported_at": "2026-11-21T21:10:24+00:00",
+      "first_detected": "2026-11-23T03:43:38+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "New",
+      "review_status": "Needs review",
+      "summary": "AI Selloff Has Opened New Ways To Play Semiconductor Short Exposure Yahoo Finance",
+      "process_safety_concern": "Loss-of-containment prevention and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.3
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "exposure"
+        ],
+        "severity": [
+          "exposure"
+        ]
+      },
+      "sources": [
+        {
+          "title": "AI Selloff Has Opened New Ways To Play Semiconductor Short Exposure - Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa2REdlJpRXhsTWt3VlBXaUtvZnd3aGVIdXR3akhjRWhkYWFTcC1oY2xjcHBOQnZkOWFYekdvZW1QLXlaQkFtcmFlQ2VtcmN3Nzl2MWcxQzZHYzc1cllwU2o4cnhaZjVlMGtGdjgwbVN2clRyRmh5XzV3MHM4TXFYZ2lSZDRCYThsM2w3Tl8tUkVsMGgySGc?oc=5",
+          "original_url": null,
+          "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa2REdlJpRXhsTWt3VlBXaUtvZnd3aGVIdXR3akhjRWhkYWFTcC1oY2xjcHBOQnZkOWFYekdvZW1QLXlaQkFtcmFlQ2VtcmN3Nzl2MWcxQzZHYzc1cllwU2o4cnhaZjVlMGtGdjgwbVN2clRyRmh5XzV3MHM4TXFYZ2lSZDRCYThsM2w3Tl8tUkVsMGgySGc?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-23T03:44:54+00:00",
+          "http_status": 200,
+          "domain": "finance.yahoo.com",
+          "source_name": "Yahoo Finance",
+          "published_at": "2026-11-21T21:10:24+00:00",
+          "updated_at": null,
+          "discovered_at": null,
+          "date_basis": "RSS publication date",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "AI Selloff Has Opened New Ways To Play Semiconductor Short Exposure Yahoo Finance"
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        }
+      ]
+    },
+    {
       "incident_id": "PSI-2026-0521",
       "stream": "Cross-Industry",
       "title": "Fire breaks out at tent camp following Israeli airstrike on metal foundry in Gaza City - The Detroit News",
@@ -5708,10 +5517,10 @@
       "stream": "Semiconductor",
       "title": "Kiryat Gat explosion proves costly for Intel - Globes - Israel Business News",
       "incident_date": null,
-      "reported_at": "2026-11-01T09:53:48+00:00",
+      "reported_at": "2026-11-01T07:00:00+00:00",
       "first_detected": "2026-11-02T02:32:55+00:00",
-      "last_updated": "2026-11-02T02:32:55+00:00",
-      "status": "Active",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Updated",
       "review_status": "Needs review",
       "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
@@ -5740,14 +5549,35 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0loTmJSVGNNVEFqM1Q3YUVBaWUyVXFaQzNsdTFidFUwYWl6Y2RINW1OVUliQkt0NklPaTAyakRFRGlqcFcxQllpYmc0a0lxSl9fOFZ1cEljQTRWTFh5Q0g0MkNOemlUYmdBUVdtQUJOdDhZVFloa0g3eFhrT2JZT1p6MFpuM3RYV2RpZVF6MnlIVUhB?oc=5",
           "domain": "en.globes.co.il",
           "source_name": "Globes - Israel Business News",
-          "published_at": "2026-11-01T09:53:48+00:00",
+          "published_at": "2026-11-01T07:00:00+00:00",
           "source_country": null,
           "language": "English",
           "reliability": 2,
           "discovery_sources": [
             "Google News RSS"
           ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+          "description": "Kiryat Gat explosion proves costly for Intel Globes - Israel Business News",
+          "versions": [
+            {
+              "title": "Kiryat Gat explosion proves costly for Intel - Globes - Israel Business News",
+              "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0loTmJSVGNNVEFqM1Q3YUVBaWUyVXFaQzNsdTFidFUwYWl6Y2RINW1OVUliQkt0NklPaTAyakRFRGlqcFcxQllpYmc0a0lxSl9fOFZ1cEljQTRWTFh5Q0g0MkNOemlUYmdBUVdtQUJOdDhZVFloa0g3eFhrT2JZT1p6MFpuM3RYV2RpZVF6MnlIVUhB?oc=5",
+              "domain": "en.globes.co.il",
+              "source_name": "Globes - Israel Business News",
+              "published_at": "2026-11-01T09:53:48+00:00",
+              "source_country": null,
+              "language": "English",
+              "reliability": 2,
+              "discovery_sources": [
+                "Google News RSS"
+              ],
+              "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+            }
+          ],
+          "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY0loTmJSVGNNVEFqM1Q3YUVBaWUyVXFaQzNsdTFidFUwYWl6Y2RINW1OVUliQkt0NklPaTAyakRFRGlqcFcxQllpYmc0a0lxSl9fOFZ1cEljQTRWTFh5Q0g0MkNOemlUYmdBUVdtQUJOdDhZVFloa0g3eFhrT2JZT1p6MFpuM3RYV2RpZVF6MnlIVUhB?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-23T03:45:33+00:00",
+          "http_status": 200,
+          "date_basis": "RSS publication date"
         }
       ],
       "change_history": [
@@ -5756,6 +5586,13 @@
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "updated",
+          "changes": [
+            "Source metadata updated; previous version retained"
           ]
         }
       ],
@@ -5827,7 +5664,7 @@
       "reported_at": "2026-10-30T07:00:00+00:00",
       "first_detected": "2026-11-02T02:32:55+00:00",
       "last_updated": "2026-11-16T02:45:29+00:00",
-      "status": "Updated",
+      "status": "Active",
       "review_status": "Needs review",
       "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
@@ -5971,7 +5808,7 @@
       "reported_at": "2026-10-29T07:00:00+00:00",
       "first_detected": "2026-11-02T02:32:55+00:00",
       "last_updated": "2026-11-16T02:45:29+00:00",
-      "status": "Updated",
+      "status": "Active",
       "review_status": "Needs review",
       "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
@@ -7782,102 +7619,130 @@
       "legacy_review_status": "Under Review"
     },
     {
-      "incident_id": "PSI-2026-0235",
-      "stream": "Semiconductor",
-      "title": "Vietnam Semiconductor Chemicals Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
+      "incident_id": "PSI-2026-0539",
+      "stream": "Cross-Industry",
+      "title": "Drones attack Russia's Krasnodar Krai, fire breaks out at oil refinery – videos - Українська правда",
       "incident_date": null,
-      "reported_at": "2026-08-22T19:50:50+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
+      "reported_at": "2026-11-18T05:36:00+00:00",
+      "first_detected": "2026-11-23T03:43:38+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "New",
       "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "summary": "Drones attack Russia's Krasnodar Krai, fire breaks out at oil refinery – videos Українська правда",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
       "scores": {
         "source_reliability": 2,
         "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 0,
-        "confidence": 4,
-        "watch_score": 1.3
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
       },
       "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
+        "semiconductor": [],
         "process_safety": [
-          "duct"
+          "fire"
         ],
-        "severity": []
+        "severity": [
+          "fire"
+        ]
       },
       "sources": [
         {
-          "title": "Vietnam Semiconductor Chemicals Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXBnUW5uYWVaTkx2anZHX3VTa1dseVo3UjBBNEFQR1d5QVNlWm0wY0NzRHY5YTFSd29Pb2JFcDhfTFREWXBVRGRJR1pldWNRenZjOC02MWlfRjZ1STdvQkNmcnNKalptbEliOTNpNTJqN1JJeXdEMGJvS1Z3UzBueGYxOVRyWWFKT0k5UEdwVi1TdVQ2YXNLTUdSU0E?oc=5",
-          "domain": "marketsandmarkets.com",
-          "source_name": "MarketsandMarkets",
-          "published_at": "2026-08-22T19:50:50+00:00",
+          "title": "Drones attack Russia's Krasnodar Krai, fire breaks out at oil refinery – videos - Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yTUpQRkc1UktnQjBlRHhIai1MSjkzLV9Nd0gxU1pQZzQzd3RtV0t6czhLdGZEN1BwdFNKRU91RUNxYkVldlpxWFk2ZW80SGZNb2pXcXRFZ0E4MExIdUdheG5zMl_SAXBBVV95cUxOM3I4QmtMY1NlN0MyZzBHY3NqTnNnZzU1eWotMFJoYU5JVmRMcXlEM0cyTW5wS0RFSFRsQ3hmd0VEME05Ukx4dGxaY1A0Z0VfSzJ4MU5GSVVYV3ZtekQtX2M5WkN0azcyd1RVTlhZb3li?oc=5",
+          "original_url": null,
+          "discovery_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4yTUpQRkc1UktnQjBlRHhIai1MSjkzLV9Nd0gxU1pQZzQzd3RtV0t6czhLdGZEN1BwdFNKRU91RUNxYkVldlpxWFk2ZW80SGZNb2pXcXRFZ0E4MExIdUdheG5zMl_SAXBBVV95cUxOM3I4QmtMY1NlN0MyZzBHY3NqTnNnZzU1eWotMFJoYU5JVmRMcXlEM0cyTW5wS0RFSFRsQ3hmd0VEME05Ukx4dGxaY1A0Z0VfSzJ4MU5GSVVYV3ZtekQtX2M5WkN0azcyd1RVTlhZb3li?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-23T03:46:13+00:00",
+          "http_status": 200,
+          "domain": "pravda.com.ua",
+          "source_name": "Українська правда",
+          "published_at": "2026-11-18T05:36:00+00:00",
+          "updated_at": null,
+          "discovered_at": null,
+          "date_basis": "RSS publication date",
           "source_country": null,
           "language": "English",
           "reliability": 2,
           "discovery_sources": [
             "Google News RSS"
           ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        },
-        {
-          "title": "Netherlands Semiconductor Chemicals Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUlKV0Z2ZkNlTFRnZk5xVjNCYU9ndTJmOThVRnZER01fNFJEaEUzcWhhVS0yR1VjZ1liOUFnWkpsMGNjbzZETmZzLUZmZEVsNVJEcEM2OGZpbEFnaUg4OC1aZHRGTDBLUGNGZS1qM0d4U1FZanZTUnV4SmxsT2hIOEtXSVVFWGpBS3pHLTd1aFRUX1RYLUxFcGsybFFka0t1Tnc?oc=5",
-          "domain": "marketsandmarkets.com",
-          "source_name": "MarketsandMarkets",
-          "published_at": "2026-08-22T19:48:41+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        },
-        {
-          "title": "North-America Semiconductor Chemicals Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUmp0amdEYkhFMFdRRkpNQmZEUU53dkpGN01VdG5fU0dQUmU5MmZDb3hqeG9hbGZqQ0M4Z3laZXF3NkhFOFhXdG5zNl9XTUpBbnRReTFPelRuU1otX3pxaEhENjZERU53V1BLSVhFemdmbWhUOU95Nm10YUUwb3pSLWRhLUhsVURUSTR1eVM4X1VfdXFsX3ZUeGtmZmN3N1V1SjF1Tw?oc=5",
-          "domain": "marketsandmarkets.com",
-          "source_name": "MarketsandMarkets",
-          "published_at": "2026-08-19T16:50:16+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+          "description": "Drones attack Russia's Krasnodar Krai, fire breaks out at oil refinery – videos Українська правда"
         }
       ],
       "change_history": [
         {
-          "timestamp": "2026-08-23T23:36:22+00:00",
+          "timestamp": "2026-11-23T03:43:38+00:00",
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "incident_id": "PSI-2026-0540",
+      "stream": "Cross-Industry",
+      "title": "Fire reported at major Russian petrochemical complex in Bashkortostan amid drone attack - The Kyiv Independent",
+      "incident_date": null,
+      "reported_at": "2026-11-17T04:23:49+00:00",
+      "first_detected": "2026-11-23T03:43:38+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "New",
+      "review_status": "Needs review",
+      "summary": "Fire reported at major Russian petrochemical complex in Bashkortostan amid drone attack The Kyiv Independent",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "fire"
+        ],
+        "severity": [
+          "fire"
+        ]
+      },
+      "sources": [
         {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "updated",
-          "changes": [
-            "Added source: marketsandmarkets.com"
-          ]
-        },
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "updated",
-          "changes": [
-            "Added source: marketsandmarkets.com"
-          ]
+          "title": "Fire reported at major Russian petrochemical complex in Bashkortostan amid drone attack - The Kyiv Independent",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzZkMGt3YWpsV2RVWERndTBHT1l5Z2NIeVNpR2lzLXFPbUJpTV9BYktDTXdkR1phZDlhS0xPQldvN0FTeUVlZWtMOWE1MVhpOE9vM243UnRFUUs0V1NmLW1CUE42R0lCUllpUWFWWHN0SnFfMzB5M0hZRUFJUG9OcWFuZnpMOGVmazdJQVBYQ0V1OEE5Y1Bwc2hRVmkwUm1xOTNOendjVzJRVk0zTS1IVkM3Z0tLa28?oc=5",
+          "original_url": null,
+          "discovery_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZzZkMGt3YWpsV2RVWERndTBHT1l5Z2NIeVNpR2lzLXFPbUJpTV9BYktDTXdkR1phZDlhS0xPQldvN0FTeUVlZWtMOWE1MVhpOE9vM243UnRFUUs0V1NmLW1CUE42R0lCUllpUWFWWHN0SnFfMzB5M0hZRUFJUG9OcWFuZnpMOGVmazdJQVBYQ0V1OEE5Y1Bwc2hRVmkwUm1xOTNOendjVzJRVk0zTS1IVkM3Z0tLa28?oc=5",
+          "retrieval_status": "aggregator_only",
+          "retrieved_at": "2026-11-23T03:46:13+00:00",
+          "http_status": 200,
+          "domain": "kyivindependent.com",
+          "source_name": "The Kyiv Independent",
+          "published_at": "2026-11-17T04:23:49+00:00",
+          "updated_at": null,
+          "discovered_at": null,
+          "date_basis": "RSS publication date",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Fire reported at major Russian petrochemical complex in Bashkortostan amid drone attack The Kyiv Independent"
         }
       ],
-      "legacy_review_status": "Under Review"
+      "change_history": [
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        }
+      ]
     },
     {
       "incident_id": "PSI-2026-0532",
@@ -7887,7 +7752,7 @@
       "reported_at": "2026-11-15T10:09:50+00:00",
       "first_detected": "2026-11-16T02:45:29+00:00",
       "last_updated": "2026-11-16T02:45:29+00:00",
-      "status": "New",
+      "status": "Active",
       "review_status": "Needs review",
       "summary": "Drone Strike Sparks Fire at One of Russia’s Largest Petrochemical Plants 800 Miles From Ukraine UNITED24 Media",
       "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
@@ -7950,7 +7815,7 @@
       "reported_at": "2026-11-15T09:35:00+00:00",
       "first_detected": "2026-11-16T02:45:29+00:00",
       "last_updated": "2026-11-16T02:45:29+00:00",
-      "status": "New",
+      "status": "Active",
       "review_status": "Needs review",
       "summary": "Drones attack Russia’s Nizhnekamsk as fire breaks out at major petrochemical plant The New Voice of Ukraine",
       "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
@@ -8013,7 +7878,7 @@
       "reported_at": "2026-11-15T07:28:52+00:00",
       "first_detected": "2026-11-16T02:45:29+00:00",
       "last_updated": "2026-11-16T02:45:29+00:00",
-      "status": "New",
+      "status": "Active",
       "review_status": "Needs review",
       "summary": "Petrochemical Plant in Nizhnekamsk Catches Fire After Drone Attack Мілітарний",
       "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
@@ -8076,7 +7941,7 @@
       "reported_at": "2026-11-15T05:51:00+00:00",
       "first_detected": "2026-11-16T02:45:29+00:00",
       "last_updated": "2026-11-16T02:45:29+00:00",
-      "status": "New",
+      "status": "Active",
       "review_status": "Needs review",
       "summary": "Drone attack on Russia's Tatarstan causes fire at one of Europe's largest petrochemical plants – photo Українська правда",
       "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
@@ -8139,7 +8004,7 @@
       "reported_at": "2026-11-13T09:26:00+00:00",
       "first_detected": "2026-11-16T02:45:29+00:00",
       "last_updated": "2026-11-16T02:45:29+00:00",
-      "status": "New",
+      "status": "Active",
       "review_status": "Needs review",
       "summary": "Ukrainian Drone Attack Kills 4 Workers, Sparks Fire at Volgograd Oil Refinery The Moscow Times",
       "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
@@ -10778,7 +10643,7 @@
       "reported_at": "2026-10-07T07:00:00+00:00",
       "first_detected": "2026-10-26T01:13:09+00:00",
       "last_updated": "2026-11-16T02:45:29+00:00",
-      "status": "Updated",
+      "status": "Active",
       "review_status": "Needs review",
       "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
       "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
@@ -13058,510 +12923,6 @@
       "change_history": [
         {
           "timestamp": "2026-08-31T01:23:08+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0259",
-      "stream": "Cross-Industry",
-      "title": "Auto body shop fire spreads to Newhall Refinery restaurant in Santa Clarita, other businesses - ABC7 Los Angeles",
-      "incident_date": null,
-      "reported_at": "2026-08-24T19:31:30+00:00",
-      "first_detected": "2026-08-31T01:23:08+00:00",
-      "last_updated": "2026-08-31T01:23:08+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.25
-      },
-      "keyword_evidence": {
-        "semiconductor": [],
-        "process_safety": [
-          "fire"
-        ],
-        "severity": [
-          "fire"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Auto body shop fire spreads to Newhall Refinery restaurant in Santa Clarita, other businesses - ABC7 Los Angeles",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMndZd2t6c2lhOVFGQnFDeldlWnNpT1pWMXI5czc5OXBsR0JQbXh5WjlHdkdqRk5KakZiWkp6eHdWM3MtdUpKQ1hBNnZWOVVWZ3YzQ2hYbG42R3V4bVgtRGdseUJwUTRwdlpRZDVIUXJfckRyZlhHS0lkQlpiY0FpT3BBUnh5WDRWYTVsZk1rOFA4UjZxUkFr0gGcAUFVX3lxTE5LaFVtU2JjbnpFQ3VYS1dtbGhLMVpVRHJ6TGNDZXNCUExKQzBmM1R1VUx3Mzd2bktrbkVaX0cyeTNYX1ZfSjduYzA2b2ZlWEtnT2xDVTd0aC1iTl85MzF6R09PY0JrMWxjU1FCU2VxUWQwT2M3cnJuSE9FMHAwWjZrR25id19TMFIyVlMzcUphSzdXaTE2QzdBa2xubA?oc=5",
-          "domain": "abc7.com",
-          "source_name": "ABC7 Los Angeles",
-          "published_at": "2026-08-24T19:31:30+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-31T01:23:08+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0227",
-      "stream": "Cross-Industry",
-      "title": "Ukraine Strikes Russian Oil Refinery, Fire Erupts at Ozon Logistics Complex - Межа. Новини України.",
-      "incident_date": null,
-      "reported_at": "2026-08-22T09:45:01+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.25
-      },
-      "keyword_evidence": {
-        "semiconductor": [],
-        "process_safety": [
-          "fire"
-        ],
-        "severity": [
-          "fire"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Ukraine Strikes Russian Oil Refinery, Fire Erupts at Ozon Logistics Complex - Межа. Новини України.",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZOGN0RW5kVG1ibUg2Q0wxVTVrSGdHaTYwMWtESS1sNFJmMm5TUlVHTjczb0hJX0Y5aU5LVzlGdW9hTzM5ZEEzZWVxX3BXcVQ4azlXM0Z0VklKT2F3amFyalpwWm1GcnM1VDJ1UVl3?oc=5",
-          "domain": "mezha.net",
-          "source_name": "Межа. Новини України.",
-          "published_at": "2026-08-22T09:45:01+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0228",
-      "stream": "Cross-Industry",
-      "title": "Fire Point confirms strikes on oil refinery and Ozon warehouse in Russia's Samara region - RBC-Ukraine",
-      "incident_date": null,
-      "reported_at": "2026-08-22T08:30:55+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.25
-      },
-      "keyword_evidence": {
-        "semiconductor": [],
-        "process_safety": [
-          "fire"
-        ],
-        "severity": [
-          "fire"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Fire Point confirms strikes on oil refinery and Ozon warehouse in Russia's Samara region - RBC-Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3BxbGpybTlUeUZBdkZUQVh3LW05ZGVLS1lpTkdXbDBKcGQ2TU5OZDV5YVVTYkRsRUVwZ191TXl1b1BheWxtS2JsbVlWbWpIdnNoNk9seFlsWWN3TDU3a3FnMXQxLVdiOVRnLU1nbHZJVXNPY3N0NXNNaFlvdWIwcUxBbm9DdTI1ZmNRcmQ3Mzh2QQ?oc=5",
-          "domain": "newsukraine.rbc.ua",
-          "source_name": "RBC-Ukraine",
-          "published_at": "2026-08-22T08:30:55+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0229",
-      "stream": "Cross-Industry",
-      "title": "Drones attacked the Novokuybyshevsk oil refinery in Russia; a fire has broken out at the plant - UkrMedia News",
-      "incident_date": null,
-      "reported_at": "2026-08-22T06:00:56+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.25
-      },
-      "keyword_evidence": {
-        "semiconductor": [],
-        "process_safety": [
-          "fire"
-        ],
-        "severity": [
-          "fire"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Drones attacked the Novokuybyshevsk oil refinery in Russia; a fire has broken out at the plant - UkrMedia News",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04b2NvMkZhVlRCcm9tM3dQQWFkRmxpSlNiVHhZdGNzdE1JTENuMnlZYlhOUVdINEpzOHBOajgza1RmaWl6WTBGT29pLTNPM1UtQ1cyU2pSWUJCQnBJWkxLZ0s1N1k1NFpqZFJNbGlvcGpXZ196NjdNdA?oc=5",
-          "domain": "ukrmedia.news",
-          "source_name": "UkrMedia News",
-          "published_at": "2026-08-22T06:00:56+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0230",
-      "stream": "Cross-Industry",
-      "title": "Drone strike sparks huge fire at Russian Novokuibyshevsk oil refinery - RBC-Ukraine",
-      "incident_date": null,
-      "reported_at": "2026-08-22T05:19:30+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.25
-      },
-      "keyword_evidence": {
-        "semiconductor": [],
-        "process_safety": [
-          "fire"
-        ],
-        "severity": [
-          "fire"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Drone strike sparks huge fire at Russian Novokuibyshevsk oil refinery - RBC-Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDU5dWlHU2FJOHpFQ2FzZGdZZ1lOYXJqeDdIU3pSMW4yRmE1OGhEeHJoUWwtRXU2VV94UTM5cUNGcjdJazlwcHFVQXZYMVUzZ3pnY0pmSUZiMnJiOUNDWmVNcFJUMXRmOTRuakFQSzdfMjIyV0xHWVBOeWVGVURjRFZ1aFJuZ3VzSmxMQWhjaFBsdw?oc=5",
-          "domain": "newsukraine.rbc.ua",
-          "source_name": "RBC-Ukraine",
-          "published_at": "2026-08-22T05:19:30+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0231",
-      "stream": "Cross-Industry",
-      "title": "In Russia’s Samara region, the Novokuybyshevsk oil refinery caught fire following a UAV attack - Українські Національні Новини (УНН)",
-      "incident_date": null,
-      "reported_at": "2026-08-22T04:28:30+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.25
-      },
-      "keyword_evidence": {
-        "semiconductor": [],
-        "process_safety": [
-          "fire"
-        ],
-        "severity": [
-          "fire"
-        ]
-      },
-      "sources": [
-        {
-          "title": "In Russia’s Samara region, the Novokuybyshevsk oil refinery caught fire following a UAV attack - Українські Національні Новини (УНН)",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY3pWMFNqSzVFLWdpdUtURDdnS3RlTHZKWlNSMS1nVDBrQS1PTEZKTEl2X200aXpnSmlJUXhDNWNvVVotTTJJei1jQlY1QV90R09lcURBUEZtd3E1d0laeEVpQnNBM09NcDZHbmRNZjFhOVBVbmF2T2YxR081UUkwUDlDazRmYmxxRlNQT2UwRG00UlBGTzZvZUFHY3dHaEp3cmlucWNvdHg1Z3RXR0lzV2tGVnZaQdIBtAFBVV95cUxQV0tJekp5OUp4NE1oMklmT291aXFsXzZfeUJXeTJWTUliOVlQaExJSk9ueDM4UklSRzJmc0pHaHp1b2RzRlh4UmY1dzdiZDFmSjQ4eFRzcUFvbHNLcUFELU1FQmNHOFBjWm1GWm1lZHF6cXRDS2duN1NxNk5FV2Q3VUwtUHUwT1FYTnNkcXdTRkdTbUo1S2IxUlk3ekk3S1phV09lOWxuWFp2NWRSaHNvT2NfTk4?oc=5",
-          "domain": "unn.ua",
-          "source_name": "Українські Національні Новини (УНН)",
-          "published_at": "2026-08-22T04:28:30+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0232",
-      "stream": "Cross-Industry",
-      "title": "Drones attack Novokuibyshevsk oil refinery in Russia's Samara Oblast – photo, videos - Українська правда",
-      "incident_date": null,
-      "reported_at": "2026-08-22T03:33:00+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.25
-      },
-      "keyword_evidence": {
-        "semiconductor": [],
-        "process_safety": [
-          "blast"
-        ],
-        "severity": [
-          "blast"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Drones attack Novokuibyshevsk oil refinery in Russia's Samara Oblast – photo, videos - Українська правда",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vZnVxcDNuTG9USmo3Smd3LVJjX1lEVFByN0d0c0Vxd2hLU0NKMTZOcy1TTG1SM3NObVM0dzF2bmp0NUNhMGRVX0ZRY3RlSUtldGtqV0RielMwLWR4VTBhQUhYU2TSAXBBVV95cUxOVXVJN0R3ZVJDTDlfazRBbEd4eHBXQzdfbkNHbkRBS0I3UlFOQTJWajlhMnJiNGJ2RlowMHUzcDdkbnVaeWpDTVdKQmxORWdLOUNMS09mV09mOHZHX0dHQWdoV3JDeTZ1Z2lUakJ1SVIx?oc=5",
-          "domain": "pravda.com.ua",
-          "source_name": "Українська правда",
-          "published_at": "2026-08-22T03:33:00+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0233",
-      "stream": "Cross-Industry",
-      "title": "Fire Breaks Out at Rosneft-Owned Refinery After Ukrainian Drone Strike - Crude Oil Prices Today | OilPrice.com",
-      "incident_date": null,
-      "reported_at": "2026-08-19T14:30:00+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.25
-      },
-      "keyword_evidence": {
-        "semiconductor": [],
-        "process_safety": [
-          "fire"
-        ],
-        "severity": [
-          "fire"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Fire Breaks Out at Rosneft-Owned Refinery After Ukrainian Drone Strike - Crude Oil Prices Today | OilPrice.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVhSSGhxUUlBMVNtSTBINmoxNExOVGl6MktNZUR5QkJ2VC1HcUpnVzJYWTNJV0tHTEJfd2t4aFV2eEZBTlJucnhIR3o1NkxCOXZJZXdUYms5czkwbmRPV1F1Q2dOSXo3ZEp1ZkFSWU5pNktlZkZHcnR4WHgtWHVxblZUS1hTdW5UdVVmRzNCeTFvbHZSTmJqRHhUM1VlUEVCQXcyM2NCVV84cllNRFdmS0xSeWtZYnlENThKY1ZNRGduRy1W0gHKAUFVX3lxTE5yV3ZtLUg3U21xcXJFUThQSXdkUEpWWmJZUzBER0ppTXIzSnNWRks1YUVNd3lNSUhNelAyeFdZLU9xcmVzSEtaMXVCYmlTbWxSVnlIVWg5bm1FRjFQTUswNHRUdEZrenBEQXh6LTlNWHk1V0o5ZlZMWFJNV01rbEtXV0I0NUd0aTZURzdUZW1TNDktMUlPTlNqcGNtT1Vhc3hsY1JwNlNhX1FMOGJHMDRlcmt3OXc4TkxrT2NIanRpT1A2dGNQY0g4Ync?oc=5",
-          "domain": "oilprice.com",
-          "source_name": "Crude Oil Prices Today | OilPrice.com",
-          "published_at": "2026-08-19T14:30:00+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0234",
-      "stream": "Cross-Industry",
-      "title": "Fire breaks out at Ufa refinery after drone attack damages unit under repair - The New Voice of Ukraine",
-      "incident_date": null,
-      "reported_at": "2026-08-19T09:42:00+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 0,
-        "severity_potential": 1,
-        "confidence": 2,
-        "watch_score": 1.25
-      },
-      "keyword_evidence": {
-        "semiconductor": [],
-        "process_safety": [
-          "fire"
-        ],
-        "severity": [
-          "fire"
-        ]
-      },
-      "sources": [
-        {
-          "title": "Fire breaks out at Ufa refinery after drone attack damages unit under repair - The New Voice of Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnhWVGcxQUJ1aEdabnVwVE1vTFdseTdsYnZTRHlDckdRUmxjXzd5NkM0UFJ0aEttOVl4QlljTGRlb2REQzd0c3FaeGVQdWxGajV5MkZGajI5aEpxajVTVU1YZjI2T0RLUnVtRk1CTkdPTm56SDI1bzBwRUx5dWp6Z2F0cTBMUW1GUXRkUlVWU2puZmE1ZjkwSkVUWEtMeWZ4Y3ZUa0tYS1dfN1l1amtNdtIBpgFBVV95cUxOdk4tLXRQRjNDbTRPRnZYdTA3M1Flemw0OWszaHQyc0xJam1UNk01THFNcXlMWjJ2X1oyZFJ3bGV3LXVEYVQ0WGtjQm5zTnNnMkNFa00tNHpUMVpreVdzcGZYSEJyWEp4T0FQTW1wQmpNa3BGV003UkpocnZWcW9vbUpfYXJwMGpBV2tIRmxLZWtiTEUyQ0ExdVVJX0JuQ0hPSW1lTEln?oc=5",
-          "domain": "english.nv.ua",
-          "source_name": "The New Voice of Ukraine",
-          "published_at": "2026-08-19T09:42:00+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
           "type": "new",
           "changes": [
             "Incident first detected by monitoring workflow"
@@ -17708,454 +17069,6 @@
       "legacy_review_status": "Under Review"
     },
     {
-      "incident_id": "PSI-2026-0236",
-      "stream": "Semiconductor",
-      "title": "Why PSI is Outperforming Traditional Semiconductor ETFs in 2026 - ETF Database",
-      "incident_date": null,
-      "reported_at": "2026-08-21T15:52:08+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 0,
-        "confidence": 2,
-        "watch_score": 1.1
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct"
-        ],
-        "severity": []
-      },
-      "sources": [
-        {
-          "title": "Why PSI is Outperforming Traditional Semiconductor ETFs in 2026 - ETF Database",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTlLeVdDQjNRZ3lGWHFfTEVnMUg1ZUJ2MXV1SGgtWkJ2TmlJeXg4dTZEaUtoZi1ndXRfYmxkdHNvVEtJdlZsZ2RFaWdiOG4waVV2N2Yyek5YdXhOUDVrOEtBajQ5eFVfY0Z0aGJYWWpRYXlCOUw3YVRQMXE2UTFOdjB2NDFDVHZ0Uzd5U3ZMX0xvZ1hldC10NzhvM3VkSWs?oc=5",
-          "domain": "etfdb.com",
-          "source_name": "ETF Database",
-          "published_at": "2026-08-21T15:52:08+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0237",
-      "stream": "Semiconductor",
-      "title": "Vietnam semiconductor industry to benefit from $40 million Messer investment in industrial gas - Digital Watch Observatory",
-      "incident_date": null,
-      "reported_at": "2026-08-21T13:03:12+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 0,
-        "confidence": 2,
-        "watch_score": 1.1
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct"
-        ],
-        "severity": []
-      },
-      "sources": [
-        {
-          "title": "Vietnam semiconductor industry to benefit from $40 million Messer investment in industrial gas - Digital Watch Observatory",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwR2NfTG5wMXhBWTY4YkMySC1TNFhMN0VpclhBRUlvUVZydFphSnlsQW9NX1ZndDE1aVYwWTdMYXU5VTFiNm1aM1Z2MFhXNEgtNDZDbmVEM0NXcXl1RW9EVnFNT0ZNSmlNemxVMU84endZczZvYlE?oc=5",
-          "domain": "dig.watch",
-          "source_name": "Digital Watch Observatory",
-          "published_at": "2026-08-21T13:03:12+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0238",
-      "stream": "Semiconductor",
-      "title": "Messer Boosts Vietnam Gas Capacity to Support Semiconductor Growth - ChemAnalyst",
-      "incident_date": null,
-      "reported_at": "2026-08-21T06:55:11+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 0,
-        "confidence": 2,
-        "watch_score": 1.1
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct"
-        ],
-        "severity": []
-      },
-      "sources": [
-        {
-          "title": "Messer Boosts Vietnam Gas Capacity to Support Semiconductor Growth - ChemAnalyst",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGZLaG1EU3dMaUVTR3FObzRYeW92RUNEcGRmRms4NEVuOF9WcjBKS1JoZ2Y2bWRIS3lFd3VKWnlIWTg2T25HM0I0MnRfcFl0WnNWZlJWMFluTE42LXNpcTJxbVB5b2l6LVAwS25NNjdic3duZE54X1laNmdOdGJHQ0preWlJUUx6TnFTUXhINktaM0w4NGJST2VtaWZRZnVEcGtUTkJpbw?oc=5",
-          "domain": "chemanalyst.com",
-          "source_name": "ChemAnalyst",
-          "published_at": "2026-08-21T06:55:11+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0239",
-      "stream": "Semiconductor",
-      "title": "Dual Gauge Manifolds Market to Reach 171 Index by 2035 on Semiconductor Capex and Gas Network Modernization - IndexBox",
-      "incident_date": null,
-      "reported_at": "2026-08-20T21:31:17+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 0,
-        "confidence": 2,
-        "watch_score": 1.1
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct"
-        ],
-        "severity": []
-      },
-      "sources": [
-        {
-          "title": "Dual Gauge Manifolds Market to Reach 171 Index by 2035 on Semiconductor Capex and Gas Network Modernization - IndexBox",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORHpYVlpmYWU5X1BYOGdVbFBKNC1ISmRyVENfajluSnpqX1FMV29ZdEdaOXhSc01KenBodlVmSFQ5VHpJdi1rSGk4OTJ1bzRxTklOcFdzTmZzank5YWJndTkyeU5JM3JUcC1Bb2Y0aVVPX0xCaEhZYnpfV25fdS1uU0twVTlmRkZyeHNWQ3ZaVno5NTVnZGJfbmt4Z0xObGhZaHMtVWo5aDA3N2N5T1dTa2dBNkZEcF9CRVYweWozSnZRVnN4cHQzamhFeW1YODhuWTdF?oc=5",
-          "domain": "indexbox.io",
-          "source_name": "IndexBox",
-          "published_at": "2026-08-20T21:31:17+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0240",
-      "stream": "Semiconductor",
-      "title": "xETFs Launches ETF to Capture Leading Firms Across the Full Korea AI Semiconductor Ecosystem: KSMH - Business Wire",
-      "incident_date": null,
-      "reported_at": "2026-08-19T14:34:00+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 0,
-        "confidence": 2,
-        "watch_score": 1.1
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct"
-        ],
-        "severity": []
-      },
-      "sources": [
-        {
-          "title": "xETFs Launches ETF to Capture Leading Firms Across the Full Korea AI Semiconductor Ecosystem: KSMH - Business Wire",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNVZGUUY4bk5VWmw0SVpkcUZFUmdxdnNLbjBpWG5xMUFqN2RMbW1xd0NZTXZNM0s3bDZtWjE4OVV4UFVHVFNIckFYZmp5eE54WFJBcjk0OE1JWHBHSllwcUFVSktEYWFpeUt0Tjl6aWZBb25NLXpobGUzZll2MVN2UVFrQW9TNVBCUzNmTlE4TERPdHhXcFNIMDBsTG9DZU5NQlBibkJRUUJsZ0lONjdXQ1V0c2VlWlJLaEpzMDZzRVowcUFYQlhYaWZFdkRsSTA5ZWRGekJJMTg3WDNXbkR1U1dyR1BIcmVnTlE?oc=5",
-          "domain": "businesswire.com",
-          "source_name": "Business Wire",
-          "published_at": "2026-08-19T14:34:00+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0241",
-      "stream": "Semiconductor",
-      "title": "Precision Micro reports 43% growth as semiconductor supply chains scale - Engineer Live",
-      "incident_date": null,
-      "reported_at": "2026-08-19T11:26:45+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 0,
-        "confidence": 2,
-        "watch_score": 1.1
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct"
-        ],
-        "severity": []
-      },
-      "sources": [
-        {
-          "title": "Precision Micro reports 43% growth as semiconductor supply chains scale - Engineer Live",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPejNUdFBvaDVGdGVKNkJwRGp1Z1lJcU1nZTBOcEYtXzFEd3F5U1BxTTVYWFNmYjRJekVtaEdYNy1PaG54OTAyQnk2a2lGVlpWaG8tVHQtVExGVXVCTUk4LVlyQkJIRW5MeG1zcHdWTlY4MloxUW1zZzFhZnRNTnhCeFJFYXMtN0lZMDdiRUEtdENnUUplc2RMZ3g2WG4?oc=5",
-          "domain": "engineerlive.com",
-          "source_name": "Engineer Live",
-          "published_at": "2026-08-19T11:26:45+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0242",
-      "stream": "Semiconductor",
-      "title": "Semiconductor Boom Fuels Profit Surge for South Korean Material Firms - 조선일보",
-      "incident_date": null,
-      "reported_at": "2026-08-19T07:07:36+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 0,
-        "confidence": 2,
-        "watch_score": 1.1
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct"
-        ],
-        "severity": []
-      },
-      "sources": [
-        {
-          "title": "Semiconductor Boom Fuels Profit Surge for South Korean Material Firms - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUsxdXZLck1CeXVBR3VFcGFDZ0x6dmVUZEs5US01cUlIaHp2R3lwaFBvUFlTNmVFOVVicTV2Z21IazdhYmtTcEE1ekloUmNxLTVHYW5tWkxyU19Cc0NIbjlUQ253eFpCUTE5MERXR0dTV0tIbkN5N1FwYzRPQ21ZSnRHRVBteXY5?oc=5",
-          "domain": "chosun.com",
-          "source_name": "조선일보",
-          "published_at": "2026-08-19T07:07:36+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
-      "incident_id": "PSI-2026-0243",
-      "stream": "Semiconductor",
-      "title": "Semiconductor Sector's Chinese Raw Material Dependency Deepens Vulnerability - 조선일보",
-      "incident_date": null,
-      "reported_at": "2026-08-18T06:20:06+00:00",
-      "first_detected": "2026-08-23T23:36:22+00:00",
-      "last_updated": "2026-08-23T23:36:22+00:00",
-      "status": "Active",
-      "review_status": "Needs review",
-      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
-      "process_safety_concern": "Exhaust and abatement-system reliability.",
-      "scores": {
-        "source_reliability": 2,
-        "process_safety_relevance": 1,
-        "semiconductor_relevance": 1,
-        "severity_potential": 0,
-        "confidence": 2,
-        "watch_score": 1.1
-      },
-      "keyword_evidence": {
-        "semiconductor": [
-          "semiconductor"
-        ],
-        "process_safety": [
-          "duct"
-        ],
-        "severity": []
-      },
-      "sources": [
-        {
-          "title": "Semiconductor Sector's Chinese Raw Material Dependency Deepens Vulnerability - 조선일보",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHNlSG1NTllZc1VTOEZVeENUaTZ3X2FUMGI5RjBBS2h1TjZzNHVpZDVmcnhrcUR3NUpoQXVpbWs3MVppZEdtZFBVVDh6U2lydlZ5SkxCcTRaeW42blhaUzc2a0UwZ2Z0d3NJREdlZWpHR3NvTDNoS3UtY2t5Vm8wNmFmaVNNLWhM?oc=5",
-          "domain": "chosun.com",
-          "source_name": "조선일보",
-          "published_at": "2026-08-18T06:20:06+00:00",
-          "source_country": null,
-          "language": "English",
-          "reliability": 2,
-          "discovery_sources": [
-            "Google News RSS"
-          ],
-          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
-        }
-      ],
-      "change_history": [
-        {
-          "timestamp": "2026-08-23T23:36:22+00:00",
-          "type": "new",
-          "changes": [
-            "Incident first detected by monitoring workflow"
-          ]
-        }
-      ],
-      "legacy_review_status": "Under Review"
-    },
-    {
       "incident_id": "PSI-2026-0461",
       "stream": "Cross-Industry",
       "title": "Egg-like stench in Richmond area traced to hydrogen sulfide from Chevron refinery - Richmondside",
@@ -20438,6 +19351,70 @@
         }
       ],
       "legacy_review_status": "Confirmed"
+    },
+    {
+      "incident_id": "PSI-2026-0221",
+      "stream": "Cross-Industry",
+      "title": "Eight firefighters were killed battling a massive refinery blaze on this week in Philly history - Inquirer.com",
+      "incident_date": null,
+      "reported_at": "2026-08-21T10:01:00+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 4,
+        "confidence": 2,
+        "watch_score": 1.85
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "fire"
+        ],
+        "severity": [
+          "fire",
+          "killed"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Eight firefighters were killed battling a massive refinery blaze on this week in Philly history - Inquirer.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTEs5RlFYLVFwYzZBV0hROTVvakRPTlF2b1JYU0x5X3hRcG55a01oa2hCMlRKaHgzemVkYnUyMTctcmtIeFNjXzBVd2RPdlM3RTZsMnhPYVJTMFJxUmJIVXlVUkhvRDV3VWY5azd3VmswS1cxWlgydi1IMFM5XzJCTTYxVFpUdC0zZnc?oc=5",
+          "domain": "inquirer.com",
+          "source_name": "Inquirer.com",
+          "published_at": "2026-08-21T10:01:00+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
     },
     {
       "incident_id": "PSI-2026-0194",
@@ -22877,6 +21854,204 @@
       "legacy_review_status": "Confirmed"
     },
     {
+      "incident_id": "PSI-2026-0222",
+      "stream": "Semiconductor",
+      "title": "First Trust Nasdaq Semiconductor ETF surges 134% in a year, but retirees should size exposure carefully. - Pluang",
+      "incident_date": null,
+      "reported_at": "2026-08-20T21:50:09+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 2,
+        "semiconductor_relevance": 1,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.6
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct",
+          "exposure"
+        ],
+        "severity": [
+          "exposure"
+        ]
+      },
+      "sources": [
+        {
+          "title": "First Trust Nasdaq Semiconductor ETF surges 134% in a year, but retirees should size exposure carefully. - Pluang",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9INWhUb1NlODdaamotUnJkQjdLTGVRamRlenk5TDZzajJscmhFMmoxM0RnZV81bHhyOENnN1MzdnVpbVAwamM1dGFieTVEemlVRTNxWEFncnlpSjFWMWxqamk1SUJ4VHVXYzd4aTBzRVVOTlVMSnRNMGh3?oc=5",
+          "domain": "pluang.com",
+          "source_name": "Pluang",
+          "published_at": "2026-08-20T21:50:09+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0223",
+      "stream": "Semiconductor",
+      "title": "xETFs Launches KSMH to Provide Targeted Exposure to Korea’s AI Semiconductor Ecosystem - FF News",
+      "incident_date": null,
+      "reported_at": "2026-08-19T19:37:10+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 2,
+        "semiconductor_relevance": 1,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.6
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct",
+          "exposure"
+        ],
+        "severity": [
+          "exposure"
+        ]
+      },
+      "sources": [
+        {
+          "title": "xETFs Launches KSMH to Provide Targeted Exposure to Korea’s AI Semiconductor Ecosystem - FF News",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnAyR1NrUHJMNkN0dU5NdHF0NVZWWnVBMUg3N3pSQ3hSXzNWVEh5WXJCMEZreUMzOEh2OWJPQUFZZzNUSE5USEc0V2xobURmRU9BYzZZcXBCSFVLVUNBYlA4ZHNMMndOTnpmMFloTk51VGNtLTdPLWhraGl3Uk1tRnljbVpVcDVmV2ZDSXlIRUZGMGdKNzBNaXVMLWZ2ZW1GSW5WNEZGWnN2VFVVRmc?oc=5",
+          "domain": "ffnews.com",
+          "source_name": "FF News",
+          "published_at": "2026-08-19T19:37:10+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0224",
+      "stream": "Semiconductor",
+      "title": "Semiconductor Sector Exposure: Technology-Focused Income Strategy Through Global Chip Manufacturing and Design (ASX:SEMI) - Kalkine",
+      "incident_date": null,
+      "reported_at": "2026-08-18T10:19:00+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 2,
+        "semiconductor_relevance": 1,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.6
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct",
+          "exposure"
+        ],
+        "severity": [
+          "exposure"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Semiconductor Sector Exposure: Technology-Focused Income Strategy Through Global Chip Manufacturing and Design (ASX:SEMI) - Kalkine",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaXo3d0FhSm5RS3IzcW1FNGVqVThPeURwaGFzTGJWU2VZb1Q2OEp2VXM3TGtjZ0p3YWY4eFgtYjAwYnhNRi1DWlJMQWpMcmJFWUpZLW0zSHJMUUNkc0htQk51T0RmRlI4aGIyN0lWTlEwbEVaMlNCSU12R0ZZTHNPYlA0YUJWaFF0TEt5NHRraFlpT1g4WkFhMFZsb0ktdjhlTEZod2RrZ3M2T19tcmlFMU11d2FxRlZ5ZE9wVWNSOEZCQkE1cnp0eTd0a2JqR2tDQ1RhWmQya05VZG12RFo3VVZSUFM3NklLYkUzUw?oc=5",
+          "domain": "kalkine.com.au",
+          "source_name": "Kalkine",
+          "published_at": "2026-08-18T10:19:00+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
       "incident_id": "PSI-2026-0195",
       "stream": "Semiconductor",
       "title": "Global X Semiconductor ETF (ASX:SEMI) to Consider for Semiconductor Exposure - Kalkine",
@@ -24457,6 +23632,70 @@
       "legacy_review_status": "Under Review"
     },
     {
+      "incident_id": "PSI-2026-0225",
+      "stream": "Cross-Industry",
+      "title": "Emergency response following chemical leak at Viva Refinery - Geelong Advertiser",
+      "incident_date": null,
+      "reported_at": "2026-08-22T20:23:00+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Toxic-gas or hazardous-material containment, detection and emergency isolation.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 2,
+        "confidence": 2,
+        "watch_score": 1.45
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "chemical leak"
+        ],
+        "severity": [
+          "emergency response",
+          "leak"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Emergency response following chemical leak at Viva Refinery - Geelong Advertiser",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb0J4UmNDTXVpeFhLM1hoLWJpbXY1TTBTWE1qclRVOVRtRE84WGpTWTl3d3BWbUt2UGZEX1pTUGw0dzBnQkpseWlkZm91d0dWXzBFRnJ6RTc2cnVMY2hSYThHOEVRbktqbUJKUVJlUmVtRkpPN1JNLWhRWVdoNkE4UDV6WnBHbjB0Q01RZGwxeFV5MHBzN2ZkeHQ4LUxTV2NCd0plYlJtY25keFFYS3VTa1Z4c2N2dmtGRFVDRTJuY3ZxZFoxcWpGVm9hNVh1bW1uUVpwSXljUlNRTkNrRC1WVjNxRGpESHZsOVU4UdIB8gFBVV95cUxPemRvOTJHa05aRXJQb1hpWkVVdHp1VzRrbGNiM09STnNMNUgxZnlvSnNTOC1lZ3VNdVpQek05R1VRVGVKLUlWOTRNbFgxUUVPOE91TUVzSjRtMm1HV1A5SG15Rm1oTjZtc2RQTTRUVXlBTVNZbm11Ql9ibDJqbXR0ZENmUVdUQUctT0puanB0Wmp3THlXT2F5OU56NzJTeXBwZ3VnQnNONHc2Tm5CQ3JRMzA1ZGdWeWp3MDZfM2luNS1TRE5SbHNWWnR4VnJGeW13dHpuQXgwbUkySUlISGx4V2VGWmt1TmhkMFdGNk56VFY2dw?oc=5",
+          "domain": "geelongadvertiser.com.au",
+          "source_name": "Geelong Advertiser",
+          "published_at": "2026-08-22T20:23:00+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
       "incident_id": "PSI-2026-0196",
       "stream": "Cross-Industry",
       "title": "Video. One dead, several injured in Rotterdam port blast at Gunvor refinery - Euronews.com",
@@ -24768,6 +24007,70 @@
         },
         {
           "timestamp": "2026-09-28T01:41:20+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0226",
+      "stream": "Semiconductor",
+      "title": "UP-Japan investment meet to focus on green hydrogen, semiconductor push - Business Standard",
+      "incident_date": null,
+      "reported_at": "2026-08-19T06:34:26+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response; exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 2,
+        "semiconductor_relevance": 1,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.4
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct",
+          "hydrogen"
+        ],
+        "severity": []
+      },
+      "sources": [
+        {
+          "title": "UP-Japan investment meet to focus on green hydrogen, semiconductor push - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDQyUGNZSHk0Vm1IdTNfLVRXaDNzaFh4QkJQMWN3WHRuOU5iVjFTRjZnc3dKVmlXY3MwbEI5ODFPeGhuYm9VanA2QldKVFpuSWFocjNPaVNPNmlRT0JTTHRENnRwX1R1bmlzNE9pdUtnZElyRkVUdEljQ2ZJamtsZkdoSzRGSnRpREtvRlV6SHJGSlUtYjNaSWtvNVlMMU5uOHBSMllvOTN0cWFySHMwZmVtMUwwRjFsT0NjaEgwSldoTEJ0am1NTDlBb3Z5bTRuSXNKb9IB2gFBVV95cUxQcE4ySjVTck9OVFMtcVRFajZtb3I0eWtIMVR4bU15RkNsZXpNVkcwdll4NDk0WXNSZEFvLUtyb2wtYllQR3lpek00QjJYU0I5T19ZOVF0SlRhMG01Q2Jxb09JanB2eEpsZTNqYmpwUmhRZUpJRFdLTkgxLVFIaDJ6R2JDWXcwYTVSMnRYRW5IVVFmMEhKdnB6VUUtUnVPUFRPR0xNa1o0dC13aVBOUFdYR3E0ZGtWS25xMFBwMGVvMExhXzhQNHgzb0pCd0RyU21NSXIxSUthSmpfQQ?oc=5",
+          "domain": "business-standard.com",
+          "source_name": "Business Standard",
+          "published_at": "2026-08-19T06:34:26+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
           "type": "archived",
           "changes": [
             "Moved outside the rolling 90-day window"
@@ -26430,6 +25733,111 @@
         },
         {
           "timestamp": "2026-10-19T01:18:26+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0235",
+      "stream": "Semiconductor",
+      "title": "Vietnam Semiconductor Chemicals Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
+      "incident_date": null,
+      "reported_at": "2026-08-22T19:50:50+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 0,
+        "confidence": 4,
+        "watch_score": 1.3
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct"
+        ],
+        "severity": []
+      },
+      "sources": [
+        {
+          "title": "Vietnam Semiconductor Chemicals Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXBnUW5uYWVaTkx2anZHX3VTa1dseVo3UjBBNEFQR1d5QVNlWm0wY0NzRHY5YTFSd29Pb2JFcDhfTFREWXBVRGRJR1pldWNRenZjOC02MWlfRjZ1STdvQkNmcnNKalptbEliOTNpNTJqN1JJeXdEMGJvS1Z3UzBueGYxOVRyWWFKT0k5UEdwVi1TdVQ2YXNLTUdSU0E?oc=5",
+          "domain": "marketsandmarkets.com",
+          "source_name": "MarketsandMarkets",
+          "published_at": "2026-08-22T19:50:50+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        },
+        {
+          "title": "Netherlands Semiconductor Chemicals Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaUlKV0Z2ZkNlTFRnZk5xVjNCYU9ndTJmOThVRnZER01fNFJEaEUzcWhhVS0yR1VjZ1liOUFnWkpsMGNjbzZETmZzLUZmZEVsNVJEcEM2OGZpbEFnaUg4OC1aZHRGTDBLUGNGZS1qM0d4U1FZanZTUnV4SmxsT2hIOEtXSVVFWGpBS3pHLTd1aFRUX1RYLUxFcGsybFFka0t1Tnc?oc=5",
+          "domain": "marketsandmarkets.com",
+          "source_name": "MarketsandMarkets",
+          "published_at": "2026-08-22T19:48:41+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        },
+        {
+          "title": "North-America Semiconductor Chemicals Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUmp0amdEYkhFMFdRRkpNQmZEUU53dkpGN01VdG5fU0dQUmU5MmZDb3hqeG9hbGZqQ0M4Z3laZXF3NkhFOFhXdG5zNl9XTUpBbnRReTFPelRuU1otX3pxaEhENjZERU53V1BLSVhFemdmbWhUOU95Nm10YUUwb3pSLWRhLUhsVURUSTR1eVM4X1VfdXFsX3ZUeGtmZmN3N1V1SjF1Tw?oc=5",
+          "domain": "marketsandmarkets.com",
+          "source_name": "MarketsandMarkets",
+          "published_at": "2026-08-19T16:50:16+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "updated",
+          "changes": [
+            "Added source: marketsandmarkets.com"
+          ]
+        },
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "updated",
+          "changes": [
+            "Added source: marketsandmarkets.com"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
           "type": "archived",
           "changes": [
             "Moved outside the rolling 90-day window"
@@ -28499,6 +27907,573 @@
         },
         {
           "timestamp": "2026-07-19T13:19:02+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0259",
+      "stream": "Cross-Industry",
+      "title": "Auto body shop fire spreads to Newhall Refinery restaurant in Santa Clarita, other businesses - ABC7 Los Angeles",
+      "incident_date": null,
+      "reported_at": "2026-08-24T19:31:30+00:00",
+      "first_detected": "2026-08-31T01:23:08+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "fire"
+        ],
+        "severity": [
+          "fire"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Auto body shop fire spreads to Newhall Refinery restaurant in Santa Clarita, other businesses - ABC7 Los Angeles",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMndZd2t6c2lhOVFGQnFDeldlWnNpT1pWMXI5czc5OXBsR0JQbXh5WjlHdkdqRk5KakZiWkp6eHdWM3MtdUpKQ1hBNnZWOVVWZ3YzQ2hYbG42R3V4bVgtRGdseUJwUTRwdlpRZDVIUXJfckRyZlhHS0lkQlpiY0FpT3BBUnh5WDRWYTVsZk1rOFA4UjZxUkFr0gGcAUFVX3lxTE5LaFVtU2JjbnpFQ3VYS1dtbGhLMVpVRHJ6TGNDZXNCUExKQzBmM1R1VUx3Mzd2bktrbkVaX0cyeTNYX1ZfSjduYzA2b2ZlWEtnT2xDVTd0aC1iTl85MzF6R09PY0JrMWxjU1FCU2VxUWQwT2M3cnJuSE9FMHAwWjZrR25id19TMFIyVlMzcUphSzdXaTE2QzdBa2xubA?oc=5",
+          "domain": "abc7.com",
+          "source_name": "ABC7 Los Angeles",
+          "published_at": "2026-08-24T19:31:30+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-31T01:23:08+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0227",
+      "stream": "Cross-Industry",
+      "title": "Ukraine Strikes Russian Oil Refinery, Fire Erupts at Ozon Logistics Complex - Межа. Новини України.",
+      "incident_date": null,
+      "reported_at": "2026-08-22T09:45:01+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "fire"
+        ],
+        "severity": [
+          "fire"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Ukraine Strikes Russian Oil Refinery, Fire Erupts at Ozon Logistics Complex - Межа. Новини України.",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZOGN0RW5kVG1ibUg2Q0wxVTVrSGdHaTYwMWtESS1sNFJmMm5TUlVHTjczb0hJX0Y5aU5LVzlGdW9hTzM5ZEEzZWVxX3BXcVQ4azlXM0Z0VklKT2F3amFyalpwWm1GcnM1VDJ1UVl3?oc=5",
+          "domain": "mezha.net",
+          "source_name": "Межа. Новини України.",
+          "published_at": "2026-08-22T09:45:01+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0228",
+      "stream": "Cross-Industry",
+      "title": "Fire Point confirms strikes on oil refinery and Ozon warehouse in Russia's Samara region - RBC-Ukraine",
+      "incident_date": null,
+      "reported_at": "2026-08-22T08:30:55+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "fire"
+        ],
+        "severity": [
+          "fire"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Fire Point confirms strikes on oil refinery and Ozon warehouse in Russia's Samara region - RBC-Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3BxbGpybTlUeUZBdkZUQVh3LW05ZGVLS1lpTkdXbDBKcGQ2TU5OZDV5YVVTYkRsRUVwZ191TXl1b1BheWxtS2JsbVlWbWpIdnNoNk9seFlsWWN3TDU3a3FnMXQxLVdiOVRnLU1nbHZJVXNPY3N0NXNNaFlvdWIwcUxBbm9DdTI1ZmNRcmQ3Mzh2QQ?oc=5",
+          "domain": "newsukraine.rbc.ua",
+          "source_name": "RBC-Ukraine",
+          "published_at": "2026-08-22T08:30:55+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0229",
+      "stream": "Cross-Industry",
+      "title": "Drones attacked the Novokuybyshevsk oil refinery in Russia; a fire has broken out at the plant - UkrMedia News",
+      "incident_date": null,
+      "reported_at": "2026-08-22T06:00:56+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "fire"
+        ],
+        "severity": [
+          "fire"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Drones attacked the Novokuybyshevsk oil refinery in Russia; a fire has broken out at the plant - UkrMedia News",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04b2NvMkZhVlRCcm9tM3dQQWFkRmxpSlNiVHhZdGNzdE1JTENuMnlZYlhOUVdINEpzOHBOajgza1RmaWl6WTBGT29pLTNPM1UtQ1cyU2pSWUJCQnBJWkxLZ0s1N1k1NFpqZFJNbGlvcGpXZ196NjdNdA?oc=5",
+          "domain": "ukrmedia.news",
+          "source_name": "UkrMedia News",
+          "published_at": "2026-08-22T06:00:56+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0230",
+      "stream": "Cross-Industry",
+      "title": "Drone strike sparks huge fire at Russian Novokuibyshevsk oil refinery - RBC-Ukraine",
+      "incident_date": null,
+      "reported_at": "2026-08-22T05:19:30+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "fire"
+        ],
+        "severity": [
+          "fire"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Drone strike sparks huge fire at Russian Novokuibyshevsk oil refinery - RBC-Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSDU5dWlHU2FJOHpFQ2FzZGdZZ1lOYXJqeDdIU3pSMW4yRmE1OGhEeHJoUWwtRXU2VV94UTM5cUNGcjdJazlwcHFVQXZYMVUzZ3pnY0pmSUZiMnJiOUNDWmVNcFJUMXRmOTRuakFQSzdfMjIyV0xHWVBOeWVGVURjRFZ1aFJuZ3VzSmxMQWhjaFBsdw?oc=5",
+          "domain": "newsukraine.rbc.ua",
+          "source_name": "RBC-Ukraine",
+          "published_at": "2026-08-22T05:19:30+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0231",
+      "stream": "Cross-Industry",
+      "title": "In Russia’s Samara region, the Novokuybyshevsk oil refinery caught fire following a UAV attack - Українські Національні Новини (УНН)",
+      "incident_date": null,
+      "reported_at": "2026-08-22T04:28:30+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "fire"
+        ],
+        "severity": [
+          "fire"
+        ]
+      },
+      "sources": [
+        {
+          "title": "In Russia’s Samara region, the Novokuybyshevsk oil refinery caught fire following a UAV attack - Українські Національні Новини (УНН)",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY3pWMFNqSzVFLWdpdUtURDdnS3RlTHZKWlNSMS1nVDBrQS1PTEZKTEl2X200aXpnSmlJUXhDNWNvVVotTTJJei1jQlY1QV90R09lcURBUEZtd3E1d0laeEVpQnNBM09NcDZHbmRNZjFhOVBVbmF2T2YxR081UUkwUDlDazRmYmxxRlNQT2UwRG00UlBGTzZvZUFHY3dHaEp3cmlucWNvdHg1Z3RXR0lzV2tGVnZaQdIBtAFBVV95cUxQV0tJekp5OUp4NE1oMklmT291aXFsXzZfeUJXeTJWTUliOVlQaExJSk9ueDM4UklSRzJmc0pHaHp1b2RzRlh4UmY1dzdiZDFmSjQ4eFRzcUFvbHNLcUFELU1FQmNHOFBjWm1GWm1lZHF6cXRDS2duN1NxNk5FV2Q3VUwtUHUwT1FYTnNkcXdTRkdTbUo1S2IxUlk3ekk3S1phV09lOWxuWFp2NWRSaHNvT2NfTk4?oc=5",
+          "domain": "unn.ua",
+          "source_name": "Українські Національні Новини (УНН)",
+          "published_at": "2026-08-22T04:28:30+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0232",
+      "stream": "Cross-Industry",
+      "title": "Drones attack Novokuibyshevsk oil refinery in Russia's Samara Oblast – photo, videos - Українська правда",
+      "incident_date": null,
+      "reported_at": "2026-08-22T03:33:00+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "blast"
+        ],
+        "severity": [
+          "blast"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Drones attack Novokuibyshevsk oil refinery in Russia's Samara Oblast – photo, videos - Українська правда",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1vZnVxcDNuTG9USmo3Smd3LVJjX1lEVFByN0d0c0Vxd2hLU0NKMTZOcy1TTG1SM3NObVM0dzF2bmp0NUNhMGRVX0ZRY3RlSUtldGtqV0RielMwLWR4VTBhQUhYU2TSAXBBVV95cUxOVXVJN0R3ZVJDTDlfazRBbEd4eHBXQzdfbkNHbkRBS0I3UlFOQTJWajlhMnJiNGJ2RlowMHUzcDdkbnVaeWpDTVdKQmxORWdLOUNMS09mV09mOHZHX0dHQWdoV3JDeTZ1Z2lUakJ1SVIx?oc=5",
+          "domain": "pravda.com.ua",
+          "source_name": "Українська правда",
+          "published_at": "2026-08-22T03:33:00+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0233",
+      "stream": "Cross-Industry",
+      "title": "Fire Breaks Out at Rosneft-Owned Refinery After Ukrainian Drone Strike - Crude Oil Prices Today | OilPrice.com",
+      "incident_date": null,
+      "reported_at": "2026-08-19T14:30:00+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "fire"
+        ],
+        "severity": [
+          "fire"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Fire Breaks Out at Rosneft-Owned Refinery After Ukrainian Drone Strike - Crude Oil Prices Today | OilPrice.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVhSSGhxUUlBMVNtSTBINmoxNExOVGl6MktNZUR5QkJ2VC1HcUpnVzJYWTNJV0tHTEJfd2t4aFV2eEZBTlJucnhIR3o1NkxCOXZJZXdUYms5czkwbmRPV1F1Q2dOSXo3ZEp1ZkFSWU5pNktlZkZHcnR4WHgtWHVxblZUS1hTdW5UdVVmRzNCeTFvbHZSTmJqRHhUM1VlUEVCQXcyM2NCVV84cllNRFdmS0xSeWtZYnlENThKY1ZNRGduRy1W0gHKAUFVX3lxTE5yV3ZtLUg3U21xcXJFUThQSXdkUEpWWmJZUzBER0ppTXIzSnNWRks1YUVNd3lNSUhNelAyeFdZLU9xcmVzSEtaMXVCYmlTbWxSVnlIVWg5bm1FRjFQTUswNHRUdEZrenBEQXh6LTlNWHk1V0o5ZlZMWFJNV01rbEtXV0I0NUd0aTZURzdUZW1TNDktMUlPTlNqcGNtT1Vhc3hsY1JwNlNhX1FMOGJHMDRlcmt3OXc4TkxrT2NIanRpT1A2dGNQY0g4Ync?oc=5",
+          "domain": "oilprice.com",
+          "source_name": "Crude Oil Prices Today | OilPrice.com",
+          "published_at": "2026-08-19T14:30:00+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0234",
+      "stream": "Cross-Industry",
+      "title": "Fire breaks out at Ufa refinery after drone attack damages unit under repair - The New Voice of Ukraine",
+      "incident_date": null,
+      "reported_at": "2026-08-19T09:42:00+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Fire and explosion prevention, ignition control and emergency response.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 0,
+        "severity_potential": 1,
+        "confidence": 2,
+        "watch_score": 1.25
+      },
+      "keyword_evidence": {
+        "semiconductor": [],
+        "process_safety": [
+          "fire"
+        ],
+        "severity": [
+          "fire"
+        ]
+      },
+      "sources": [
+        {
+          "title": "Fire breaks out at Ufa refinery after drone attack damages unit under repair - The New Voice of Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnhWVGcxQUJ1aEdabnVwVE1vTFdseTdsYnZTRHlDckdRUmxjXzd5NkM0UFJ0aEttOVl4QlljTGRlb2REQzd0c3FaeGVQdWxGajV5MkZGajI5aEpxajVTVU1YZjI2T0RLUnVtRk1CTkdPTm56SDI1bzBwRUx5dWp6Z2F0cTBMUW1GUXRkUlVWU2puZmE1ZjkwSkVUWEtMeWZ4Y3ZUa0tYS1dfN1l1amtNdtIBpgFBVV95cUxOdk4tLXRQRjNDbTRPRnZYdTA3M1Flemw0OWszaHQyc0xJam1UNk01THFNcXlMWjJ2X1oyZFJ3bGV3LXVEYVQ0WGtjQm5zTnNnMkNFa00tNHpUMVpreVdzcGZYSEJyWEp4T0FQTW1wQmpNa3BGV003UkpocnZWcW9vbUpfYXJwMGpBV2tIRmxLZWtiTEUyQ0ExdVVJX0JuQ0hPSW1lTEln?oc=5",
+          "domain": "english.nv.ua",
+          "source_name": "The New Voice of Ukraine",
+          "published_at": "2026-08-19T09:42:00+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
           "type": "archived",
           "changes": [
             "Moved outside the rolling 90-day window"
@@ -31397,6 +31372,510 @@
         },
         {
           "timestamp": "2026-08-09T23:48:20+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0236",
+      "stream": "Semiconductor",
+      "title": "Why PSI is Outperforming Traditional Semiconductor ETFs in 2026 - ETF Database",
+      "incident_date": null,
+      "reported_at": "2026-08-21T15:52:08+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.1
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct"
+        ],
+        "severity": []
+      },
+      "sources": [
+        {
+          "title": "Why PSI is Outperforming Traditional Semiconductor ETFs in 2026 - ETF Database",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYTlLeVdDQjNRZ3lGWHFfTEVnMUg1ZUJ2MXV1SGgtWkJ2TmlJeXg4dTZEaUtoZi1ndXRfYmxkdHNvVEtJdlZsZ2RFaWdiOG4waVV2N2Yyek5YdXhOUDVrOEtBajQ5eFVfY0Z0aGJYWWpRYXlCOUw3YVRQMXE2UTFOdjB2NDFDVHZ0Uzd5U3ZMX0xvZ1hldC10NzhvM3VkSWs?oc=5",
+          "domain": "etfdb.com",
+          "source_name": "ETF Database",
+          "published_at": "2026-08-21T15:52:08+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0237",
+      "stream": "Semiconductor",
+      "title": "Vietnam semiconductor industry to benefit from $40 million Messer investment in industrial gas - Digital Watch Observatory",
+      "incident_date": null,
+      "reported_at": "2026-08-21T13:03:12+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.1
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct"
+        ],
+        "severity": []
+      },
+      "sources": [
+        {
+          "title": "Vietnam semiconductor industry to benefit from $40 million Messer investment in industrial gas - Digital Watch Observatory",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwR2NfTG5wMXhBWTY4YkMySC1TNFhMN0VpclhBRUlvUVZydFphSnlsQW9NX1ZndDE1aVYwWTdMYXU5VTFiNm1aM1Z2MFhXNEgtNDZDbmVEM0NXcXl1RW9EVnFNT0ZNSmlNemxVMU84endZczZvYlE?oc=5",
+          "domain": "dig.watch",
+          "source_name": "Digital Watch Observatory",
+          "published_at": "2026-08-21T13:03:12+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0238",
+      "stream": "Semiconductor",
+      "title": "Messer Boosts Vietnam Gas Capacity to Support Semiconductor Growth - ChemAnalyst",
+      "incident_date": null,
+      "reported_at": "2026-08-21T06:55:11+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.1
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct"
+        ],
+        "severity": []
+      },
+      "sources": [
+        {
+          "title": "Messer Boosts Vietnam Gas Capacity to Support Semiconductor Growth - ChemAnalyst",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGZLaG1EU3dMaUVTR3FObzRYeW92RUNEcGRmRms4NEVuOF9WcjBKS1JoZ2Y2bWRIS3lFd3VKWnlIWTg2T25HM0I0MnRfcFl0WnNWZlJWMFluTE42LXNpcTJxbVB5b2l6LVAwS25NNjdic3duZE54X1laNmdOdGJHQ0preWlJUUx6TnFTUXhINktaM0w4NGJST2VtaWZRZnVEcGtUTkJpbw?oc=5",
+          "domain": "chemanalyst.com",
+          "source_name": "ChemAnalyst",
+          "published_at": "2026-08-21T06:55:11+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0239",
+      "stream": "Semiconductor",
+      "title": "Dual Gauge Manifolds Market to Reach 171 Index by 2035 on Semiconductor Capex and Gas Network Modernization - IndexBox",
+      "incident_date": null,
+      "reported_at": "2026-08-20T21:31:17+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.1
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct"
+        ],
+        "severity": []
+      },
+      "sources": [
+        {
+          "title": "Dual Gauge Manifolds Market to Reach 171 Index by 2035 on Semiconductor Capex and Gas Network Modernization - IndexBox",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORHpYVlpmYWU5X1BYOGdVbFBKNC1ISmRyVENfajluSnpqX1FMV29ZdEdaOXhSc01KenBodlVmSFQ5VHpJdi1rSGk4OTJ1bzRxTklOcFdzTmZzank5YWJndTkyeU5JM3JUcC1Bb2Y0aVVPX0xCaEhZYnpfV25fdS1uU0twVTlmRkZyeHNWQ3ZaVno5NTVnZGJfbmt4Z0xObGhZaHMtVWo5aDA3N2N5T1dTa2dBNkZEcF9CRVYweWozSnZRVnN4cHQzamhFeW1YODhuWTdF?oc=5",
+          "domain": "indexbox.io",
+          "source_name": "IndexBox",
+          "published_at": "2026-08-20T21:31:17+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0240",
+      "stream": "Semiconductor",
+      "title": "xETFs Launches ETF to Capture Leading Firms Across the Full Korea AI Semiconductor Ecosystem: KSMH - Business Wire",
+      "incident_date": null,
+      "reported_at": "2026-08-19T14:34:00+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.1
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct"
+        ],
+        "severity": []
+      },
+      "sources": [
+        {
+          "title": "xETFs Launches ETF to Capture Leading Firms Across the Full Korea AI Semiconductor Ecosystem: KSMH - Business Wire",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNVZGUUY4bk5VWmw0SVpkcUZFUmdxdnNLbjBpWG5xMUFqN2RMbW1xd0NZTXZNM0s3bDZtWjE4OVV4UFVHVFNIckFYZmp5eE54WFJBcjk0OE1JWHBHSllwcUFVSktEYWFpeUt0Tjl6aWZBb25NLXpobGUzZll2MVN2UVFrQW9TNVBCUzNmTlE4TERPdHhXcFNIMDBsTG9DZU5NQlBibkJRUUJsZ0lONjdXQ1V0c2VlWlJLaEpzMDZzRVowcUFYQlhYaWZFdkRsSTA5ZWRGekJJMTg3WDNXbkR1U1dyR1BIcmVnTlE?oc=5",
+          "domain": "businesswire.com",
+          "source_name": "Business Wire",
+          "published_at": "2026-08-19T14:34:00+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0241",
+      "stream": "Semiconductor",
+      "title": "Precision Micro reports 43% growth as semiconductor supply chains scale - Engineer Live",
+      "incident_date": null,
+      "reported_at": "2026-08-19T11:26:45+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.1
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct"
+        ],
+        "severity": []
+      },
+      "sources": [
+        {
+          "title": "Precision Micro reports 43% growth as semiconductor supply chains scale - Engineer Live",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPejNUdFBvaDVGdGVKNkJwRGp1Z1lJcU1nZTBOcEYtXzFEd3F5U1BxTTVYWFNmYjRJekVtaEdYNy1PaG54OTAyQnk2a2lGVlpWaG8tVHQtVExGVXVCTUk4LVlyQkJIRW5MeG1zcHdWTlY4MloxUW1zZzFhZnRNTnhCeFJFYXMtN0lZMDdiRUEtdENnUUplc2RMZ3g2WG4?oc=5",
+          "domain": "engineerlive.com",
+          "source_name": "Engineer Live",
+          "published_at": "2026-08-19T11:26:45+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0242",
+      "stream": "Semiconductor",
+      "title": "Semiconductor Boom Fuels Profit Surge for South Korean Material Firms - 조선일보",
+      "incident_date": null,
+      "reported_at": "2026-08-19T07:07:36+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.1
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct"
+        ],
+        "severity": []
+      },
+      "sources": [
+        {
+          "title": "Semiconductor Boom Fuels Profit Surge for South Korean Material Firms - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUsxdXZLck1CeXVBR3VFcGFDZ0x6dmVUZEs5US01cUlIaHp2R3lwaFBvUFlTNmVFOVVicTV2Z21IazdhYmtTcEE1ekloUmNxLTVHYW5tWkxyU19Cc0NIbjlUQ253eFpCUTE5MERXR0dTV0tIbkN5N1FwYzRPQ21ZSnRHRVBteXY5?oc=5",
+          "domain": "chosun.com",
+          "source_name": "조선일보",
+          "published_at": "2026-08-19T07:07:36+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
+          "type": "archived",
+          "changes": [
+            "Moved outside the rolling 90-day window"
+          ]
+        }
+      ],
+      "legacy_review_status": "Under Review"
+    },
+    {
+      "incident_id": "PSI-2026-0243",
+      "stream": "Semiconductor",
+      "title": "Semiconductor Sector's Chinese Raw Material Dependency Deepens Vulnerability - 조선일보",
+      "incident_date": null,
+      "reported_at": "2026-08-18T06:20:06+00:00",
+      "first_detected": "2026-08-23T23:36:22+00:00",
+      "last_updated": "2026-11-23T03:43:38+00:00",
+      "status": "Archived",
+      "review_status": "Needs review",
+      "summary": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News.",
+      "process_safety_concern": "Exhaust and abatement-system reliability.",
+      "scores": {
+        "source_reliability": 2,
+        "process_safety_relevance": 1,
+        "semiconductor_relevance": 1,
+        "severity_potential": 0,
+        "confidence": 2,
+        "watch_score": 1.1
+      },
+      "keyword_evidence": {
+        "semiconductor": [
+          "semiconductor"
+        ],
+        "process_safety": [
+          "duct"
+        ],
+        "severity": []
+      },
+      "sources": [
+        {
+          "title": "Semiconductor Sector's Chinese Raw Material Dependency Deepens Vulnerability - 조선일보",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSHNlSG1NTllZc1VTOEZVeENUaTZ3X2FUMGI5RjBBS2h1TjZzNHVpZDVmcnhrcUR3NUpoQXVpbWs3MVppZEdtZFBVVDh6U2lydlZ5SkxCcTRaeW42blhaUzc2a0UwZ2Z0d3NJREdlZWpHR3NvTDNoS3UtY2t5Vm8wNmFmaVNNLWhM?oc=5",
+          "domain": "chosun.com",
+          "source_name": "조선일보",
+          "published_at": "2026-08-18T06:20:06+00:00",
+          "source_country": null,
+          "language": "English",
+          "reliability": 2,
+          "discovery_sources": [
+            "Google News RSS"
+          ],
+          "description": "Comprehensive up-to-date news coverage, aggregated from sources all over the world by Google News."
+        }
+      ],
+      "change_history": [
+        {
+          "timestamp": "2026-08-23T23:36:22+00:00",
+          "type": "new",
+          "changes": [
+            "Incident first detected by monitoring workflow"
+          ]
+        },
+        {
+          "timestamp": "2026-11-23T03:43:38+00:00",
           "type": "archived",
           "changes": [
             "Moved outside the rolling 90-day window"
