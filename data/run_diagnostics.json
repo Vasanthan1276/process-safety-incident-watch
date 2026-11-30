@@ -1,64 +1,29 @@
 {
-  "generated_at": "2026-11-23T03:43:38+00:00",
+  "generated_at": "2026-11-30T04:15:45+00:00",
   "queries_total": 5,
-  "articles_discovered": 181,
-  "unique_articles": 180,
-  "quick_screened_in": 14,
-  "selected_for_enrichment": 14,
+  "articles_discovered": 209,
+  "unique_articles": 208,
+  "quick_screened_in": 81,
+  "selected_for_enrichment": 49,
   "article_pages_enriched": 0,
   "confirmed_candidates": 0,
-  "needs_review_candidates": 14,
-  "under_review_candidates": 14,
+  "needs_review_candidates": 49,
+  "under_review_candidates": 49,
   "rejected_after_analysis": 0,
   "screened_out": [
     {
-      "title": "Stock market outlook today , 23 Nov : Sensex , Nifty prediction - DJIA , S & P , NASDAQ , GIFT Nifty , Kospi , Nikkei , Taiwan cues",
-      "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-23-nov-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cues-11795394068928.html",
-      "reason": "Business/investment coverage without a physical incident"
-    },
-    {
-      "title": "Is the AI Stock Market Boom Coming to an End ?",
-      "url": "https://newsonjapan.com/article/151486.php",
-      "reason": "Business/investment coverage without a physical incident"
-    },
-    {
-      "title": "Xuất khẩu 20 ngày đầu tháng 11 của Hàn Quốc tiếp tục xác lập mức cao kỷ lục",
-      "url": "https://world.kbs.co.kr/service/news_view.htm?lang=v&Seq_Code=72680",
+      "title": "Semiconductor chips are the new oil. Here's why - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWJNUmR4b0VWNEhyVVRaQkNHWmZBMDhHYm9qUjRaMHdTVmgtWHZZOFlNdzN3eklwM29DN2NUWGxMVFdCd1I3TlJ4dGoydVJNRmI4WHJWZlhzNFBmOUp4MUhuVjBiU0l4MjdVNkRVS2lIQjFic3BlRl90enRxQmRqdzhJMnkxbkNMN1HSAY8BQVVfeXFMTTh1ZHNGeGg5dVAtMHlRYkxlYnlfWHI0T1ZleEJZNlByLWl3c0VKODlUekhuRzd0R2F0TzVoTXA1SkFmam1KRXBGS090bHpuVVh5RmFCQmQ2ZjdrV1RETFQzeThQUUg0bDE5dXkyN0dzdTVqLVNtNmVRRWdKQ2JPSmM0azYxT3JFTW1zXzZWNVk?oc=5",
       "reason": "No physical process-safety event identified in title/lead"
     },
     {
-      "title": "第11屆TEL機器人大賽圓滿落幕 崑山科大勇奪冠軍展現AI創新實力",
-      "url": "https://n.yam.com/Article/20261123739935",
+      "title": "Semiconductor Exports Overtake Oil and Gas in Global Trade for the First Time - Technology Org",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYy1sN1k0YzVES3JUMDdfb2VxWGJ6aWFva3c4bElsYXEwUkw2SXJmSUdqX180SlNocTNCSlRISU0wN2JOaklvQ0drZWE5dDdsejBxeTRiQnNWUFBSR0hybnRvd3c1VVkyX1hTRmFhTHBzZWtDdjJyazZDbUplcDM3OUxLSVdNWUZfVF83ZGVXSHFtZGF2WnU0UFpJRzNJdVNWM2lWUnk2QQ?oc=5",
       "reason": "No physical process-safety event identified in title/lead"
     },
     {
-      "title": "1년 새 4배 폭증한 반도체한국 수출 774억달러  역대급 기록",
-      "url": "https://newsway.co.kr/news/view?ud=2026112311003134430",
-      "reason": "No physical process-safety event identified in title/lead"
-    },
-    {
-      "title": "英偉達芯片走私涉太子集團 幕後操盤手曝光 | 黃仁勳 | 李明",
-      "url": "https://www.ntdtv.com/b5/2026/11/22/a104152866.html",
-      "reason": "No physical process-safety event identified in title/lead"
-    },
-    {
-      "title": "Otredades - Quadratín",
-      "url": "https://www.quadratin.com.mx/opinion/otredades-18",
-      "reason": "No physical process-safety event identified in title/lead"
-    },
-    {
-      "title": "반도체 막으면 희토류 막는다 ?… 美 · 中 다시 충돌",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01708886645648672&mediaCodeNo=257",
-      "reason": "No physical process-safety event identified in title/lead"
-    },
-    {
-      "title": "Former Intel CEO Pat Gelsinger on meeting an increasing AI chips demand :  Our greatest innovations are still …",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/former-intel-ceo-pat-gelsinger-on-meeting-an-increasing-ai-chips-demand-our-greatest-innovations-are-still/articleshow/136086728.cms",
-      "reason": "No physical process-safety event identified in title/lead"
-    },
-    {
-      "title": "Emerging and legacy PFAS, liver steatosis and fibrosis risks near semiconductor parks - Asia Research News |",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX2VySVFlVE5zQjhnSnVUa1FNNmttQVhpZTNEQ3ljeWd4aHZRRGxvWS1mamcxaFc4RkE0UGF4TWhvT1dhYVp4WmtjelBVQnNoN1BYWE1nR2RvWTM3bkRtb3JJOGs2WGtEUGVKci16dWV5enpBZGZQeXB5cTBDUjlrcG5HQzl0TGFGM2kzYVRhUWtuanFqaUtsUE5pS3pHa09zMmVuVEVVZUx1RWVQRVJXR3NpMk1VQjk0akhIVFI4cHZUMkk?oc=5",
+      "title": "AI Boom Rewrites Trade Map as Semiconductor Exports Surpass Oil and Gas for First Time - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uTjhNSnZ2a1ZIY2xtNXFMV241d3N3TlUxajh4aldWZ2hMWVVEbWRIaW1OUlVNbmwzb2pOTVJYczlrQUpVTVNRWkNLV2xTdUhyenhhNzZEVnQxY2hTaWxJRTJjS0dEbjBiMEFJTHRyZVg5LW4xaWc?oc=5",
       "reason": "No physical process-safety event identified in title/lead"
     },
     {
@@ -67,19 +32,14 @@
       "reason": "Business/investment coverage without a physical incident"
     },
     {
-      "title": "Introducing CCHP: Actively Managed Exposure to China's Semiconductor Supply Chain - Global X ETFs",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWW80bzdIc1Iyd0RtbFpibjgyOENKc0JVaEtNaGljZFUtYWpUQlpEUzU5a3ZrdWlHTlpoYi1STTVISFRnbTkyVVNFNnJCMkZfSlZMOUx3SC0wVHptRzhvMTB5RW04RFBpMmM3dVlFRHZpOEhlNVItSUZLVFdaVm84MWJPN1I4XzFPYXd5N2ppQkJ6ODJiWi1FcXg0X1M2dGxuWkN1UlJsR0Z4ck1fRGtYd2RpRURCLWprQm5uT0trZjN4dnlPVzlROWxyTEpnZw?oc=5",
-      "reason": "Business/investment coverage without a physical incident"
-    },
-    {
       "title": "China steps up semiconductor gas production with ultra-pure hydrogen chloride - gasworld",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONGcxYXh5UTBnM1Q2QVBKN3VmMUNLQVZ1MjRpU2VhWHZVNTJ5N0ZTS1FrWUxaWFI5UXhPWlhfd1RYYjhzUTh3UlBuREVYbGF3VHcwTGJXMEx1VlFaWktFYkQwdmpSZE15d0FXa3ZZc3c5VFcwSWZIczltcTRTazYtQlBrcndlMXRtM2pZN2UxZU1SNTk1eEhWOWQxNnZpX3lBWG5ZMl9tbEhTc0pmSVhlUmZscW50bVI3Rk52UVRHYkItNUk?oc=5",
       "reason": "No physical process-safety event identified in title/lead"
     },
     {
-      "title": "New ETF Tracks Semiconductor Companies Outside the U.S. - ETF Database",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEhxd3g0ckFnVlpLUzNBU2xESGQyTEtTMDVnQkVZQmJVS2lvMHZXbHdfMjRLeU1XaFdvcHRQay1tTGVPYnJSb2lLWi1oZzVEV2lpZDNvQUZJaXF6Z2w2T3NxMzFRTkx2SFV6OGZiN19wcjFFLTVjaUVMNHJxcmEtRnd6aFNZdVhTcF9iR3UzY1lNRjEtaEI5X1Q4bm5SajRD?oc=5",
-      "reason": "Business/investment coverage without a physical incident"
+      "title": "Semiconductor exports overtake oil and gas for the first time, Deutsche Bank says - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUlZGOHRZQ1JzMkk1UFh5MWdXVldGeTM0ckRzeW50WVZRNTRzd0M3MkR2eTY1Yzk0REE3clFSbVZyOUdjWTB5WXhMZjkwVjlkd0hQWjZlSUpKeVZyNTFnWUhGenpvcTZWNFJSSTROX2NkM2dfQUZLdTROQlE2YmJGaQ?oc=5",
+      "reason": "No physical process-safety event identified in title/lead"
     },
     {
       "title": "China hits Japan with anti-dumping measures for semiconductor chemical - The Business Times",
@@ -87,8 +47,38 @@
       "reason": "No physical process-safety event identified in title/lead"
     },
     {
-      "title": "7 Best Semiconductor ETFs to Buy for 2026 | Investing - US News Money",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NNDJ4SUhnVzEwWENRQ3NnbjJGVUIteElZbW1WRkR5WGxNZkNQdm8wbHJkdTVqZ0tvVk9qMnhvVnBFcmFPSHBLS0dHaU5iUGxvMXAyVFR3UmN5ZGpkUW10VWtRME9hcmVGZlRyRDExOHBTbWl1X3paVnRBVEZ1Q1k?oc=5",
+      "title": "How GTA 6's Graphics Evolved from Pre-Release Trailers to the Final Game - Digital Foundry",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcWpXYnp2M2w1Rm9rQ19KVHlUb1o1ZTdHQV9SNWVrLW5MdDgydXRxeHNKa1hkZTBkSFhuLWp6YU5BNlkzdjgxZ19PRWZISGR5QlRDdlJDOTlpQjRSelFaVFU1ZXNYM05HZ3Y0dDI5bTR2a1laOVNhVjVnQ1Z6RDdpVEcweFllOXBjejMyT3hzRERZQmJwYTRWYkd0S0lObXNDdl9kc25GMWpmSzUwNXJnVA?oc=5",
+      "reason": "Unrelated foundry name; no industrial process context"
+    },
+    {
+      "title": "Shivtek Spechemi to build Gujarat plant for semiconductor-grade chemicals - ET Chemicals",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPV3o4UkxOWHhaM3pMNDRlQm91VlFTbkxhbUthOU9OV1NrVlRVRnhycjlfQ3FuYi1RbE5jU2VVenlibnl6dTYycF9ULUVlcXVxZFJZdmdtejcxQzVqMWxsbUZKZlRUclYySl9kbGdYcUZoNEJ2WS0wMHQ2V05GSE4zQ2Nvd3phX0N1TmlhU0diZFlXT3NHNlVxWkdQVlNDWjNiU2dESi1PRUFtbkZzVmJ4S1kxUU41R3dmTjNkcnB3WmZINzZrVU9STXNvYjJmaGk5dVFqeURucEZ2NHZnVTZBTUM5MEc5aFp1VWdV0gHwAUFVX3lxTE9PX2JFRzdSVEE1RmVPMTNpY0gxU2V2aGNkU0FxQ3NPS3FjYXJ1VW5MWjYwd3lKS1haRlVyS0hiczl6SU9tSlAtRkREWmdJU2pSbEt0ZXd3VDg4SWdoMjJjQjBoQzlXMTFSdC1MRXc0NzFDTHAzQkM0RjZZSXlkZVQ2elF0bkllczdXT00wcUVFODNFN3RjdDNBcFB1QTlOZ3gyaFBJZ2dUWjhseEJESzFUNU1sSUlUWmNnenRVRlNKQlBYYTYwT0E2UkMzMjBRdnlWX1phRU9XZTNnYUNGNDZybGRzTV92U1ZGa2FDOE5sbw?oc=5",
+      "reason": "No physical process-safety event identified in title/lead"
+    },
+    {
+      "title": "How Semiconductor Exposure and AUD Hedging Work in the VanEck Global Semiconductor (AUD Hedged) ETF (ASX:SMHG)? - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTlRRZlFsMTYycll3Mk93OE1oMGJUYTE1RUs0VHBTS25fT0tDbHhfX2Jtem40U3I5R1g3bFNsbWJhTGpJYVZIc3dqelVLQ2dGSlpHcFBDblVVRlpzRFUtbXZ1bnR4ajBIX0g0NnhfNk5xQ1RXZk54OUd5VGdKUUZZUjVBY0RfdWZMSGV0RldLeGtjSkZqTTRQaERTcXY3bl9jZFJVOEJIV3dzdlZTR0ZIQlNhMjRjRzBFZXVpX2Q2Y0JxbTBuOG1JOXRPX2pZX2pQdlktZGNZV1ZMWFJnZW51SmVPLWgwQQ?oc=5",
+      "reason": "Business/investment coverage without a physical incident"
+    },
+    {
+      "title": "EWY Is a Bet on South Korea. $129,525 of Every $300,000 Sits in Two Chipmakers - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWEV5bzlPdHZFRV9XLXJnY1dDa2VRNExrTUZKOWNaWmVxcUlXT3BFbjBpOGVZcUZwbkZrcDhNZjFBcGdsN3NtaERaTlEyX0h4azk0M0kwNEM2dWNXUzFodHpKZmlmUVBkMHdyNTVjdjBRWldpVUY2VFdocXF4enA5bXRvLV9EQ3QtYlludmlXWEZtZ29hVVJCNEgxTW9OVGdZRFdFOUxBY2toc0xrMFRfODBWZjl5UlQtTERMRzlR?oc=5",
+      "reason": "Business/investment coverage without a physical incident"
+    },
+    {
+      "title": "Gas Cabinets Market To 2035: Semiconductor Demand and Safety Rules Fuel Growth - News and Statistics - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOVNfQXI3eHF3OXN4OWJHbkxsSzBoVmlZNDJUYnU2RW9iU0dFdHpOWUVvSDRiaTNOenYxNWp2WGtBNnlZS0xfTE9ONkI4UzU2WWRwVGRLemdkOXRZTUxDRm1mcmZTZUhuX0JJRjBOelFiU2ZmT2Zib00wNmRTTFItblpISlF2UVR5czNLb0JudEtSbGVxdklveHVmdnBPMlJZbnBBVDJzOGZSZVAyakJwa1lBcjZrdGFQNjRzVmhqV242M2FEUHlJVEFlUFZHN2J1djlF?oc=5",
+      "reason": "Business/investment coverage without a physical incident"
+    },
+    {
+      "title": "Global Semiconductor Exports Surpass Crude Oil and Gas for First Time... The 'Chip Dollar' Era Arrives - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tNVZBR0pQcmI2Um9VaFU2Y1VqUlV2YWNkUk5iNExmVGZSUkZzNzdJSkZieHpkd0d2V19CaVpiM1JnUFljOWh1Z3lwR0lYbkFNYzFDZ2hLWGJsUnVscmw0SVVQMjU?oc=5",
+      "reason": "No physical process-safety event identified in title/lead"
+    },
+    {
+      "title": "Nippon Sanso expands South Korea semiconductor gas capacity | Electronics & Semiconductors - gasworld",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRzQ0YUhuLTZ6RzdJQU9iVERIekJCaEEtbVY3ck1Lbl9lSzNLNkpDVWhQNGhDczgxaUxtanBGcVlidHR6ajk0cEFXOEZES0xSWkZuWUFYZDd0SUpXTFkwdWFheEg2b1h2Si1ibHRxX2pYcE5Ra0ZFcEFvcGE1S04yYk5ralFSWEprM0JJRkJEeENpY3ZmaC1WbGZ5VGdvLTJtS3FSRkZHbzNMLTQ?oc=5",
       "reason": "Business/investment coverage without a physical incident"
     },
     {
@@ -97,14 +87,14 @@
       "reason": "Business/investment coverage without a physical incident"
     },
     {
-      "title": "Japan’s Air Water buys 35% stake in Taiwan semiconductor gas supplier - gasworld",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeFJ6cWlPVzdNb1VmY2E0eVdEQjFrUzNrOUE4VE5SQ1htb0pEa2VLWlFXTVg4aHNVNnl2UDlTbC1TdkJTcXBOcFRvQm5ZWjZ1YlliX3dXbzBub1ptZElWOWxqekVnUjlRMUZla2FYOGlGZXNqTEdPRDFtSG9XdG1oSVBsMHJNMmJCUHpFTEdXMnloajM4R21hcW5mdVd4cFdnUmJjdkI2bEk1aFV6bGNTQTE2UUJzdzQ?oc=5",
+      "title": "Press Release: McCaul Responds to TSMC Considering Brazos County for Semiconductor Facility - Quiver Quantitative",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS2xSYnhiQkxLdTZBTmhNZzBUQnZLUnVTX1k0UTZGaEt1dnhEcWlEeElBRHVwQ0lFYnREVTkzX2MyU0dBNjhFclFndTJLNEl2SWZWaTN4WmVLajY5LWdRWmd6WDNfdTY5Qml1aGYxLVJjUWY2ZUxwVml5X3ZpREFJdmRaSFVWNWVCOXpIOVFidkFleThKbk5YZmNycWN1RmlqZEpHVEQ3VHhSb2NOeGo2dnBhR1lHSllvNzdGNzZ0aHRvS091?oc=5",
       "reason": "Business/investment coverage without a physical incident"
     },
     {
-      "title": "Nippon Sanso expands South Korea semiconductor gas capacity | Electronics & Semiconductors - gasworld",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRzQ0YUhuLTZ6RzdJQU9iVERIekJCaEEtbVY3ck1Lbl9lSzNLNkpDVWhQNGhDczgxaUxtanBGcVlidHR6ajk0cEFXOEZES0xSWkZuWUFYZDd0SUpXTFkwdWFheEg2b1h2Si1ibHRxX2pYcE5Ra0ZFcEFvcGE1S04yYk5ralFSWEprM0JJRkJEeENpY3ZmaC1WbGZ5VGdvLTJtS3FSRkZHbzNMLTQ?oc=5",
-      "reason": "Business/investment coverage without a physical incident"
+      "title": "NVIDIA and Semiconductor Leaders Advance AI Across Chip Design and Manufacturing for AI-Defined Fabs - NVIDIA Newsroom",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0JQSW1rVk16Vk96aEt1QzRJeHNUNXZfclVRVlBFdmhhQ09HS2N3YUlfRnRTejgtdGkwc040QWdHbXkyVXFJcW1uaTdZdV9EMUo0ZDN6cnFiOWxneTlidVpIYmljSHJkTVJaNmhUTDRwb2czQXNtN00taFQ5MkhBZVlITUN6QTBYcUVrdV8tQXFtcDJ2d2EwRjVONU1VdGRCNUhRRnBUbUp1UFRfMmNqaWFJMVdRVXRLa2UzTF9yVmhnM0VadXk3TzRSTjJMZGJn?oc=5",
+      "reason": "No physical process-safety event identified in title/lead"
     },
     {
       "title": "Trump Administration Launches Foundry School to Build the Workforce Behind America’s Manufacturing Comeback - U.S. Department of State (.gov)",
@@ -112,28 +102,8 @@
       "reason": "No physical process-safety event identified in title/lead"
     },
     {
-      "title": "Infineon's AI Exposure Gets Repriced: Two Banks Trim Targets While the Chipmaker Bets on Data-Center - ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSk5MaW9yODY5TDBjTHlUUjFrUmVUanFGQ2dXZnZxb1dzYU8xRzhXM01CQ1VLTU9tSEZLMkdIdm9aT0QyaFcyRU5UTTZZSWhWYjhraFdrVXRDUTZfQjdzdFpITUVlSjU3N29MSENjeGQ1YXFzQnl4a056a1NRbkFWTU0xeWw3Tm45YlA5T2pBejNHRXhQUlJSLVFkVTBTQlc3dnRjcmFqRlE1WkVNaFBlaXRCWlNFUlliQnpLb0lqTUJBUmI2T245N0ZQTy03Ull2bVZIbVpUc2RWSUVKM3h6X0JFeTlDR3pJRXlGa1Jod1kzNmxMUGtHcFJrN1VwZVlF?oc=5",
-      "reason": "Business/investment coverage without a physical incident"
-    },
-    {
-      "title": "Gujarat Invites Assam Industries for Semiconductor and Oil & Gas Investments Ahead of 2027 Summit - Lokmat Times",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ3dpNmRHbU50UkZuSkVaR3hzTFItWGxmS29ZZ1RNeEJGdUtySXRMS3RDNXMtSHJSOTZjc0tCbEYydjRKRGJ0ZDF0OEgwSWw2NU9JNkFDb0hEbkVTVmJHSUlhS29nVlphZmI0Q0dKcTJJYXFTSmJ3T243ak5ud2ZYdFNoV2VPay1LTWRBUHp1VFRZc1hUZUc0MXEzQ3FhS3JEZDF3OUdKMDFMN3l2ZGRBOEpTV0xBSEwweURFVlVnc0E4Mk96M3FNQVhuVmFDejU4ZTRQd24xaDM5d9IB3wFBVV95cUxQS25neHQtYXd0Rk0yT1YyLTJ2aE9UTTFmV083aHB6TUhKVlRCb3AwTFY1TEZwOXdkR2pDWlJGZHBtZTdFOGFtMlBZREpRVHlyRWpheHhkR2t2OV9Ud2w5U0Z3ajUzY0lBNEtjYWFEUkJucnV4UTFVby1wd2pmYUpxSDJFRElsUWhxZWZicXVXQjJHbGZ4OTFLQ2llcmRObVI4OHVMZ0p6bVUwTWt5cXh6UElaWTVmVlNfV1ZyRmxYZmp4dzllV20zVzJpZ0J4MTV1Mld6d2dmRVQ0Tm50LUV3?oc=5",
-      "reason": "No physical process-safety event identified in title/lead"
-    },
-    {
-      "title": "Widow appeals for former Sheffield foundry colleagues to help trace husband’s asbestos exposure - The Star",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSU1ZNVBBUjF2cFVQVnF3dDYxN3p1WFdUVHc1SHlBd2xsN1VISG5lT1psLUU5WkdtMkNzajNhU1VhMm5Pem5JM1ZnYjBCcHVnUzZxZ3UycjlCdk5BYjZ3ZmZ1RTktdmRJbGlPRFU5RFVDRFBkcG1KaXhyakpndHBDM0F0LWNfd3VlQUtIc2pkcjhWaVgyakdSSjRkNWR4UVB1TllnN1NBWXZWbnNEWVkwYi1xMk5XdWRxcHhsdHl5R2ZHN0I4cmJDRjF1eU5jX3VH?oc=5",
-      "reason": "Disused building fire; no industrial process event identified"
-    },
-    {
-      "title": "Gujarat woos Assam industries for semiconductor, oil and gas investments ahead of 2027 summit - The Hawk",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNejc3Um1OckdBZ0hKMG1hOXhvUmk2dmVHaVVNcjlQVWNuTUJHSEI5a21mRU5QRllreWhJQnhXYmlyR0s3UG1tbzZ4RjhKVExrZEhJV2lQNFdDSm4tbzZDMEw4dGpzYmNQaUU5YkQzaDFuYklkclhHUFk2RHNPZGxWeDNHVTBPRDJTYjNSbElpWkx3ZDVsTlZua1FSSE5XSHJWNWRYRXRINlotNmhVQ21KY3R2YV9CRzM5aG8xN0NjOXBvSk9MR1BqM2VpV2RzSFFHbnFWRmdYUmNkOTQ?oc=5",
-      "reason": "No physical process-safety event identified in title/lead"
-    },
-    {
-      "title": "China steps up semiconductor gas production with ultra-pure hydrogen chloride - gasworld",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONGcxYXh5UTBnM1Q2QVBKN3VmMUNLQVZ1MjRpU2VhWHZVNTJ5N0ZTS1FrWUxaWFI5UXhPWlhfd1RYYjhzUTh3UlBuREVYbGF3VHcwTGJXMEx1VlFaWktFYkQwdmpSZE15d0FXa3ZZc3c5VFcwSWZIczltcTRTazYtQlBrcndlMXRtM2pZN2UxZU1SNTk1eEhWOWQxNnZpX3lBWG5ZMl9tbEhTc0pmSVhlUmZscW50bVI3Rk52UVRHYkItNUk?oc=5",
+      "title": "80억 인구가 100년 걸릴 계산 , 슈퍼컴  한강  은 41초에 끝",
+      "url": "https://biz.heraldcorp.com/article/10953745",
       "reason": "No physical process-safety event identified in title/lead"
     },
     {
@@ -142,19 +112,49 @@
       "reason": "No physical process-safety event identified in title/lead"
     },
     {
-      "title": "Burckhardt Compression secures orders for semiconductor hydrogen application - Mynewsdesk",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFREcEhyZVRMbzlGSzA4VGJpSEdBQ2dhOW5tV0FKS2dTREZBV3QzY2YtM1hicWFnMXBDdnZHTWVQVVBWSzFXT2VxMkcwQU5YUWM0Y3BoVmFNbHpCSlFEQm85ZExLRUt0QWMyblJ4VDZXdEo3UWw0ek1URWFpckNjdGZfckd2dW5uMFUyNDRDME9ELTBlUTY3WmRWNlR1b0d5cTRaQnc3VG5rRW5tYjBGQVlMQnYzQS1wUTdZTURleXFxYWJ0STR6ek4wOE1aLTdJS0h6cWw2c3FhSm1HRy1pdg?oc=5",
+      "title": "Burckhardt Compression secures orders for semiconductor hydrogen application - Hydrogen Central",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXFYSWdwTUhyYXllUElmVXBmSHh0a29oYVZQLW9tVHV1Qm9DZVdiZDE4NkNCeGlKdUNpWWZzeUQzbGNSWW1kaENTS1dvNC1fSXloWmx3TE9YN1VWMzEtWE5lOW1NSW9YTG5tb0kxU3VtWThJSjk2NGJiQVlPdUJuc0M2Zl9fUXl6UDFqNG5KbEpZQmVnRzFtV3ltRGlrM0JQSlNYQUFHVXA2Zw?oc=5",
       "reason": "Business/investment coverage without a physical incident"
     },
     {
-      "title": "Sunlit Fluo & Chemical: The Critical, Under-the-Radar Cog in Taiwan's Semiconductor Sector｜Industry｜2026-09-23 - 天下雜誌",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wWDZhSVVZTW9tcWhPV3F4WGlvT0lrWmw3M01CQmJBblVqb2dLSVNNYVNVSi1Ja3VWX19GcXZiSDVHejFaeWg5M3AyNjVBQTJvcU1HX0pqLXBwc2IwWmVvajR4cEE0VEk?oc=5",
+      "title": "Trace Ammonia Monitoring in Semiconductor Manufacturing - AZoM",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xSk1EZjVvWnlPOVFoQ3VpZG5kUXNXWGN1NjdYb1lTTmFfZ0RBS29BelhleUhYNk9HV0UtaVlVS0hTc1VkZjZBWnBZNm9pVzFRa2tfeVZRZEhleUFXaUE?oc=5",
       "reason": "No physical process-safety event identified in title/lead"
     },
     {
-      "title": "Semiconductor Supply Chain Closes Fluoropolymer Gap: Nichias Builds PFA Tube Plant in Hsinchu - Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbkprZ2NJUmNWakRKQWVMWjZKXzRmMXNESUVTTU56eXZYS29BU0lITUJoazlpUFZtQzhjTlZxSW10ZGRyNDhMcWVobGY3eVlnamdoOEd6OTQ2WGpNWTR3S1B6S3ZxelNWQzdSc1llVXlkQzRpRnNvWWZ5b0o1NDh6MzhKX0hXeTMzY0VmN0RIMm5zam9MYnNEd3RfNlpxYVpuOTRZWC1uOVZPdWd0QXNTS0w0MFJRX19rcGFVRi1PcXpzUHdIS3JJN0dYakxLaEVUUVk1Wk5JdG84ZnBf?oc=5",
+      "title": "China steps up semiconductor gas production with ultra-pure hydrogen chloride - gasworld",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONGcxYXh5UTBnM1Q2QVBKN3VmMUNLQVZ1MjRpU2VhWHZVNTJ5N0ZTS1FrWUxaWFI5UXhPWlhfd1RYYjhzUTh3UlBuREVYbGF3VHcwTGJXMEx1VlFaWktFYkQwdmpSZE15d0FXa3ZZc3c5VFcwSWZIczltcTRTazYtQlBrcndlMXRtM2pZN2UxZU1SNTk1eEhWOWQxNnZpX3lBWG5ZMl9tbEhTc0pmSVhlUmZscW50bVI3Rk52UVRHYkItNUk?oc=5",
+      "reason": "No physical process-safety event identified in title/lead"
+    },
+    {
+      "title": "Burckhardt Compression Secures Hydrogen Compressor Orders for Semiconductor Industry - ChemAnalyst",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRi1sajdrZjk4LTljZHNCbU1pMjI4d3RodHk0QURQYmFKUUdzYlFDWGVCUE9zcDI1SWNHODdFQV8xNmhNM1pGM3lxRXA4cG5XQTNhTU5GbE45NFlWVkhqaHQwdFVNdm1BNXgyS1ZHRzNtQzdBbVM0SGx2VERVeEVDbWt3bUs2WW1yeUlWbFpaTTBLTVZiQjBua29KUHNBX0xyRkFJZnQ3SlBvZVFNcHlTQXAxVkd5TEU?oc=5",
       "reason": "Business/investment coverage without a physical incident"
+    },
+    {
+      "title": "Intel shares tumble after hours, hit by chip supply constraints, big cash burn - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbEgxampOc0U5RENJWVd0a09uQjlFSkxueGxGVzVPX2NwdElzNDN3WXdjVFpvelNULXVObnMzTTJzb0ZfeFBtN1ZOQ0FVNXRuN0ZINkF0dWZkZlR6ZlkzUE5wQWpPTWg3dGtDLURwRl9OU0ZEb1UtejNBbC1KMnVWbmJ5OHQxWTBoU1I3cFduaXAyOHFBVkFIYjhCNXR1c0EyM2xlZFZNWFM?oc=5",
+      "reason": "Business/investment coverage without a physical incident"
+    },
+    {
+      "title": "Sumitomo Electric to Exhibit Proprietary High-Performance Materials for Semiconductor Manufacturing—Crosslinked fluorine resin FEX™, POREFLON™, and Slidea™—at SEMICON Japan 2026 - Sumitomo Electric",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81aElOQkFSZUUtdkpBdS0yRFFpWlNrOFViXzA5OE5IeE9EOFgyMnZHVFlucE0wZmJVLXFBWWFJbUI3TlAteXNod0FwUXl5NGNENjFaMFhXNE9IX1lOTFE?oc=5",
+      "reason": "No physical process-safety event identified in title/lead"
+    },
+    {
+      "title": "Japanese universities reassess preparedness after fatal HF exposure - C&EN",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWGYwYUtyUm84OWF5cG80RWk5QkRWcFVJdVcyV1RSeF9uM28yUWdoRVRvejVkVlJ3cnZPMVMxZzhVc1V0ZXpKYzRrcS1XNFFZcjJmbXRLLTExS0ZDVHROcUFxckRTd2tueW9Iam83c1Y0RWw5a2tPOFZDU0xrNWJDTDdUcEo3dWVXNGRCc2ROTjJPZjNUdkpycWROOHFwb3A5ZVBqMUdSdE5idw?oc=5",
+      "reason": "No physical process-safety event identified in title/lead"
+    },
+    {
+      "title": "338 violations of the Occupational Safety and Health Act have been detected in the semiconductor man.. - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QTmZvWmp2RE9IN0pqUGNVRXJETHpqLUEtQ3NRUmliQVVlYjJoU0dNa0tmMC1RVTJsOVdfVGVoSFAxdXhRVEhDbHQ5Y21aelZlM1E?oc=5",
+      "reason": "No physical process-safety event identified in title/lead"
+    },
+    {
+      "title": "SK hynix Fined for 149 Violations at Two Plants as Nine-Month Net Profit Reaches KRW 160 Trillion - 뉴스필드",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EX3RnQlNNWklVdlZMcFMzU0UxTmRoQWt4cmVsYzR4MzNOTXlFbzNza1hsdTJkRXhNTG5YeTdDU240UmVhUkhOU0p3UnY?oc=5",
+      "reason": "No physical process-safety event identified in title/lead"
     },
     {
       "title": "5 Semiconductor Chemical Stocks to Watch in India - Equitymaster",
@@ -167,11 +167,6 @@
       "reason": "No physical process-safety event identified in title/lead"
     },
     {
-      "title": "5 Speciality Chemicals Stocks India 2026: Future Roadmaps - Univest",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYjZtZEw2RlZUV2ZKRHJWZmUzX3MxZ2dWc0c5WkhINmFDeDRKeE9lMlpObElqM0RBclZ5WmlTYUYwQldpWElfVU9adFJYQWROeEpmalcySEdiYWdaRUpBRjktbnFkd2RfajFPYWdiZEVkdGhwRWFHNU1TaS05dnl6VkRNX2Jidw?oc=5",
-      "reason": "Business/investment coverage without a physical incident"
-    },
-    {
       "title": "India's semiconductor boom: how to separate the wheat from the chaff - Livemint",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1FxTGhaSW9Nd19kVEZHa3c1NTB1U2tlQU1rOFFIa0tXSFJfelc0ZV9vWnY2Z2h5eXJxU1RGSVIyM1MzSG5kOHFaeVpfM0pOWkx4U1lQMUo1T1k2ZGdzZnlKR0pKWWszd1duQUl3LVBqRVdtQ3c5ejJUd1FON3Axc0dpcTN3dlAxdmNmaVFHNEFSZGg0V1NvQjFLMUYxOFlxZUdlSE04Z3ZYTENKdlVyS1E1cVNLNTc3TnZFUnpWdEtCVVRueEtqZHMxUy04SmRJb04wYdIB2gFBVV95cUxQQjFvTkcwb3FvSkxXYWh1MVRQU3YtMnRXcV9uSUhEN0k3Sk9LdzhfUnFxT0xYaEhrdnZ6QUxwZi1mYjJVLWtDaXI3ajRuQjBCNVVMSjNtOFhHanhtQ1lRSlhCREZDU2hHUlk4Q1czYWVxNm9RVEFLSm9zYk9TaXlqYzZuVGF0aTgzajZqeFVyOGQwQ0xvMHNkd1lrMDlYaHI5R0NIbEV3WFRnYWV6bFYwQ0NZclFJZUVqaVJ3dFNUZFN0X0NoTWcyVXA2dDVQRXlKZllnQ2ZYOUI3UQ?oc=5",
       "reason": "Business/investment coverage without a physical incident"
@@ -182,25 +177,36 @@
       "reason": "Business/investment coverage without a physical incident"
     },
     {
-      "title": "Flăcări pe cerul nopții / Rafinăria rusă din Novoșahtinsk arde după un atac cu drone ucrainene luni",
-      "url": "https://www.mediafax.ro/externe/flacari-pe-cerul-noptii-rafinaria-rusa-din-novosahtinsk-arde-dupa-un-atac-cu-drone-ucrainene-luni-23847653",
+      "title": "Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says - The Kyiv Independent",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0wyd3NDQmZYdkxZLTk4azlaNUt3YjQ4OTFPSmNNMi1IVWlqaDZ3UDhZU28tV19nbENrZXRzSWZqWVNkc1p6TGlNeF9BMWh6N1hZLUFRck1XYWY4MG9TYVkwTFFvQ2wyYWk5aFFLUi1IZjNBTlBIcFp0QXY2RzBEYi1FTm1pSndLdDBuVzNMX1JNd3dMbjctdnB6TElzRkNJT0QtWV9qbWFZUjdkUUREV3padw?oc=5",
+      "reason": "No physical process-safety event identified in title/lead"
+    },
+    {
+      "title": "Ukraine Sets Europe’s Largest Oil Storage Hub and Russian Refinery Ablaze Again - UNITED24 Media",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQM0ZwVmVRXzh2eGlQRFRrYUpYVGpUYUVJX24weUZVczJFLVF2MkY3S1B4R0p0RU9vVW5acFFIS0tZUzYyUzJ4ZUxCNG1pYzA2eFNGZWtBV2hYZGtnREo3Mmo5eFhGZkJGZ1YzNTBtUXY1T2pfejZtNEg4TDRwZ3piVkdScUtQaXlnRTZTZzJyVmszbHNGZmd1Ui1BUUhKcGowTzRLSFZ4bGZHS1FzS1BrNFVKN0dvUjRMZHV1eXdTdk93RDA?oc=5",
+      "reason": "No physical process-safety event identified in title/lead"
+    },
+    {
+      "title": "Drones attack refinery and oil pumping station in Russia’s Samara Oblast for second time in a week - The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZXlIN2ZFVFBMMjJkNlpVSzJvMU1PaHBxMHU2bUMzT3FTcm5Hd1J6bzlBSE9YLTJPOU9qLUVnQWM2bXRabjE5UkQ2NzJrX1l6QXBTX0FOTjEzZnFGRzFXRjdlbHZnRDNCN0xxVklzeC1xc1VPX0NoQlBja3FYVlB1MUNTSm0zQW1QUUJHN0J0Ymk5Z0pxcWEzNkZaMzhZWXdPQzlnd0Z2VVF3VzZRMGVjdlBaTGplbjVCNE5NS29hZEc1V1hCOENiQ0dxNFNQZ9IBygFBVV95cUxNTXExUEpnWWFIUk5ydkhqUnNBcWxsRWtNejJpVFdjZFhIM3JHTGpnZXdyMFJfTFR0S2VraVIwMVVWTEVjRVBFUTlXSFhpTWtrV0dCbm9JZkJ2M0JZTFBfWUlsRE8wc3hxYjVaVFJKcDF3TkxWdTN0UFAwTlI2bnBmTl9HV2lfY2hmT0hPazFSOUZkZzZxeE0tbTRDNmNGc0hNWHZqUVlWampYQTFib2dBSTdYYWhkdHA4QzBkMmJRMWRvb2tUcExQdF9B?oc=5",
       "reason": "No physical process-safety event identified in title/lead"
     }
   ],
   "article_retrieval": {
-    "aggregator_only": 14
+    "aggregator_only": 48,
+    "fetch_failed": 1
   },
-  "outside_lookback_window": 132,
+  "outside_lookback_window": 92,
   "query_details": [
     {
       "name": "semiconductor_incidents",
       "stream": "Semiconductor",
       "priority": "normal",
-      "discovered": 53,
+      "discovered": 48,
       "quick_screened_in": 1,
       "selected_for_enrichment": 1,
       "selected_titles": [
-        "AI Selloff Has Opened New Ways To Play Semiconductor Short Exposure - Yahoo Finance"
+        "Lawsuit alleges Trump strong-armed Intel — troubled chipmaker allegedly forced to give White House 10% stake for release of CHIPS Act funds - Tom's Hardware"
       ],
       "deferred_by_limit": 0
     },
@@ -208,7 +214,7 @@
       "name": "semiconductor_hazard_systems",
       "stream": "Semiconductor",
       "priority": "normal",
-      "discovered": 27,
+      "discovered": 28,
       "quick_screened_in": 0,
       "selected_for_enrichment": 0,
       "selected_titles": [],
@@ -218,25 +224,48 @@
       "name": "major_semiconductor_company_incidents",
       "stream": "Semiconductor",
       "priority": "high",
-      "discovered": 45,
-      "quick_screened_in": 7,
-      "selected_for_enrichment": 7,
+      "discovered": 75,
+      "quick_screened_in": 34,
+      "selected_for_enrichment": 30,
       "selected_titles": [
-        "Two killed, one seriously hurt in explosion at Intel’s chip plant in Israel — police suspect a gas cylinder malfunction, and the fire involved a toxic gas used to clean chipmaking tools - Tom's Hardware",
+        "Intel puts $600m price tag on Israel fab explosion and spec gas leak - gasworld",
+        "New hazmat scare at Intel plant just days after deadly explosion - Ynetnews",
         "Intel plant reports suspected gas leak less than a week after fatal explosion - CTech",
+        "Intel Under Pressure After Explosion at Israeli Chip Factory: $600 Million in Revenue Losses Expected - igor´sLAB",
         "Deadly Intel Fab 28 explosion causes two-week shutdown, to cost $600 million and severely disrupt server chip manufacturing for six months - Yahoo Finance",
         "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel - The Jerusalem Post",
+        "Intel shares drop 21% on Israel factory blast, PC weakness - The Straits Times",
         "Kiryat Gat explosion proves costly for Intel - Globes - Israel Business News",
         "Intel’s $600 million question: How the Kiryat Gat explosion hit its forecast - CTech",
-        "Intel Israel plant explosion sparks NF3 leak - gasworld"
+        "Intel shares plunge as Israel factory blast compounds weak outlook - CTech",
+        "Concern over hazardous materials leak at intel plant, week after fatal explosion - Haaretz",
+        "Intel Israel plant explosion sparks NF3 leak - gasworld",
+        "Second factory worker injured in suspected gas cylinder explosion at Intel plant pronounced dead - The Jerusalem Post",
+        "3 seriously injured in explosion at Intel factory in southern Israel - Anadolu Ajansı",
+        "Worker dies after explosion at Intel’s Kiryat Gat plant - CTech",
+        "Death toll rises to one in Intel plant explosion; two remain seriously injured - Ynetnews",
+        "Three seriously injured in explosion at Intel’s Kiryat Gat plant - CTech",
+        "Three injured in explosion at Intel Factory in southern Israel - AzerNews",
+        "Micron’s Insane Productivity Explosion: Revenue Per Employee Doubled to $1.7 Million in Just 9 Months - 24/7 Wall St.",
+        "Firefighters working to clean up containment lines at Hagen Fire, containment remains at 89% - AppleValleyNewsNow.com",
+        "7 new Intel Nova Lake-S Core Ultra 4000-series CPUs detailed in new leak — lineup includes 5.5GHz Ultra 9 4970K BFC, ahead of the expected February 2027 release - Tom's Hardware",
+        "Hacker advertises 46,000 TSMC employee records for sale after cloud leak - Chosunbiz",
+        "New Intel \"Moon Lake\" CPUs leak with all \"Darkmont\" design - OC3D",
+        "Leak: Intel Core Ultra 9 4995HX Leads Nova Lake Laptop Lineup - TechPowerUp",
+        "Intel Core Ultra 9 4995HX and 4970H mobile CPUs leak - OC3D",
+        "GIGABYTE Z990 motherboard leak reveals 24 models for Intel Nova Lake CPUs - VideoCardz.com",
+        "Intel Nova Lake Leak Shows Bigger Core Counts Don't Mean Higher Power Rating - PCMag",
+        "Intel Core Ultra 4000 Nova Lake CPUs leak – What’s BFC? - OC3D",
+        "Trump’s Dictator Love-In Hit by Jaw-Dropping Intel Leak - The Daily Beast",
+        "Intel \"Raptor Lake Next\" 2027 CPUs Leak - OC3D"
       ],
-      "deferred_by_limit": 0
+      "deferred_by_limit": 4
     },
     {
       "name": "semiconductor_fluorine_hf_watch",
       "stream": "Semiconductor",
       "priority": "high",
-      "discovered": 7,
+      "discovered": 8,
       "quick_screened_in": 0,
       "selected_for_enrichment": 0,
       "selected_titles": [],
@@ -246,40 +275,53 @@
       "name": "cross_industry_process_safety",
       "stream": "Cross-Industry",
       "priority": "normal",
-      "discovered": 49,
-      "quick_screened_in": 6,
-      "selected_for_enrichment": 6,
+      "discovered": 50,
+      "quick_screened_in": 46,
+      "selected_for_enrichment": 18,
       "selected_titles": [
-        "UK oil refinery broke toxic pollution limits dozens of times, documents reveal - BBC",
-        "Drones attack Russia's Krasnodar Krai, fire breaks out at oil refinery – videos - Українська правда",
-        "Fire reported at major Russian petrochemical complex in Bashkortostan amid drone attack - The Kyiv Independent",
-        "Explosion shutters Venezuela’s second-largest oil refinery - Al Jazeera",
-        "MRPL refinery fire at coker-adjacent plant kills one, injures another - Oil & Gas Journal",
-        "Two killed, refinery on fire in Russia’s Krasnodar after drone attack - Al Jazeera"
+        "Fire, explosion hit Bangkok refinery | NHK WORLD-JAPAN News - NHKニュース",
+        "Bangchak finds heat exchanger rupture after refinery fire as 7 remain in hospital - Khaosod English",
+        "Bangchak refinery fire linked to heat exchanger rupture - Bangkok Post",
+        "At least 7 injured as massive fire hits Bangkok oil refinery after explosion - Connected to India",
+        "Bangkok oil refinery fire under control, evacuation advisory stays - Yeni Safak English",
+        "Fire at Bangchak oil refinery prompts urgent evacuation in Bangkok - Nation Thailand",
+        "Residents can return after Bangchak refinery fire as Bangkok air checks continue - The Straits Times",
+        "Thailand's Bangchak shuts all units at Bangkok refinery after fire, says 9 workers injured - Reuters",
+        "Nine injured, three critically, after Bangkok oil refinery explosion - BBC",
+        "Bangchak Halts Thai Refinery as 7 Hurt in Fire; Shares Slide - Bloomberg.com",
+        "Seven injured in huge Bangkok oil depot blast, four in critical condition - CNA",
+        "Ukrainian Drones Strike Tolyattikauchuk Chemical Plant, Sparking Fire - Мілітарний",
+        "Valero Shuts Texas Refinery After Explosion Rocks Diesel Unit, Sources Say - EnergyNow.com",
+        "Thailand Orders Bangkok Oil Refinery Shut until January after Fire - Cambodianess",
+        "Bangchak finds ruptured heat exchanger in initial refinery fire probe - Nation Thailand",
+        "Thailand's Bangchak buys prompt diesel following Bangkok refinery fire, sources say - TradingView",
+        "All four Bangchak refinery units ordered shut after 26 Nov fire - Nation Thailand",
+        "Bangchak pledges compensation, launches safety investigation after Phra Khanong refinery fire - Nation Thailand"
       ],
-      "deferred_by_limit": 0
+      "deferred_by_limit": 28
     }
   ],
   "providers": {
     "GDELT": {
-      "queries_succeeded": 2,
-      "queries_failed": 1,
-      "articles_returned": 10,
+      "queries_succeeded": 1,
+      "queries_failed": 2,
+      "articles_returned": 1,
       "failures": [
-        "GDELT semiconductor_hazard_systems: unexpected response structure."
+        "GDELT semiconductor_incidents: HTTP 429",
+        "GDELT cross_industry_process_safety: HTTP 429"
       ],
-      "last_success_at": "2026-11-23T03:43:38+00:00",
+      "last_success_at": "2026-11-30T04:15:45+00:00",
       "status": "degraded"
     },
     "Google News RSS": {
       "queries_succeeded": 5,
       "queries_failed": 0,
-      "articles_returned": 171,
+      "articles_returned": 208,
       "failures": [],
-      "last_success_at": "2026-11-23T03:43:38+00:00",
+      "last_success_at": "2026-11-30T04:15:45+00:00",
       "status": "healthy"
     }
   },
   "health": "degraded",
-  "last_success_at": "2026-11-23T03:43:38+00:00"
+  "last_success_at": "2026-11-30T04:15:45+00:00"
 }
