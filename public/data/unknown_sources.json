@@ -1,15 +1,16 @@
 {
   "schema_version": 1,
-  "last_run": "2026-11-30T04:15:45+00:00",
+  "last_run": "2026-12-07T04:17:20+00:00",
   "sources": {
     "eletimes.ai": {
       "domain": "eletimes.ai",
       "source_name": "ELE Times",
       "first_seen": "2026-07-19T13:19:02+00:00",
-      "last_seen": "2026-07-20T00:13:45+00:00",
-      "times_seen": 3,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 4,
       "sample_titles": [
-        "Texas Instruments India reports 33% rise in women seeking semiconductor career exposure through its WiSH program - ELE Times"
+        "Texas Instruments India reports 33% rise in women seeking semiconductor career exposure through its WiSH program - ELE Times",
+        "Rohde & Schwarz and Altair Semiconductor Verify First 3GPP Release 18 eRedCap Test Cases - ELE Times"
       ]
     },
     "finance.yahoo.com": {
@@ -267,8 +268,8 @@
       "domain": "gasworld.com",
       "source_name": "gasworld",
       "first_seen": "2026-07-19T13:19:02+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 22,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 24,
       "sample_titles": [
         "HyET and Nippon Sanso advance UHP hydrogen tech for semiconductors - gasworld",
         "Are semiconductor manufacturers asking more from specialty gas producers? - gasworld",
@@ -391,12 +392,13 @@
       "domain": "aa.com.tr",
       "source_name": "Anadolu Ajansı",
       "first_seen": "2026-07-19T13:19:02+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 6,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 8,
       "sample_titles": [
         "Russia claims Ukrainian drone debris injures 1, sparks fire at oil refinery - Anadolu Ajansı",
         "Drone crash sparks fire at Russia's Tyumen oil refinery - Anadolu Ajansı",
-        "3 seriously injured in explosion at Intel factory in southern Israel - Anadolu Ajansı"
+        "3 seriously injured in explosion at Intel factory in southern Israel - Anadolu Ajansı",
+        "7 wounded by fire at Bangkok oil refinery after explosion - Anadolu Ajansı"
       ]
     },
     "militarnyi.com": {
@@ -537,8 +539,8 @@
       "domain": "biz.chosun.com",
       "source_name": "Chosunbiz",
       "first_seen": "2026-07-19T13:33:27+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 27,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 28,
       "sample_titles": [
         "South Korea inspects 25 chip plants after fluorine leaks at SK hynix - CHOSUNBIZ - Chosunbiz",
         "Fires recur at SK hynix Cheongju gas rooms, spotlighting process flaws - CHOSUNBIZ - Chosunbiz",
@@ -852,8 +854,8 @@
       "domain": "finance.biggo.com",
       "source_name": "finance.biggo.com",
       "first_seen": "2026-07-27T00:13:40+00:00",
-      "last_seen": "2026-10-12T02:26:12+00:00",
-      "times_seen": 27,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 28,
       "sample_titles": [
         "SK Hynix Cheongju Plant Hit by Another Fire in 11 Days; 3,600 Evacuated - finance.biggo.com",
         "Microsoft Cloud Explosion Sends Stock Soaring 15% in a Day; Philadelphia Semiconductor Index Surges 8%, Taiwan Index Futures Rocket Over 1,500 Points in After-Hours Trading - finance.biggo.com",
@@ -1159,11 +1161,12 @@
       "domain": "en.yenisafak.com",
       "source_name": "Yeni Safak English",
       "first_seen": "2026-08-09T23:48:20+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 3,
       "sample_titles": [
         "Blast reported at Saudi energy facilities in Jubail, fire at Aramco refinery - Yeni Safak English",
-        "Bangkok oil refinery fire under control, evacuation advisory stays - Yeni Safak English"
+        "Bangkok oil refinery fire under control, evacuation advisory stays - Yeni Safak English",
+        "Bangkok oil refinery fire under control, evacuation advisory stays | Asia News - Yeni Şafak English"
       ]
     },
     "kfoxtv.com": {
@@ -1406,10 +1409,11 @@
       "domain": "engineerlive.com",
       "source_name": "Engineer Live",
       "first_seen": "2026-08-23T23:36:22+00:00",
-      "last_seen": "2026-08-23T23:36:22+00:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 2,
       "sample_titles": [
-        "Precision Micro reports 43% growth as semiconductor supply chains scale - Engineer Live"
+        "Precision Micro reports 43% growth as semiconductor supply chains scale - Engineer Live",
+        "Fluorinated semiconductor could help organic electronics withstand exposure to air - Engineer Live"
       ]
     },
     "business-standard.com": {
@@ -1702,8 +1706,8 @@
       "domain": "hazardexonthenet.net",
       "source_name": "HazardEx",
       "first_seen": "2026-09-07T01:02:45+00:00",
-      "last_seen": "2026-11-09T02:41:11+00:00",
-      "times_seen": 13,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 14,
       "sample_titles": [
         "Brazil chemical plant fire involves multiple explosions - HazardEx",
         "Chile chemical plant fire triggers multiple explosions - HazardEx",
@@ -1995,8 +1999,8 @@
       "domain": "energynow.com",
       "source_name": "EnergyNow.com",
       "first_seen": "2026-10-05T02:02:15+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 4,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 5,
       "sample_titles": [
         "Valero Shuts Texas Refinery After Explosion Rocks Diesel Unit, Sources Say - EnergyNow.com"
       ]
@@ -2179,8 +2183,8 @@
       "domain": "jpost.com",
       "source_name": "The Jerusalem Post",
       "first_seen": "2026-10-19T01:18:26+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 9,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 11,
       "sample_titles": [
         "Three seriously injured in suspected gas cylinder explosion at Intel chip plant in southern Israel - The Jerusalem Post",
         "Second factory worker injured in suspected gas cylinder explosion at Intel plant pronounced dead - The Jerusalem Post"
@@ -2220,8 +2224,8 @@
       "domain": "ynetnews.com",
       "source_name": "Ynetnews",
       "first_seen": "2026-10-19T01:18:26+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 6,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 7,
       "sample_titles": [
         "Yakir Kosashvili, 35, identified as second victim of deadly Intel factory explosion - Ynetnews",
         "Death toll rises to one in Intel plant explosion; two remain seriously injured - Ynetnews",
@@ -2233,8 +2237,8 @@
       "domain": "israelnationalnews.com",
       "source_name": "Israel National News",
       "first_seen": "2026-10-19T01:18:26+00:00",
-      "last_seen": "2026-10-26T01:13:09+00:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 3,
       "sample_titles": [
         "Death toll from Intel explosion rises to two - Israel National News"
       ]
@@ -2243,8 +2247,8 @@
       "domain": "calcalistech.com",
       "source_name": "CTech",
       "first_seen": "2026-10-19T01:18:26+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 22,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 27,
       "sample_titles": [
         "Three seriously injured in explosion at Intel’s Kiryat Gat plant - CTech",
         "Intel plant reports suspected gas leak less than a week after fatal explosion - CTech",
@@ -2357,8 +2361,8 @@
       "domain": "haaretz.com",
       "source_name": "Haaretz",
       "first_seen": "2026-10-26T01:13:09+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 3,
       "sample_titles": [
         "Concern over hazardous materials leak at intel plant, week after fatal explosion - Haaretz"
       ]
@@ -2479,18 +2483,19 @@
       "domain": "igorslab.de",
       "source_name": "igor´sLAB",
       "first_seen": "2026-11-02T02:32:55+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 2,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 3,
       "sample_titles": [
-        "Intel Under Pressure After Explosion at Israeli Chip Factory: $600 Million in Revenue Losses Expected - igor´sLAB"
+        "Intel Under Pressure After Explosion at Israeli Chip Factory: $600 Million in Revenue Losses Expected - igor´sLAB",
+        "Intel: Explosion in Israel to cost $600 million - igor´sLAB"
       ]
     },
     "en.globes.co.il": {
       "domain": "en.globes.co.il",
       "source_name": "Globes - Israel Business News",
       "first_seen": "2026-11-02T02:32:55+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 3,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 4,
       "sample_titles": [
         "Kiryat Gat explosion proves costly for Intel - Globes - Israel Business News"
       ]
@@ -2702,8 +2707,8 @@
       "domain": "azernews.az",
       "source_name": "AzerNews",
       "first_seen": "2026-11-30T04:15:45+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 2,
       "sample_titles": [
         "Three injured in explosion at Intel Factory in southern Israel - AzerNews"
       ]
@@ -2722,21 +2727,22 @@
       "domain": "overclock3d.net",
       "source_name": "OC3D",
       "first_seen": "2026-11-30T04:15:45+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 4,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 7,
       "sample_titles": [
         "New Intel \"Moon Lake\" CPUs leak with all \"Darkmont\" design - OC3D",
         "Intel Core Ultra 9 4995HX and 4970H mobile CPUs leak - OC3D",
         "Intel Core Ultra 4000 Nova Lake CPUs leak – What’s BFC? - OC3D",
-        "Intel \"Raptor Lake Next\" 2027 CPUs Leak - OC3D"
+        "Intel \"Raptor Lake Next\" 2027 CPUs Leak - OC3D",
+        "HUGE Intel Nova Lake X flagship CPUs leak – Core Ultra 4990X and 4980X - OC3D"
       ]
     },
     "techpowerup.com": {
       "domain": "techpowerup.com",
       "source_name": "TechPowerUp",
       "first_seen": "2026-11-30T04:15:45+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 2,
       "sample_titles": [
         "Leak: Intel Core Ultra 9 4995HX Leads Nova Lake Laptop Lineup - TechPowerUp"
       ]
@@ -2745,8 +2751,8 @@
       "domain": "videocardz.com",
       "source_name": "VideoCardz.com",
       "first_seen": "2026-11-30T04:15:45+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 2,
       "sample_titles": [
         "GIGABYTE Z990 motherboard leak reveals 24 models for Intel Nova Lake CPUs - VideoCardz.com"
       ]
@@ -2785,8 +2791,8 @@
       "domain": "bangkokpost.com",
       "source_name": "Bangkok Post",
       "first_seen": "2026-11-30T04:15:45+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 2,
       "sample_titles": [
         "Bangchak refinery fire linked to heat exchanger rupture - Bangkok Post"
       ]
@@ -2795,18 +2801,19 @@
       "domain": "connectedtoindia.com",
       "source_name": "Connected to India",
       "first_seen": "2026-11-30T04:15:45+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 1,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 2,
       "sample_titles": [
-        "At least 7 injured as massive fire hits Bangkok oil refinery after explosion - Connected to India"
+        "At least 7 injured as massive fire hits Bangkok oil refinery after explosion - Connected to India",
+        "At least 7 injured as massive fire hits Bangkok oil refinery after explosion - connectedtoindia.com"
       ]
     },
     "nationthailand.com": {
       "domain": "nationthailand.com",
       "source_name": "Nation Thailand",
       "first_seen": "2026-11-30T04:15:45+00:00",
-      "last_seen": "2026-11-30T04:15:45+00:00",
-      "times_seen": 4,
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 5,
       "sample_titles": [
         "Fire at Bangchak oil refinery prompts urgent evacuation in Bangkok - Nation Thailand",
         "Bangchak finds ruptured heat exchanger in initial refinery fire probe - Nation Thailand",
@@ -2822,6 +2829,106 @@
       "times_seen": 1,
       "sample_titles": [
         "Thailand Orders Bangkok Oil Refinery Shut until January after Fire - Cambodianess"
+      ]
+    },
+    "independent.co.uk": {
+      "domain": "independent.co.uk",
+      "source_name": "The Independent",
+      "first_seen": "2026-12-07T04:17:20+00:00",
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 1,
+      "sample_titles": [
+        "Jensen Huang missing in action as Trump calls under-fire Lutnick onstage at awkward chipmaker groundbreaking - The Independent"
+      ]
+    },
+    "legal500.com": {
+      "domain": "legal500.com",
+      "source_name": "Legal 500",
+      "first_seen": "2026-12-07T04:17:20+00:00",
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 1,
+      "sample_titles": [
+        "Semiconductor Export Controls In 2026: Dual-Use Risk, Re-export, Sanctions Exposure, And Compliance Strategy - Legal 500"
+      ]
+    },
+    "en.fnnews.com": {
+      "domain": "en.fnnews.com",
+      "source_name": "파이낸셜뉴스",
+      "first_seen": "2026-12-07T04:17:20+00:00",
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 1,
+      "sample_titles": [
+        "Lawyer Arrested in Samsung Subsidiary Semiconductor Leak Case Over Evidence Risk - 파이낸셜뉴스"
+      ]
+    },
+    "timesofisrael.com": {
+      "domain": "timesofisrael.com",
+      "source_name": "The Times of Israel",
+      "first_seen": "2026-12-07T04:17:20+00:00",
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 1,
+      "sample_titles": [
+        "Worker killed, 2 seriously hurt in apparent gas explosion at Intel plant in south - The Times of Israel"
+      ]
+    },
+    "ejscomputers.com": {
+      "domain": "ejscomputers.com",
+      "source_name": "EJS Computers",
+      "first_seen": "2026-12-07T04:17:20+00:00",
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 1,
+      "sample_titles": [
+        "Leak: Intel Razor Lake-AX Package Spotted - EJS Computers"
+      ]
+    },
+    "notebookcheck.net": {
+      "domain": "notebookcheck.net",
+      "source_name": "Notebookcheck",
+      "first_seen": "2026-12-07T04:17:20+00:00",
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 1,
+      "sample_titles": [
+        "Specs for seven Intel Nova Lake-S CPUs leak: up to 28 cores and 144 MB cache - Notebookcheck"
+      ]
+    },
+    "thepcenthusiast.com": {
+      "domain": "thepcenthusiast.com",
+      "source_name": "ThePCEnthusiast",
+      "first_seen": "2026-12-07T04:17:20+00:00",
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 1,
+      "sample_titles": [
+        "Intel Nova Lake Leak Reveals Core Ultra 9 4970K BFC Above the 4950K - ThePCEnthusiast"
+      ]
+    },
+    "safeabroad.com": {
+      "domain": "safeabroad.com",
+      "source_name": "SafeAbroad",
+      "first_seen": "2026-12-07T04:17:20+00:00",
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 1,
+      "sample_titles": [
+        "Security and evacuation measures have been implemented following a chemical plant fire in Buenos Aires, Argentina on December 4 - SafeAbroad"
+      ]
+    },
+    "insurancenews.com.au": {
+      "domain": "insurancenews.com.au",
+      "source_name": "Insurance News",
+      "first_seen": "2026-12-07T04:17:20+00:00",
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 1,
+      "sample_titles": [
+        "Insurers make $200 million progress payment after refinery fire - Insurance News"
+      ]
+    },
+    "noticiasambientales.com": {
+      "domain": "noticiasambientales.com",
+      "source_name": "Noticias Ambientales",
+      "first_seen": "2026-12-07T04:17:20+00:00",
+      "last_seen": "2026-12-07T04:17:20+00:00",
+      "times_seen": 1,
+      "sample_titles": [
+        "Investigate possible environmental impact after fire at chemical plant in Chubut - Noticias Ambientales"
       ]
     }
   }
